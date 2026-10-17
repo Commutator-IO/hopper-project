@@ -452,6 +452,27 @@ well-formed with `xmllint` when it is installed.
 | `scripts/tei.mjs` | The transcription → TEI P5 |
 | `scripts/works.mjs` | Queries the Met and the Art Institute for works the ledgers name |
 
+### The dependencies, inventoried and re-scanned
+
+The build publishes a static site, so almost every package here runs once on a
+runner and never in a reader's browser. That is a reason to be careful with
+the few that do, not a reason to stop looking. `.github/workflows/sbom.yml`
+writes a CycloneDX inventory of the dependency tree and scans it against
+current vulnerability data: on every change to `package.json` or its lock
+file, and again every Monday, because the advisories that concern a running
+site are published after it was built.
+
+Two inventories are scanned, for the same reason the transcriptions
+distinguish what is observed from what is declared. The first is the commit
+being checked. The second is the one `deploy.yml` kept when it last built the
+site, which is what the site actually serves: a push whose Lean certificates
+or TEI validation fail changes `main` and not `hopper.commutator.io`.
+
+A finding that cannot be reached in what is served is recorded in
+`.github/vex.openvex.json` — the decision, its justification and its date, in
+the repository where a reader can see it — rather than silenced by a scanner
+setting.
+
 ### Why the transcript pane is an iframe
 
 The reading view carries a complete stylesheet of its own, so that a transcript

@@ -147,6 +147,29 @@ jobs:
         with:
           path: dist
 
+      # The dependency inventory of the exact commit that becomes the site.
+      # sbom.yml re-scans it every Monday against vulnerability data published
+      # since, because the site serves this commit until another deploys, and
+      # a push whose proofs or TEI validation fail changes main and not the
+      # site.
+      - name: Inventory the dependencies (SBOM)
+        uses: anchore/sbom-action@v0
+        with:
+          path: .
+          format: cyclonedx-json
+          output-file: sbom.cdx.json
+          upload-artifact: false
+      - name: Record which commit the SBOM describes
+        run: git rev-parse HEAD > sbom.commit
+      - name: Keep the published SBOM
+        uses: actions/upload-artifact@v4
+        with:
+          name: sbom-published
+          path: |
+            sbom.cdx.json
+            sbom.commit
+          retention-days: 90
+
   deploy:
     needs: build
     runs-on: ubuntu-latest
