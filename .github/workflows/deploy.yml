@@ -140,6 +140,11 @@ jobs:
       # TEI export of the corpus.
       - run: npm run article-tei
 
+      # The card a shared link shows. It is drawn from the project's own
+      # ruling and its observed counts, never from a photograph of the
+      # archive, and it fails the build if a page carries no og:image.
+      - run: npm run og
+
       - run: npm run build
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
