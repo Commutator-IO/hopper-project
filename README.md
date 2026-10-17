@@ -458,15 +458,17 @@ The build publishes a static site, so almost every package here runs once on a
 runner and never in a reader's browser. That is a reason to be careful with
 the few that do, not a reason to stop looking. `.github/workflows/sbom.yml`
 writes a CycloneDX inventory of the dependency tree and scans it against
-current vulnerability data: on every change to `package.json` or its lock
-file, and again every Monday, because the advisories that concern a running
-site are published after it was built.
+current vulnerability data.
 
-Two inventories are scanned, for the same reason the transcriptions
-distinguish what is observed from what is declared. The first is the commit
-being checked. The second is the one `deploy.yml` kept when it last built the
-site, which is what the site actually serves: a push whose Lean certificates
-or TEI validation fail changes `main` and not `hopper.commutator.io`.
+Two inventories are scanned, and not at the same times. The commit being
+checked is scanned when a change to the dependencies is pushed or proposed,
+which answers whether that change brings in something known to be bad. What
+the site is serving is scanned every Monday, because the advisories that
+concern a running site are published after it was built, and that is the
+question worth asking again when nothing on our side has changed. The second
+inventory is the one `deploy.yml` kept when it last built the site, and it is
+a separate thing from the first: a push whose Lean certificates or TEI
+validation fail changes `main` and not `hopper.commutator.io`.
 
 A finding that cannot be reached in what is served is recorded in
 `.github/vex.openvex.json` — the decision, its justification and its date, in

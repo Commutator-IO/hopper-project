@@ -6,13 +6,19 @@ name: sbom
 # The ones that concern a live site come out later, so the inventory is kept
 # and checked again against current vulnerability data every Monday.
 #
-# Two inventories are scanned:
-#   head        generated from the commit being checked — main, or a pull request
-#   published   the SBOM deploy.yml kept when it last built the site. It is
-#               scanned as it was stored, because the site serves whatever
-#               commit last deployed successfully, which is not necessarily
-#               the tip of main: a push whose Lean certificates or TEI
-#               validation failed changes main and not the site.
+# Two inventories are scanned, and not at the same times:
+#   head        generated from the commit being checked, when a change to the
+#               dependencies is pushed or proposed. It answers « does this
+#               change bring in something known to be bad ».
+#   published   the SBOM deploy.yml kept when it last built the site, scanned
+#               as it was stored and on the Monday schedule alone. It answers
+#               « is what is being served still clean », which is the question
+#               that needs asking again when nothing here has changed, and the
+#               only one worth a weekly reminder. It is a separate inventory
+#               because the site serves whatever commit last deployed
+#               successfully, which is not necessarily the tip of main: a push
+#               whose Lean certificates or TEI validation failed changes main
+#               and not the site.
 #
 # The site is static — the reader fetches the Whitney's photographs directly
 # and this repository serves only files — so most of these packages run at
@@ -47,6 +53,11 @@ permissions:
 
 jobs:
   head:
+    # Not on the schedule: a weekly re-scan of a commit nobody is serving
+    # reports a vulnerability in code that reaches no reader, and the noise
+    # costs more than the warning is worth. The published job carries the
+    # Monday reminder.
+    if: github.event_name != 'schedule'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -76,7 +87,8 @@ jobs:
           output-format: table
 
   published:
-    # A push or a pull request changes main, not the published site.
+    # A push or a pull request changes main, not the published site. This is
+    # the job the Monday schedule exists for.
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
