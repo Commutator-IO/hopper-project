@@ -19,9 +19,9 @@ That comparison is the easy half, and it is not the interesting one. What the
 method actually changes is the second operation, the one that has no name in
 the traditional workflow: \emph{restructuring}. Once the transcription is a
 constrained language rather than a document, every question one might put to
-the archive becomes a script of a few hundred lines --- what was paid and by
+the archive becomes a script of a few hundred lines: what was paid and by
 whom, which formats recur, when the colourman changed, on what days the books
-were written in. Each of those is a census this edition publishes, each was
+were written. Each of those is a census this edition publishes, each was
 written in an afternoon, and each is regenerated on every build. The cost of
 asking a new question of the corpus has fallen by more than the cost of reading
 it, because reading is done once and asking is done for ever.
@@ -32,8 +32,8 @@ reader changed its rule four times across the volume's fifty-four years, and
 every one of those changes is an editorial decision about what the writer meant
 that no model and no script could take: whether a bare figure is a subtotal,
 whether a \q{less} line is a deduction, whether three payments are three sales
-or one. Writing them down --- in the method note, then as Lean functions proved
-for every input --- took longer than transcribing the volume. The second is
+or one. Writing them down (in the method note, then as Lean functions proved
+for every input) took longer than transcribing the volume. The second is
 verification. 667 sheets are read and none is checked. A pass costs minutes and
 a human check costs an hour a batch, so the reading has produced, at the pace
 described above, a debt of some fifty hours that the method cannot discharge
@@ -45,10 +45,10 @@ in 122 passes, sixteen pages to a pass, against the sixteen thousand pages the
 edition's own catalogue counts as openly accessible at Montpellier: at that
 rate the reading is some nine hundred further passes, which is months of
 machine time and, at an hour a batch, about nine hundred hours of human
-checking --- that is, a reading a machine can finish this year and a
-verification no individual can. The mathematicians' manuscripts in Gallica
-stand at 647 views in 35 passes, eighteen views to a pass, against 25,258
-views catalogued: some 1,400 further passes. Neither number is an argument for doing it; both are the
+checking: a reading a machine can finish this year and a verification no
+individual can. The mathematicians' manuscripts in Gallica stand at 647 views
+in 35 passes, eighteen views to a pass, against 25,258 views catalogued: some
+1,400 further passes. Neither number is an argument for doing it; both are the
 argument of this article, which is that the transcription is no longer the
 bottleneck and the checking is, and that an edition which cannot say which of
 its sheets a person has read is publishing a machine's confidence as though it
@@ -56,20 +56,20 @@ were scholarship.
 
 There is a third cost the traditional account treats as fixed, and it is the
 apparatus itself. Everything in Figure~\ref{fig:pipeline} below the reading
---- the converters, the censuses, the validators, the site, the workflows
-that rebuild and compare --- is code, and code of that kind was the part of
-an edition that took a developer and a grant. Here it was written by the same
-model that read the sheets, through a code assistant, under one person's
-direction, at a pace the repositories' histories give. This edition's
-apparatus, some twenty-three thousand lines of scripts and interface and
-eighteen hundred of Lean, was written between 5 and 20 September 2026 in some two
-hundred and twenty commits. The siblings show what an edition costs once the schema exists: the
-Grothendieck edition, first and therefore longest, 14,500 lines in 246
-commits over six weeks; the Gallica edition, 11,800 lines in 56 commits over
-ten days; the morphology course, 5,700 lines in 104 commits over two days,
-the schema by then known and only its values new. Lines and commits measure
-activity, not quality; what they establish is that a stated schema can be
-filled in for a new corpus in days.
+(the converters, the censuses, the validators, the site, the workflows that
+rebuild and compare) is code, and code of that kind was the part of an edition
+that took a developer and a grant. Here it was written by the same model that
+read the sheets, through a code assistant, under one person's direction, at a
+pace the repositories' histories give. This edition's apparatus, some
+twenty-three thousand lines of scripts and interface and eighteen hundred of
+Lean, was written between 5 and 20 September 2026 in some two hundred and
+twenty commits. The siblings show what an edition costs once the schema
+exists: the Grothendieck edition, first and therefore longest, 14,500 lines in
+246 commits over six weeks; the Gallica edition, 11,800 lines in 56 commits
+over ten days; the morphology course, 5,700 lines in 104 commits over two
+days, the schema by then known and only its values new. Lines and commits
+measure activity, not quality; what they establish is that a stated schema can
+be filled in for a new corpus in days.
 
 That ease has two consequences, both met here. Code written at that pace is
 written faster than it is read, and what makes it trustworthy is the
@@ -79,6 +79,6 @@ Two of the reader's rules were found by bugs (Section 6.2), and the calendar
 of Figure~\ref{fig:days} went stale because its generator wrote to a path no
 build checked. The assistant does not remove the checks; it makes them the
 whole of the guarantee. And when a converter costs an afternoon, what remains
-expensive are the editorial decisions --- what a bare figure is, whether
-three payments are one sale --- which the code cannot take: the cost of an
+expensive are the editorial decisions (what a bare figure is, whether three
+payments are one sale), which the code cannot take: the cost of an
 edition moves toward its rules and its checking, which is where it belongs.

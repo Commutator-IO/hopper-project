@@ -33,7 +33,7 @@ Edward Hopper (1882--1967) recorded his finished work in a set of ledgers that h
 
 The ledgers have been used before. Gail Levin's catalogue raisonné was written from the record books and her biography from the diaries (Levin 1995a, 1995b); Deborah Lyons published the record books in 1997 (Lyons 1997); Madeleine Larson's typescript of the Provincetown diaries exists in five parts (Larson n.d.). What has not existed is a transcription of the digitised sheets that can be placed beside the photograph of each sheet and checked against it, with an apparatus that states what was read, what was doubted, what could not be read and whose hand wrote it. This article reports an experiment in producing such a transcription with a large language model as the first transcriber, under constraints designed to make its output checkable rather than trustworthy.
 
-The objective is methodological, and the object of the article is the method and its apparatus: the transcription is their demonstration, and no claim about Hopper is made here that the demonstration would need to be correct for. The Hopper corpus was chosen because it is the right size for a test, because the museum serves its photographs openly at a resolution at which Josephine Hopper's figures are legible, and because a ledger is a document in which errors are measurable: a price either adds up or it does not. The article therefore presents the corpus (Section 3), the transcription method and its rules (Section 4), the TEI encoding and the customisation that validates it (Section 5), the interface and the derived data that make the reading reproducible (Section 6), a discussion of what the method permits and what it does not (Section 7), and the same method run against three sibling corpora — two of mathematics, one a filmed lecture — which is where the editorial condition either generalises or fails (Section 8).
+The objective is methodological, and the object of the article is the method and its apparatus: the transcription is their demonstration, and no claim about Hopper is made here that the demonstration would need to be correct for. The Hopper corpus was chosen because it is the right size for a test, because the museum serves its photographs openly at a resolution at which Josephine Hopper's figures are legible, and because a ledger is a document in which errors are measurable: a price either adds up or it does not. The article therefore presents the corpus (Section 3), the transcription method and its rules (Section 4), the TEI encoding and the customisation that validates it (Section 5), the interface and the derived data that make the reading reproducible (Section 6), a discussion of what the method permits and what it does not (Section 7), and the same method run against three sibling corpora, two of mathematics and one a filmed lecture, where the editorial condition either generalises or fails (Section 8).
 
 Four words are kept apart throughout. A reading is \emph{reproducible} when
 the process that made it can be rerun; \emph{auditable} when a reader can
@@ -50,8 +50,8 @@ The TEI encoding of account books has a small but explicit literature. Tomasek a
 
 Working notebooks have a literature of their own, and it is the nearest to this
 corpus. Scholger (2020), in this journal, encodes the thirty-five notebooks of
-the conceptual artist Hartmut Skerbisch --- some 2,100 inscribed pages, about
-450 of them carrying drawings --- and argues that a plain \texttt{<graphic>}
+the conceptual artist Hartmut Skerbisch (some 2,100 inscribed pages, about
+450 of them carrying drawings), and argues that a plain \texttt{<graphic>}
 loses what the drawing states: her model separates the graphical component, the
 textual functions attached to it, and an interpretative layer addressed through
 \texttt{@ana}, so that the stages by which a sketch became a work can be
@@ -64,7 +64,7 @@ drawings.
 
 The transcription of handwriting by large language models has moved quickly. Humphries and colleagues (2025) report character error rates of about six to seven per cent for general-purpose language models on eighteenth- and nineteenth-century English manuscripts, an improvement on specialised handwritten text recognition; Crosilla, Klic and Colavizza (2025) benchmark several models on the same task and discuss when the models' linguistic priors help and when they hinder. The present experiment differs in its object and its measure: not running prose but ruled tables of figures, names and abbreviations, where a language model's prior is a liability, since a plausible name is not a correct one and a rounded figure is a false transaction; and not an error rate against a ground truth, which does not exist for these sheets, but the reconciliation of the transcribed figures with the sums the writer pencilled at the foot of the leaves.
 
-The evaluation of language models as producers of TEI is more recent. Strutz (2026) proposes a multi-dimensional framework for assessing model-generated TEI, from syntactic validity to semantic accuracy, on historical correspondence. The present edition does not ask the model to produce TEI at all: it writes a restricted language of sixteen macros from which the TEI is derived mechanically, so that the encoding's validity is a property of the converter and a difference between the two files is a bug rather than a judgement. Section 5 sets out the reasoning and Section 7 its cost.
+The evaluation of language models as producers of TEI is more recent. Strutz (2026) proposes a multi-dimensional framework for assessing model-generated TEI, from syntactic validity to semantic accuracy, on historical correspondence. The present edition does not ask the model to produce TEI at all: it writes a restricted language of seventeen macros from which the TEI is derived mechanically, so that the encoding's validity is a property of the converter and a difference between the two files is a bug rather than a judgement. Section 5 sets out the reasoning and Section 7 its cost.
 
 \section{The corpus}
 
@@ -144,7 +144,7 @@ stations and the same loop run the three sibling editions of Section~8, and
 what distinguishes the four is only the values the stations take. A
 \emph{witness} is what the holding institution serves, addressed by the
 holder's own reference, and it is never committed. A \emph{reading} is the one
-file that is written --- by the model first, by a person thereafter --- in a
+file that is written, by the model first and by a person thereafter, in a
 language whose every construct is declared, in passes whose header records
 the model and the date. The \emph{derivations} are everything else the
 edition publishes, computed from the reading by scripts and regenerated on
@@ -169,8 +169,7 @@ model reads it, twelve sheets to a pass, into a LaTeX of seventeen macros; the
 derivations are the TEI, the typeset and rendered readings, and four censuses;
 the verifications are the customised schema, the Lean certificates and the
 regeneration on every push; and the address is the site, which cites a sheet,
-a leaf and a pass separately. The person's file is empty. The rest of this
-section takes the stations in turn.
+a leaf and a pass separately. The person's file is empty.
 
 \subsection{The unit of work and the model}
 
@@ -214,7 +213,7 @@ Macro & Meaning & TEI\\\midrule
 \end{tabular}
 \end{table}
 
-The choice of LaTeX rather than XML as the model's output language was practical and is discussed in Section 7. Its consequence for encoding is that the model never writes an element name, an attribute or a namespace, and cannot therefore produce ill-formed or invalid markup itself --- the converter can, which is what the validation of Section 5.5 exists to catch; what the model can do is misapply a macro, and the converter's checks and the schema's closed value lists are designed to catch the misapplications that have a structural signature.
+The choice of LaTeX rather than XML as the model's output language was practical and is discussed in Section 7. Its consequence for encoding is that the model never writes an element name, an attribute or a namespace, and cannot therefore produce ill-formed or invalid markup itself. The converter can, which is what the validation of Section 5.5 exists to catch; what the model can do is misapply a macro, and the converter's checks and the schema's closed value lists are designed to catch the misapplications that have a structural signature.
 
 \subsection{A transcribed leaf}
 
@@ -246,9 +245,9 @@ returns it in 1942 in part payment for Night Hawks. [...]</note>
 
 The TEI files are produced by a script from the transcriptions alone. The script re-reads no sheet, and the method requires that it must not: each macro maps onto a fixed TEI construct, the conversion is mechanical, and a difference between a transcription and its TEI is by construction a defect in the converter and not an editorial decision. This is the reverse of the usual division, in which the TEI is the source of record and a display is derived from it, and it was chosen for three reasons.
 
-The first is the model. Asked to write TEI it does so fluently, and its fluency is the problem: well-formed markup, plausible structure, invented attribute values, and no structural signature to the failure. A sixteen-macro language has a small surface, each macro answers one editorial question, and a macro used wrongly is a visibly wrong answer rather than a subtly wrong element.
+The first is the model. Asked to write TEI it does so fluently, and its fluency is the problem: well-formed markup, plausible structure, invented attribute values, and no structural signature to the failure. A seventeen-macro language has a small surface, each macro answers one editorial question, and a macro used wrongly is a visibly wrong answer rather than a subtly wrong element.
 
-That decision has a precedent worth naming, because it makes the fourteen
+That decision has a precedent worth naming, because it makes the seventeen
 macros an editorial move rather than an idiosyncrasy. Cummings and Willcox
 (2013), digitising the Stationers' Register of 1557 to 1708 with a keying
 company that charged by the kilobyte, defined \texttt{tei\_corset}: a
@@ -260,7 +259,7 @@ the markup to lower a bill, these macros to bound what a model may write; the
 consequence is shared, that an intermediate language must be converted by
 something testable, and the test is the schema.
 
-The second is the checker. The transcription is read by people beside the photograph, in a rendering produced from the same file, and a LaTeX source with sixteen macros is also readable in itself, as a diplomatic transcription in a printed edition is, and can be corrected with a text editor.
+The second is the checker. The transcription is read by people beside the photograph, in a rendering produced from the same file, and a LaTeX source with seventeen macros is also readable in itself, as a diplomatic transcription in a printed edition is, and can be corrected with a text editor.
 
 The third is validation. Because the TEI is derived, it can be validated on every build against a customisation that declares exactly the elements the converter emits, and a validation failure identifies a converter bug or a macro misuse without any ambiguity about whose judgement is at fault.
 
@@ -394,7 +393,7 @@ A reader whose rules are written in prose and applied by a script can drift from
 
 Two certificates are proved. The first concerns the accounts as published: each activity's years are recomputed from its rows, and the identity that what accrued equals what was collected plus what is outstanding plus what was not recorded is derived from the rows rather than read off the totals; the reader's two-cent tolerance is proved to accept every figure written to the cent after a truncated third and to reject a slip of a third of a dollar; the ninety-five checkable rows are proved to yield ninety agreements and exactly the five disagreements the reader reports; and each hand-declared pencil total is proved equal to the reader's receipts for that year plus the declared omissions. The second concerns the Book IV reader. Its four passes are stated as Lean functions, and the properties the method note asserts in prose are proved of them for every input: a bill is charged only where nothing was itemised since the last settlement, so no commission is counted twice; a \q{less} line is never a charge; a bare figure is a subtotal exactly when the answering line or the arithmetic says so; a picture paid in instalments is charged once; the year does not carry across a gap between batches. The kernel then evaluates the functions over all 3,281 transcribed rows of the volume and proves that each row is decided exactly once and that the Lean reader and the JavaScript reader agree on every row's kind, year and disposition: the JavaScript exports the lexical features it recognised and the decisions it took, Lean recomputes the decisions from the features, and altering a single disposition in the export fails the build.
 
-The exercise refined one rule --- a \q{less} line that dittoes the receipt above it reads as that receipt --- and turned the missing year of Section 6.1 into a theorem written to fail once leaf 53 is corrected at source. The limits are the method's own: the certificates say nothing about a reading, a figure misread consistently in the rows and in the sums would pass, the regular expressions that recognise a row's words are inputs rather than proved, and what is proved is that the script agrees with its stated rules and not that the rules read the writer's practice rightly. They are checked on every push, and an equivalent GitLab CI configuration is provided.
+The exercise refined one rule (a \q{less} line that dittoes the receipt above it reads as that receipt) and turned the missing year of Section 6.1 into a theorem written to fail once leaf 53 is corrected at source. The limits are the method's own: the certificates say nothing about a reading, a figure misread consistently in the rows and in the sums would pass, the regular expressions that recognise a row's words are inputs rather than proved, and what is proved is that the script agrees with its stated rules and not that the rules read the writer's practice rightly. They are checked on every push, and an equivalent GitLab CI configuration is provided.
 
 \subsection{What the data shows, as an illustration of the condition}
 
@@ -411,7 +410,7 @@ The format census reads only the size in the title line, in Edward Hopper's hand
 
 \subsection{The reading against the image}
 
-The transcription is a first pass and has not been checked by a person. For this article, the two quotations on which the edition's own reading of the archive most depends — the Goethe line closing Book III leaf 19, and Edward Hopper's one statement of his purpose in the black notebook — were compared with the museum's photographs by the model itself on 13 September 2026, at the published resolution of 1292 by 2000 pixels; Table~\ref{tab:compare} gives the result cell by cell. Both readings hold in every word, and the comparison found one omission: a small mark before the struck word on the notebook page, which the transcription does not record. The comparison is reported for what it is. It was made by the same kind of reader that made the transcription, it covers two of the 667 sheets transcribed by 13 September 2026, and it establishes only that a second reading agreed with the first. The edition reserves the word \emph{checked} for a comparison made by a person, and the comparison is recorded in the transcripts as a note that says who made it and that it is not a human check.
+The transcription is a first pass and has not been checked by a person. For this article, the two quotations on which the edition's own reading of the archive most depends (the Goethe line closing Book III leaf 19, and Edward Hopper's one statement of his purpose in the black notebook) were compared with the museum's photographs by the model itself on 13 September 2026, at the published resolution of 1292 by 2000 pixels; Table~\ref{tab:compare} gives the result cell by cell. Both readings hold in every word, and the comparison found one omission: a small mark before the struck word on the notebook page, which the transcription does not record. The comparison is reported for what it is. It was made by the same kind of reader that made the transcription, it covers two of the 667 sheets transcribed by 13 September 2026, and it establishes only that a second reading agreed with the first. The edition reserves the word \emph{checked} for a comparison made by a person, and the comparison is recorded in the transcripts as a note that says who made it and that it is not a human check.
 
 \begin{table}[htbp]\centering\small
 \caption{Transcription against image, for the two sheets compared on 13 September 2026. Sheet refs 98119 (black notebook, page 64) and 16838 (Book III, leaf 19).}\label{tab:compare}
@@ -434,7 +433,7 @@ A more systematic comparison exists for one volume and shows the limit of the re
 
 \subsection{Limits of the model as a transcriber and as an encoder}
 
-The experiment identified five limits, none of them a matter of error rate.
+The experiment identified six limits, none of them a matter of error rate.
 
 The model does not see colour reliably. Book IV's meaning is in its ink, and fourteen batches were transcribed without recording it; the colour was recovered afterwards by an image-processing script that classifies each money cell and writes the result into the transcription, on the ground that colour is the one thing on the leaf a machine can see better than the hand it is written in. That recovery is partial and its extent should be stated: on 20 September 2026 thirty-two of Book IV's one hundred and sixty-one sheets carry an ink mark, the pass having been run where a leaf's rows and the written lines of its photograph align exactly, and stopped where they do not. The stop is mechanical rather than palaeographic, so the remaining leaves await the human reading rather than a better classifier; where the convention itself begins, and how that was found, is told in Section 6.1. A method that depended on the language model for the ink would have produced a cash book in which a charge and a receipt cannot be told apart.
 
@@ -443,8 +442,8 @@ The model carries context forward as a rule, and rules fail at boundaries. The y
 The model stretches a macro to the nearest meaning, and the apparatus has to
 be read for where it did. \texttt{\textbackslash add} was declared as the
 transcriber's supply and mapped to \texttt{supplied}; read in context, a
-majority of its 329 uses were Josephine Hopper's own insertions --- a buyer's
-name over a struck one, a \q{later sent \$5} under a line --- which TEI
+majority of its 329 uses were Josephine Hopper's own insertions (a buyer's
+name over a struck one, a \q{later sent \$5} under a line), which TEI
 encodes as \texttt{add} in the writer's hand. Given one macro for an
 insertion, the model used it for both kinds, and the converter credited her
 afterthoughts to the editor.
@@ -458,11 +457,11 @@ standing free in a cell is hers. That assigns 137 uses to
 add}. The residue is honest rather than certain: a free-standing supply still
 reads as the writer's, and only the photographs will settle those.
 
-The model reads names as language. The archive spells Crowninshield three ways — Crowninshield, Crownenshield, Crowneshield — and Saltillo two, and the model, left to itself, would settle them. The rule that nothing is normalised holds it to the leaf; the discipline is the rule's and not the model's.
+The model reads names as language. The archive spells Crowninshield three ways (Crowninshield, Crownenshield, Crowneshield) and Saltillo two, and the model, left to itself, would settle them. The rule that nothing is normalised holds it to the leaf; the discipline is the rule's and not the model's.
 
 The model is fluent in TEI, and that fluency is the hazard Section 5.1 describes. The decision not to let the model write TEI at all, and to derive the TEI mechanically from a seventeen-macro language it can hardly misuse, is the central encoding decision of the edition. Its cost is that the encoding is only as expressive as the macro set, and the macro set was designed for what these ten books contain; the transactionography of Tomasek and Bauman (2013), for instance, has no place in the transcription and lives entirely in the reader.
 
-The model is confident about hands. The attribution of a hand on the letterforms is the one judgement in the apparatus that no arithmetic can check, and the model attributes readily. That difficulty is not the model's alone: Stokes (2015) argues that computational measures of similarity cannot on their own establish that two specimens were written by one person, since there is rarely any independent ground truth to verify the claim against, and that such output should direct an expert's attention rather than stand as a verdict. The rule that \emph{unidentified} is a permitted answer, and the decision to attribute the whole of Book IV --- a hand that predates the marriage by eleven years --- to nobody, are the method's response. Where the edition does attribute, it does so on a document and not on the letterforms: the 205 record sketches of Books I, II and III carry \texttt{@hand} because the inside front cover of Book I declares, in Josephine Hopper's writing, that the drawings in the three books are Edward Hopper's, and the twenty-four sketches of Book V carry none, because that sentence does not name Book V. A human palaeographer with the physical volumes would do better than either, and the edition says so on the leaf.
+The model is confident about hands. The attribution of a hand on the letterforms is the one judgement in the apparatus that no arithmetic can check, and the model attributes readily. That difficulty is not the model's alone: Stokes (2015) argues that computational measures of similarity cannot on their own establish that two specimens were written by one person, since there is rarely any independent ground truth to verify the claim against, and that such output should direct an expert's attention rather than stand as a verdict. The rule that \emph{unidentified} is a permitted answer, and the decision to attribute to nobody the whole of Book IV, a hand that predates the marriage by eleven years, are the method's response. Where the edition does attribute, it does so on a document and not on the letterforms: the 205 record sketches of Books I, II and III carry \texttt{@hand} because the inside front cover of Book I declares, in Josephine Hopper's writing, that the drawings in the three books are Edward Hopper's, and the twenty-four sketches of Book V carry none, because that sentence does not name Book V. A human palaeographer with the physical volumes would do better than either, and the edition says so on the leaf.
 
 \subsection{Human validation}
 
@@ -481,9 +480,9 @@ It does not produce a checked transcription, does not see ink, does not attribut
 \section{The method against four corpora}
 
 The apparatus described here was not built for this corpus alone. Three sibling
-editions run on the same tooling — the same restricted LaTeX, the same rule that
+editions run on the same tooling (the same restricted LaTeX, the same rule that
 an unrecognised construct fails the build, the same reading placed beside its
-witness — and they were chosen to differ in the two things that matter: what the
+witness), and they were chosen to differ in the two things that matter: what the
 document is, and what kind of witness stands behind it. Two are archives of art,
 two of mathematics; three are written and one is spoken. Table~\ref{tab:corpora}
 gives their state, read from the four repositories on 19 September 2026.
@@ -520,19 +519,18 @@ The person & Empty & Declared in a status file & Declared in a status file & Lis
 \end{tabular}
 \end{table}
 
-Table~\ref{tab:params} makes the same point station by station: the five
-stations of Figure~\ref{fig:pipeline} are filled in four times, no edition
-adds one or lacks one, and the values are set by the document --- a
-photograph, a streamed facsimile, a mirrored view, or a recording nobody may
-republish; a model that reads, that reads and restates, or that indexes what
-another machine read; a person who compares against a photograph in three
-editions and against a sound in the fourth.
+Table~\ref{tab:params} fills in the five stations of Figure~\ref{fig:pipeline}
+four times over, and no edition adds one or lacks one. The values are set by
+the document: a photograph, a streamed facsimile, a mirrored view, or a
+recording nobody may republish; a model that reads, that reads and restates,
+or that indexes what another machine read; a person who compares against a
+photograph in three editions and against a sound in the fourth.
 
 What the three siblings taught the method is specific in each case. The
 Grothendieck fonds carries a second register the ledgers refuse: its
 transcriptions come in pairs, a diplomatic file and a modernised one (124 and 53
 files), because mathematical notation of 1960 is not read today as it was
-written, whereas \q{30 - 1/3} means in 2026 what it meant in 1927 — the decision
+written, whereas \q{30 - 1/3} means in 2026 what it meant in 1927; the decision
 against a second edition here (Section 4.3) is a decision this project had to
 take twice, in opposite directions. The Gallica corpus made the address itself
 the unit: a volume enters only where the library serves the whole of it, and a
@@ -543,7 +541,7 @@ than an image.
 
 That last case is the one that generalises the claim. Jean-François Debord's course is
 seventy-seven hours of speech; the first transcription is not the model's but
-the platform's automatic captions, and the model's work is an index — 95 terms,
+the platform's automatic captions, and the model's work is an index: 95 terms,
 73 references and 139 digressions, each carrying the second at which the thing
 is said. The repository publishes no caption and no video: only video
 identifiers, term identifiers and offsets in seconds, the captions themselves
@@ -560,8 +558,8 @@ have its captions regenerated by a newer recogniser that yields different words
 at different seconds. The address survives and what it serves does not, and
 nothing in the citation announces the change. Three things follow, none of them
 solved here, and the conclusion returns to them: such a citation must carry the
-date it was consulted and a fingerprint of what was consulted — a hash of the
-caption file, a duration, a count of segments — to prove that the witness moved
+date it was consulted and a fingerprint of what was consulted (a hash of the
+caption file, a duration, a count of segments), to prove that the witness moved
 without republishing it; a verification of this kind is revocable, and an
 interface that keeps a dead timestamp on screen asserts what it can no longer
 support; and a platform forbids the mirror while promising no permanence. An
@@ -574,15 +572,15 @@ This article has described an edition in which a language model is the first tra
 What the experiment opens is a division of labour. The model reads; the scripts derive; the schema validates; and the person checks, corrects at source, and declares. The first three have been done for this corpus; the fourth has not, and the edition's status file, which declares nothing, measures where the method stops. The corpus is deposited under a persistent identifier. The human check that turns a drafted batch into a checked one is to be settled with the scholars who will do the reading, is tracked as an issue of the repository, and is the one on which every claim in this article depends.
 
 What it also opens is the range of what can now be read. The four corpora of
-Section~8 are all archives in the ordinary sense --- ledgers, manuscripts,
-working papers, a filmed course --- and between them they already cross the
+Section~8 are all archives in the ordinary sense (ledgers, manuscripts,
+working papers, a filmed course), and between them they already cross the
 line that used to bound this kind of work: three are written and one is spoken,
 three are held by institutions that publish facsimiles and one is held by a
 platform that publishes none. Behind that line lies the larger part of what the
 twentieth and twenty-first centuries have left: recorded lectures and
 interviews, broadcast archives, the video collections of national libraries,
-and the material of social platforms --- posts, threads, the captions that
-accompany millions of hours of speech --- most of it never read in the sense
+and the material of social platforms (posts, threads, the captions that
+accompany millions of hours of speech), most of it never read in the sense
 this article means, because reading it by hand was never conceivable.
 
 The method described here does not become easier on that material; it becomes
