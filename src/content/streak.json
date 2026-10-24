@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-24T16:43:31.732Z",
+ "generated": "2026-10-24T17:52:23.355Z",
  "basis": "Every row of the six ledgers whose date column resolves to a calendar day. These are the days the books record a transaction, not the days Edward Hopper worked, and Josephine Hopper wrote almost all of them.",
  "span": [
   1913,
@@ -13,7 +13,7 @@
   "book-v",
   "dealers"
  ],
- "rowsDated": 2143,
+ "rowsDated": 2141,
  "distinctDays": 1203,
  "rowsWithMonthUnresolved": 152,
  "yearRolls": 7,
@@ -22,7 +22,7 @@
   "book-ii": 2,
   "book-iv": 1287,
   "book-v": 15,
-  "dealers": 478,
+  "dealers": 476,
   "notebooks": 6
  },
  "longestRun": [
@@ -127,7 +127,7 @@
   [
    1927,
    54,
-   164
+   162
   ],
   [
    1928,
@@ -376,16 +376,6 @@
    "ref": "dealers/3/17902"
   },
   {
-   "date": "1927-11-04",
-   "n": 14,
-   "ledgers": [
-    "book-i",
-    "book-iv",
-    "dealers"
-   ],
-   "ref": "book-i/6/18104"
-  },
-  {
    "date": "1928-12-08",
    "n": 14,
    "ledgers": [
@@ -400,6 +390,16 @@
     "book-i"
    ],
    "ref": "book-i/7/16820"
+  },
+  {
+   "date": "1929-04-11",
+   "n": 14,
+   "ledgers": [
+    "book-i",
+    "book-iv",
+    "dealers"
+   ],
+   "ref": "book-i/2/17703"
   }
  ],
  "days": [
@@ -4629,7 +4629,7 @@
   ],
   [
    "1927-11-04",
-   14,
+   12,
    41,
    "book-i/6/18104"
   ],
