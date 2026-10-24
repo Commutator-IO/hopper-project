@@ -31,7 +31,8 @@
     "formats": "node scripts/formats.mjs",
     "materials": "node scripts/materials.mjs",
     "ink": "node scripts/ink.mjs",
-    "article-tei": "node docs/study/tei.mjs"
+    "article-tei": "node docs/study/tei.mjs",
+    "og": "node scripts/og.mjs"
   },
   "dependencies": {
     "react": "^19.2.7",

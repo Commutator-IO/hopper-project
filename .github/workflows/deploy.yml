@@ -140,12 +140,40 @@ jobs:
       # TEI export of the corpus.
       - run: npm run article-tei
 
+      # The card a shared link shows. It is drawn from the project's own
+      # ruling and its observed counts, never from a photograph of the
+      # archive, and it fails the build if a page carries no og:image.
+      - run: npm run og
+
       - run: npm run build
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+
+      # The dependency inventory of the exact commit that becomes the site.
+      # sbom.yml re-scans it every Monday against vulnerability data published
+      # since, because the site serves this commit until another deploys, and
+      # a push whose proofs or TEI validation fail changes main and not the
+      # site.
+      - name: Inventory the dependencies (SBOM)
+        uses: anchore/sbom-action@v0
+        with:
+          path: .
+          format: cyclonedx-json
+          output-file: sbom.cdx.json
+          upload-artifact: false
+      - name: Record which commit the SBOM describes
+        run: git rev-parse HEAD > sbom.commit
+      - name: Keep the published SBOM
+        uses: actions/upload-artifact@v4
+        with:
+          name: sbom-published
+          path: |
+            sbom.cdx.json
+            sbom.commit
+          retention-days: 90
 
   deploy:
     needs: build

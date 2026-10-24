@@ -331,7 +331,7 @@ export function LedgerForm({ schema }: { schema: SchemaDef }) {
             The same leaf in the edition’s own notation
           </summary>
           <p className="prose-note mt-2">
-            This is what a transcription of your leaf would look like — the markup{' '}
+            This is what a transcription of your leaf would look like, the markup{' '}
             <code className="font-mono text-[12.5px]">npm run render</code> turns into the reading
             view. It stays in this browser: nothing here is submitted, and no figure that was not
             read off a photographed sheet may ever enter the edition.

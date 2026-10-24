@@ -327,7 +327,7 @@ const out = {
     'day, and unlike the size and the price it is neither a measurement of an object nor a ' +
     'report of an event: it is her hand recording his practice.',
   method:
-    'Only the argument of \\hand{} is read — the words somebody wrote on the leaf. A ' +
+    'Only the argument of \\hand{} is read, the words somebody wrote on the leaf. A ' +
     'transcription file also carries \\note{}, which is the transcriber\'s own prose, and ' +
     '\\marginal{}, whose body ends in an editorial gloss; both discuss materials constantly, ' +
     'and a count that read them would report that Winton is common because somebody remarked ' +
@@ -338,7 +338,7 @@ const out = {
     'Cremnitz and Crimnitz are one white; Winsor and Windsor one colourman; turpentine, ' +
     'tarpentine and terpentine one bottle. Nothing corrects the leaf. Words that mean a ' +
     'material in one sentence and something else in another are left out rather than guessed ' +
-    'at — « canvas » is a support in the formula and a picture in the prose, so the makers and ' +
+    'at: « canvas » is a support in the formula and a picture in the prose, so the makers and ' +
     'the priming are counted and the bare word is not.',
   dating:
     'A work is dated where she wrote « Painted in … 1950 » in the same statement, or where ' +

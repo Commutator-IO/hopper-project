@@ -579,7 +579,7 @@ export function Travels() {
             label={`${placesOf(TYPESCRIPT_MOVES).length} places the typed diaries name on two journeys, joined by ${TYPESCRIPT_MOVES.length} arrows in the order she wrote them.`}
           >
             <text x={110} y={30} className="fill-current text-[11px] font-semibold">
-              North America, at one scale — 1941 and 1946
+              North America, at one scale: 1941 and 1946
             </text>
           </Figure>
           {DATA.typescriptMeans && <p className="prose-note mt-3 max-w-3xl">{DATA.typescriptMeans}</p>}

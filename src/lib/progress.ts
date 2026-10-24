@@ -37,7 +37,7 @@ export const STATES: { key: State; label: string; help: string }[] = [
   {
     key: 'drafted',
     label: 'Drafted',
-    help: 'The transcription exists — read from the files, not declared.',
+    help: 'The transcription exists. Read from the files, not declared.',
   },
   {
     key: 'checked',

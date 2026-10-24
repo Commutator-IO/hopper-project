@@ -19,7 +19,7 @@ import type { Manifest, Pass } from '../lib/types.ts';
  *   reconstruct from the photographs.
  */
 const FORMATS: { ext: 'tex' | 'pdf' | 'xml'; label: string; title: string }[] = [
-  { ext: 'tex', label: 'LaTeX', title: 'The source of record — corrections go here' },
+  { ext: 'tex', label: 'LaTeX', title: 'The source of record; corrections go here' },
   { ext: 'pdf', label: 'PDF', title: 'Typeset, for reading beside the book' },
   { ext: 'xml', label: 'TEI', title: 'TEI P5, for a deposit or an archive' },
 ];

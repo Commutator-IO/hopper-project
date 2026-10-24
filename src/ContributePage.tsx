@@ -25,7 +25,7 @@ export function ContributePage() {
           Every reading view carries a <strong>Report a reading</strong> button that opens a
           prefilled issue with the ledger, the batch, the sheet and its resource ref already
           filled in. Those are exactly what one forgets to include and exactly what makes a report
-          actionable — three numberings overlap in these books, and “leaf 58” is ambiguous across
+          actionable: three numberings overlap in these books, and “leaf 58” is ambiguous across
           six volumes while ref 18297 is not.
         </p>
         <p className="prose-note mt-3 max-w-3xl">
@@ -45,11 +45,11 @@ export function ContributePage() {
             {[
               [
                 '/transcribe-hopper',
-                'the transcription — the sheets as written, with the apparatus and the two hands kept apart',
+                'the transcription: the sheets as written, with the apparatus and the two hands kept apart',
               ],
               [
                 '/tag-hopper',
-                'the ledger’s tags — the \\keywords{} line closing a transcription, which is their only source',
+                'the ledger’s tags: the \\keywords{} line closing a transcription, which is their only source',
               ],
             ].map(([cmd, what]) => (
               <tr key={cmd} className="border-b border-ink-200 align-top">
@@ -104,7 +104,7 @@ npm run manifest    # tell the site which files now exist`}
             on it and nothing else.
           </li>
           <li>
-            <strong>Catalogue the paper.</strong> Stains, orientation, which leaf came loose — the
+            <strong>Catalogue the paper.</strong> Stains, orientation, which leaf came loose: the
             Whitney has recorded all of it, and its descriptors are shown verbatim beside every
             sheet.
           </li>

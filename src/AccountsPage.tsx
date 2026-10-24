@@ -3,7 +3,7 @@ import { Page } from './components/Frame.tsx';
 import { resolveLeaf } from './components/Reader.tsx';
 import accountsData from './content/accounts.json';
 import spentData from './content/spent.json';
-import { LEDGERS } from './content/catalogue.ts';
+import { LEDGERS, SHEETS } from './content/catalogue.ts';
 import { url } from './lib/base.ts';
 
 /**
@@ -231,7 +231,7 @@ function Trade({
       k: 'Not recorded',
       v: t.notRecorded,
       cls: 'bg-ink-300',
-      help: 'the row states no receipt of any kind — an absence, not a debt',
+      help: 'the row states no receipt of any kind: an absence, not a debt',
     },
   ];
 
@@ -403,13 +403,13 @@ export function AccountsPage() {
       <header className="border-b border-ink-200 py-10">
         <h1 className="font-serif text-3xl text-ink-900">Accounts</h1>
         <p className="mt-2 max-w-3xl text-[15px] leading-relaxed text-ink-700">
-          What the transcribed leaves record in sales, gathered by year, on the accrual basis —
-          booked when the work went out rather than when the cheque cleared. Gross is the price
+          What the transcribed leaves record in sales, gathered by year, on the accrual basis:
+          booked when the work went out, not when the cheque cleared. Gross is the price
           Jo Hopper wrote; the commission is the dealer’s fraction written beside it, recomputed
           here and checked against the receipt she recorded.
         </p>
         <p className="prose-note mt-2 max-w-3xl">
-          The date is the leaf’s own date column — the first, where the leaf rules its columns,
+          The date is the leaf’s own date column: the first, where the leaf rules its columns,
           and the last on Book II’s leaves, which rule none and put the date after the buyer, the
           price and the cheque. That column is not always the day of sale: on the watercolour
           leaves it is headed « Date kept at Rehn Gallery » and dates the consignment, on the
@@ -422,7 +422,8 @@ export function AccountsPage() {
           <p className="text-[13.5px] leading-relaxed text-ink-800">
             <strong className="font-semibold">This is not Edward Hopper’s income.</strong>{' '}
             {A.coverage.batches} batches of {A.coverage.ledgersTranscribed.map(named).join(', ')} are
-            transcribed — {A.coverage.sheets} sheets of the 504 in the six volumes. Every figure
+            transcribed, {A.coverage.sheets} sheets of the {SHEETS.length} in the six volumes.
+            Every figure
             below is a floor under a number nobody knows yet, and it moves as batches land.
           </p>
           {illustration && illustration.rows > 0 && (
@@ -430,9 +431,9 @@ export function AccountsPage() {
               <strong className="font-semibold">
                 And every table below this one is his own work only.
               </strong>{' '}
-              Book IV is a pocket cash book — the illustration account to 1925, and after that
-              the same sales the work books record, seen from the cheque — so it is counted apart
-              rather than added in. It has its own cards directly below, and every figure after
+              Book IV is a pocket cash book: the illustration account to 1925, and after that
+              the same sales the work books record, seen from the cheque. It is counted apart and
+              never added in. It has its own cards directly below, and every figure after
               them is the sale of a picture from the work books.
             </p>
           )}
@@ -450,8 +451,8 @@ export function AccountsPage() {
               {A.coverage.ledgersCounted.includes('book-iii') && (
                 <>
                   {' '}
-                  Book III writes its sales as sentences too, and is read for one sentence only —
-                  « 6000 - 1/3 = 4000. Feb. 17 » — the price, the third, the figure she writes for
+                  Book III writes its sales as sentences too, and is read for one sentence only,
+                  « 6000 - 1/3 = 4000. Feb. 17 »: the price, the third, the figure she writes for
                   what is left and the date beside it; a passage with figures and no such sentence
                   is reported among the unsettled rows, not guessed at.
                 </>
@@ -463,7 +464,7 @@ export function AccountsPage() {
 
       <section className="border-b border-ink-200 py-6">
         <h2 className="text-[11px] uppercase tracking-wider text-ink-400">
-          Sales of his own work — {A.coverage.ledgersCounted.filter((l) => l !== 'book-iv').map(named).join(', ')}
+          Sales of his own work: {A.coverage.ledgersCounted.filter((l) => l !== 'book-iv').map(named).join(', ')}
         </h2>
         <div className="mt-3 grid gap-4 sm:grid-cols-4">
         {[
@@ -485,18 +486,18 @@ export function AccountsPage() {
         <p className="mt-2 max-w-3xl text-[14px] leading-relaxed text-ink-700">
           Edward Hopper earned in two ways and kept two kinds of book about it. Books I, II, III
           and V and the dealers’ book record him selling his own work. Book IV is a stationer’s
-          pocket cash book that starts in 1913 as the illustration account — two line drawings a
-          week at twenty dollars — and stays open after the illustration stops in November 1925,
+          pocket cash book that starts in 1913 as the illustration account, two line drawings a
+          week at twenty dollars, and stays open after the illustration stops in November 1925,
           taking Rehn’s cheques for pictures until 1967. So the cash book is two cards: the
           illustration, told from the rest by its clients and its years, and his own work as the
           cash book records it, which is the same money the work books record and is therefore
-          counted apart from them rather than added in. Each card is split by what actually
-          became of the money.
+          counted apart from them, never added in. Each card is split by what actually became of
+          the money.
         </p>
         <p className="mt-2 max-w-3xl text-[14px] leading-relaxed text-ink-700">
           So the second and third cards are <strong className="font-semibold text-ink-700">one
           income seen from two books</strong>, not two incomes. The work books describe the
-          picture — the sketch, the description, the price — and often never the cheque; the
+          picture (the sketch, the description, the price) and often never the cheque; the
           cash book records the cheque, and runs without a gap to 1967 where the work books are
           read in part. The cash book is therefore the fuller count of what his own work earned,
           and the work books’ figure is a floor beneath the same money, never added to it.
@@ -512,8 +513,8 @@ export function AccountsPage() {
           The ten best-paid illustration jobs, 1913–1925
         </h3>
         <p className="mt-1 max-w-3xl text-[14px] leading-relaxed text-ink-700">
-          One entry of the cash book each — the client’s line, what was drawn, what was billed
-          and what the cheque paid — ranked by what was charged. Prints and pictures sold in the
+          One entry of the cash book each: the client’s line, what was drawn, what was billed
+          and what the cheque paid, ranked by what was charged. Prints and pictures sold in the
           same years stand in the same book in the same shape and are left out by their words;
           this is the trade, not the volume. The book’s largest single illustration figure is the
           serial: four parts of « Sacrifice » for Everybodys’ at $200 apiece. Set beside them, the
@@ -581,25 +582,25 @@ export function AccountsPage() {
           <strong className="font-semibold text-ink-700">
             Book IV’s « still owed » is not all debt either
           </strong>
-          , and it is read high rather than low. {A.illustration.blankDescription} of its charges
-          describe nothing at all — most of them the water colours of leaves 71 to 73, numbered
-          down the column at a hundred apiece under one heading — and a figure with no words
-          beside it is as often a sum the writer ruled off under her own items as a price she
-          forgot to name. Where a cheque, a bill, a « less » line or a page total carried forward
+          , and it is read high, not low. {A.illustration.blankDescription} of its charges
+          describe nothing at all, most of them the water colours of leaves 71 to 73, numbered
+          down the column at a hundred apiece under one heading. A figure with no words beside it
+          is as often a sum the writer ruled off under her own items as a price she forgot to
+          name. Where a cheque, a bill, a « less » line or a page total carried forward
           stands under such a sum it is recognised and excluded, and so is a sum the cheque below
-          repeats to the cent even where the leaf’s own arithmetic disagrees with itself — leaf
+          repeats to the cent even where the leaf’s own arithmetic disagrees with itself: leaf
           122 rules off 305.49 over two items that make 278.49. A figure directly under a title
           that carries none of its own is that title’s price, and is charged with its words.
           What nothing on the leaf answers is counted as a charge and inflates both the gross and
           what looks unpaid: leaf 89’s foot sum of 3615.34, which adds an unreceipted fifteen
-          dollars in with the cheques, is the largest. That is stated here rather than smoothed.
+          dollars in with the cheques, is the largest. Nothing here smooths it over.
         </p>
 
         <h3 className="mt-8 font-serif text-[17px] text-ink-900">When each trade earned</h3>
         <p className="mt-1 max-w-3xl text-[14px] leading-relaxed text-ink-700">
-          One bar to a year, each trade to its own scale — the point is the shape and the span,
-          not the height, because a twenty-dollar line drawing and a three-thousand-dollar canvas
-          would flatten each other on one axis.
+          One bar to a year, each trade to its own scale. What the chart shows is the shape and
+          the span, not the height, because a twenty-dollar line drawing and a
+          three-thousand-dollar canvas would flatten each other on one axis.
         </p>
         <Spans activities={A.activities} />
         <p className="prose-note mt-3 max-w-3xl">
@@ -616,7 +617,7 @@ export function AccountsPage() {
         <p className="prose-note mt-2 max-w-3xl">
           Two bars to a year, to one scale throughout and both net of the dealer’s commission:
           the upper is what the year <em>sold</em>, the lower what it{' '}
-          <em>collected</em> — cheques that cleared in that year, whatever year the sale was
+          <em>collected</em>: cheques that cleared in that year, whatever year the sale was
           made. Where the lower bar is the longer, the year was paid for work it did not do:
           1931 collects $4,280 against $232 sold, because the two big canvases of 1930 were paid
           for then. The shape is the archive’s, not a reading of it: the oils sell from 1928, the
@@ -686,7 +687,7 @@ export function AccountsPage() {
           <p className="prose-note mt-2 max-w-3xl">
             {A.duplicates.count === 1 ? 'One sale was' : `${A.duplicates.count} sales were`}{' '}
             written into two volumes and {A.duplicates.count === 1 ? 'is' : 'are'} counted once,
-            here and in every total above —{' '}
+            here and in every total above:{' '}
             {A.duplicates.sample.map((d) => d.work).join(', ')}. Jo Hopper cross-referenced{' '}
             {A.duplicates.count === 1 ? 'it' : 'them'} herself. Left alone,{' '}
             {A.duplicates.count === 1 ? 'it' : 'they'} would rank at exactly twice what{' '}
@@ -732,7 +733,7 @@ export function AccountsPage() {
         <h2 className="font-serif text-xl text-ink-900">Who was on the other side</h2>
         <p className="mt-2 max-w-3xl text-[14px] leading-relaxed text-ink-700">
           Two rankings, and they are not the same question. The name beside the price on an
-          etchings leaf is almost always the <em>dealer</em> — « Keppel 30&nbsp;-&nbsp;1/3 » — and
+          etchings leaf is almost always the <em>dealer</em>, « Keppel 30&nbsp;-&nbsp;1/3 », and
           what he did with the print was sell it. The person who took it home is named only where
           Jo Hopper happened to know, and that is why the second table is the shorter one: it is
           short because the ledger usually did not record a buyer, not because the pictures went
@@ -740,7 +741,7 @@ export function AccountsPage() {
         </p>
         <p className="prose-note mt-2 max-w-3xl">
           Net is what the <em>Hoppers</em> kept, on both tables. The dealers’ column is therefore
-          not the dealer’s own take and cannot be read as one — it says how much of the archive
+          not the dealer’s own take and cannot be read as one. It says how much of the archive
           passed through that name.
         </p>
         <p className="prose-note mt-2 max-w-3xl">{A.parties.note}</p>
@@ -767,7 +768,7 @@ export function AccountsPage() {
               <p className="mt-1 text-[12.5px] text-ink-500">{t.caption}</p>
               {t.rows.length === 0 ? (
                 <p className="prose-note mt-3">
-                  Nothing here yet — no batch transcribed so far names one.
+                  Nothing here yet: no batch transcribed so far names one.
                 </p>
               ) : (
                 <table className="mt-3 w-full text-[13.5px]">
@@ -819,7 +820,7 @@ export function AccountsPage() {
         <p className="prose-note mt-5 max-w-3xl">
           {A.parties.namedNobody} of the {A.parties.counted} counted sales name nobody the
           transcriptions have tagged, and a further {A.parties.ambiguous} write only a surname
-          that more than one party could answer to — « Rockefeller » where three are on record,
+          that more than one party could answer to: « Rockefeller » where three are on record,
           « Hartford » where the word is as often the Connecticut city as the Californian buyer.
           Those rows are reported rather than credited to a guess, which is why the two tables
           together account for well under half the sales above.
@@ -834,15 +835,15 @@ export function AccountsPage() {
           somebody owed the Hoppers money. That gap is the whole difference between an accrual
           account and a cash one, and on these leaves it is not a rounding: the longest wait in
           what has been transcribed is a watercolour left at the Rehn Gallery in October 1924 and
-          paid for in June 1962 — thirty-eight years.
+          paid for in June 1962, thirty-eight years later.
         </p>
         <p className="prose-note mt-2 max-w-3xl">{A.receivableNote}</p>
         <p className="prose-note mt-2 max-w-3xl">
           The last column is deliberately not headed <em>owed</em>. It is everything the leaves
           have not followed to a cheque, and the section at the top of this page splits that in
           two: of the ${money(A.years.reduce((n, y) => n + y.net, 0))} accrued here, only what
-          carries a receipt date can be called settled or unsettled at all, and the rest — nearly
-          two thirds — is a row that says nothing either way. A debt and a silence run together in
+          carries a receipt date can be called settled or unsettled at all, and the rest, nearly
+          two thirds of it, is a row that says nothing either way. A debt and a silence run together in
           this column because the running total cannot tell them apart; the cards above can.
         </p>
         <table className="mt-4 w-full max-w-3xl text-[13.5px]">
@@ -883,7 +884,7 @@ export function AccountsPage() {
           <strong className="font-semibold">Costs.</strong> There is no expense column anywhere in
           the transcribed sheets, because these are sales ledgers: they record what came in.
           Canvas, paint, copper plates, the printer, the Truro house, the summers at Gloucester,
-          the 1925 journey to Santa Fe, the years in Paris — none of it is costed anywhere on
+          the 1925 journey to Santa Fe, the years in Paris: none of it is costed anywhere on
           these leaves. Searching all {A.coverage.sheets} transcribed sheets for an outgoing
           turns up exactly two lines, and one of them is income: a New York State sales tax of $15
           at one per cent on Night Windows, and an insurance payment of $1,000{' '}
@@ -902,8 +903,8 @@ export function AccountsPage() {
         <p className="prose-note mt-3 max-w-3xl">
           An estimate of the rest would have to come from outside the archive, and that is not
           this page’s to make. Where a named source states such a figure it belongs in a work’s
-          note, carrying that source — never in a table derived from the sheets, where it would
-          be indistinguishable from something Jo Hopper wrote down.
+          note, carrying that source, and never in a table derived from the sheets, where it
+          would be indistinguishable from something Jo Hopper wrote down.
         </p>
       </section>
 
@@ -911,10 +912,10 @@ export function AccountsPage() {
         <h2 className="font-serif text-xl text-ink-900">What the black notebook costs</h2>
         <p className="mt-2 max-w-3xl text-[14px] leading-relaxed text-ink-700">
           The ledgers record what came in; the black notebook, a studio memorandum book, is where
-          Josephine Hopper wrote down some of what went out — the frame makers’ bills, the
+          Josephine Hopper wrote down some of what went out: the frame makers’ bills, the
           insurance on the Truro cottage, water colour paper by the pound, the studio painted,
-          a phonograph, two wrist watches and their repairs — and the few sums that came in, all
-          of them hers. They are given here as she wrote them, and{' '}
+          a phonograph, two wrist watches and their repairs. It holds the few sums that came in
+          as well, all of them hers. They are given here as she wrote them, and{' '}
           <strong className="font-semibold">nothing is totalled</strong>: a sum of a frame bill of
           1958, a premium of 1947 and a watch repair of 1950 would be a figure nobody wrote and
           nothing could check. None of these enters the tables above, which are the ledgers’
@@ -967,7 +968,7 @@ export function AccountsPage() {
         <h2 className="font-serif text-xl text-ink-900">What the accrual basis cannot reach</h2>
         <p className="mt-2 max-w-3xl text-[14px] leading-relaxed text-ink-700">{A.limit}</p>
         <p className="prose-note mt-3 max-w-3xl">
-          {A.unparsed.count} rows are reported rather than counted — a sale whose year nothing on
+          {A.unparsed.count} rows are reported rather than counted: a sale whose year nothing on
           the leaf states, or a money column carrying writing that is not a figure in dollars.
           They are listed because a parser that silently skips what it cannot read produces a
           total that looks complete, and a total that looks complete is the one nobody re-checks.
@@ -1011,7 +1012,7 @@ export function AccountsPage() {
           A disagreement is not an error until somebody has looked. Every one of these so far is
           the ledger being richer than the check: a row that sold two impressions and recorded
           one receipt for both, a sale paid in two instalments, a third rounded up rather than
-          down. The check earns its place anyway — it is the cheapest thing that would catch a
+          down. The check earns its place anyway: it is the cheapest thing that would catch a
           misread digit.
         </p>
       </section>

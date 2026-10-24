@@ -198,7 +198,7 @@ export function Footer() {
       <div className="mx-auto max-w-6xl px-5 py-8 text-[12.5px] leading-relaxed text-ink-500">
         <p className="max-w-3xl">
           The sheets are from the <strong className="text-ink-700">Edward and Josephine Hopper
-          artist’s ledgers</strong>, Whitney Museum of American Art, 96.208–96.213 — gifts of
+          artist’s ledgers</strong>, Whitney Museum of American Art, 96.208–96.213, gifts of
           Lloyd Goodrich and museum purchases. Every image on this site is fetched from the
           Whitney’s own server as it is looked at; none is stored here.
         </p>

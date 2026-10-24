@@ -242,12 +242,12 @@ export function NotebookPage({ id }: { id: NotebookKey }) {
           <div className="mt-5 border-t border-ink-100 pt-4">
             <p className="prose-note max-w-3xl">
               Tags come from the <code>\keywords{'{}'}</code> line of the transcription, which is
-              their only source — so no tag can describe a sheet nobody has read. A notebook is one
+              their only source, so no tag can describe a sheet nobody has read. A notebook is one
               file with one such line, covering the notebook as far as it has been read:{' '}
               {tags[0].batches.length === 1
                 ? `sitting ${tags[0].batches[0]}`
                 : `sittings ${tags[0].batches.join(', ')}`}
-              . They are a way in, not a filter — unlike a ledger’s, they cannot narrow to one
+              . They are a way in, not a filter: unlike a ledger’s, they cannot narrow to one
               part of the book, because the line does not say which term came from which sitting.
             </p>
             <div className="mt-3 max-w-4xl">
@@ -269,7 +269,7 @@ export function NotebookPage({ id }: { id: NotebookKey }) {
           Read a sitting
         </h2>
         <p className="prose-note mt-1 max-w-3xl">
-          Twelve sheets to a sitting — the same span a ledger batch takes, and for the same reason:
+          Twelve sheets to a sitting, the same span a ledger batch takes and for the same reason:
           what one pass sustains before the reading quietly gets worse. The notebook is one file, so
           a sitting is a place to start rather than a document of its own. The transcript opens on
           the left and the Whitney’s photograph on the right; scrolling the one turns the other.
@@ -291,8 +291,8 @@ export function NotebookPage({ id }: { id: NotebookKey }) {
           </button>
           <span className="text-[12.5px] text-ink-400">
             {hasTranscript
-              ? 'opens at the first transcribed sheet — Escape closes it'
-              : 'opens at the first sheet — Escape closes it'}
+              ? 'opens at the first transcribed sheet; Escape closes it'
+              : 'opens at the first sheet; Escape closes it'}
           </span>
         </div>
       </section>
@@ -366,17 +366,17 @@ export function NotebookPage({ id }: { id: NotebookKey }) {
               beside the sheet it came from, in the same reading view the ledgers get: one file for
               the notebook under{' '}
               <code className="font-mono text-[12.5px]">transcripts/notebooks/{id}.tex</code>, read{' '}
-              <strong>in entries</strong> rather than in rows — each opened by the date as she wrote
-              it, with the date the transcriber assigns beside it, small, as the one editorial claim
-              an entry carries — and with the same apparatus as the ledgers: what was illegible,
-              what was read doubtfully, what she struck, and whose hand.
+              <strong>in entries</strong> rather than in rows. Each is opened by the date as she
+              wrote it, with the date the transcriber assigns beside it, small, as the one
+              editorial claim an entry carries, and with the same apparatus as the ledgers: what
+              was illegible, what was read doubtfully, what she struck, and whose hand.
             </p>
             <p className="mt-3">
               <a href={url('/transcripts/_specimen/notebook.html')} className={A}>
                 See the specimen ↗
               </a>{' '}
-              — a page in that shape that transcribes nothing, so the layout can be checked before
-              any reading is published.
+              is a page in that shape that transcribes nothing, so the layout can be checked
+              before any reading is published.
             </p>
           </div>
         )}
@@ -575,7 +575,7 @@ function NotebookReader({
                   This sheet is not in the transcription.
                 </p>
                 <p className="prose-note mt-2">
-                  Sitting {sitting} — sheets {span.first}–{span.last} of {sheets.length} — has
+                  Sitting {sitting}, sheets {span.first}–{span.last} of {sheets.length}, has
                   been read, and a sheet the file does not name is one the pass found nothing to
                   transcribe on: a cover, a blank leaf, an opening photographed to record that
                   something came loose. The photograph is on the right, at the resolution the

@@ -70,11 +70,11 @@ export function SchemaPage() {
         <h1 className="font-serif text-3xl text-ink-900">The schemas Jo Hopper kept</h1>
         <p className="mt-2 max-w-3xl text-[15px] leading-relaxed text-ink-700">
           Six volumes, four different record structures, fifty-four years, and not one of them
-          designed. This page reads them the way one would read a data model — what a record is,
-          what identifies it, what states it moves through, what the model cannot express — and
-          names the modern counterpart of each. The counterparts are <em>ours</em>. She was
+          designed. This page reads them the way one would read a data model: what a record is,
+          what identifies it, what states it moves through, what the model cannot express. It
+          names the modern counterpart of each, and the counterparts are <em>ours</em>. She was
           keeping accounts, not specifying a system, and the distance between those two things is
-          the most interesting thing on the page.
+          wide.
         </p>
         <dl className="mt-6 flex flex-wrap gap-x-10 gap-y-4">
           <Stat n={SHEETS.length} label="sheets in the archive" />
@@ -101,7 +101,7 @@ export function SchemaPage() {
         <p className="mt-3 max-w-3xl text-[14.5px] leading-relaxed text-ink-700">
           It also fixes who wrote what, and the division is sharper than it sounds. Edward drew
           the record sketch and lettered the title and the plate size above it; Jo wrote
-          everything else — the columns, the prices, the buyers, the anecdotes, the corrections.
+          everything else: the columns, the prices, the buyers, the anecdotes, the corrections.
           So every transcription attributes its passages to a hand, and the corpus so far holds{' '}
           <span className="tabular">{(totals.hands.jo ?? 0).toLocaleString('en-US')}</span> in
           hers, <span className="tabular">{totals.hands.later ?? 0}</span> in the later curatorial
@@ -110,11 +110,11 @@ export function SchemaPage() {
         </p>
         <p className="prose-note mt-4 max-w-3xl">
           The count for Edward’s hand is{' '}
-          <span className="tabular">{totals.hands.edward ?? 0}</span>, and that is not an
-          oversight — it is the schema showing through. His contribution is not prose to be
-          attributed but structure to be marked: it is the{' '}
+          <span className="tabular">{totals.hands.edward ?? 0}</span>, and that is the schema
+          showing through, not an oversight. His contribution is structure, marked by macros of
+          its own: the{' '}
           <span className="tabular">{totals.macros.sketch ?? 0}</span> record drawings and the
-          titles that head the work blocks, which carry their own macros. The vocabulary offers
+          titles that head the work blocks. The vocabulary offers
           four hands; the corpus uses three, because the fourth never wrote a sentence.
         </p>
       </section>
@@ -123,7 +123,7 @@ export function SchemaPage() {
         <h2 className="font-serif text-2xl text-ink-900">Four schemas, six volumes</h2>
         <p className="mt-2 max-w-3xl text-[14.5px] leading-relaxed text-ink-700">
           The volumes are not variants of one form. Each answers a different question, and the
-          shape of each follows from its question — which is why a parser written for one of them
+          shape of each follows from its question, which is why a parser written for one of them
           reads nothing in the next.
         </p>
         <div className="mt-5 overflow-x-auto">
@@ -159,7 +159,7 @@ export function SchemaPage() {
                 [
                   'book-iv',
                   'one commission, from order to cheque',
-                  'nothing — position in the book is the key',
+                  'nothing: position in the book is the key',
                   'a chronological journal of open items',
                 ],
                 [
@@ -176,7 +176,7 @@ export function SchemaPage() {
                 ],
                 [
                   'black-notebook',
-                  'nothing in particular — a memorandum, a list, a chronicle, a chart',
+                  'nothing in particular: a memorandum, a list, a chronicle, a chart',
                   'nothing, except the year in the chronicle',
                   'a personal notebook; the control, not a fifth schema',
                 ],
@@ -208,7 +208,7 @@ export function SchemaPage() {
         <h2 className="font-serif text-2xl text-ink-900">The four schemas, drawn</h2>
         <p className="mt-2 max-w-3xl text-[14.5px] leading-relaxed text-ink-700">
           The same volumes as entity-relationship diagrams. Every box, field and cardinality below
-          was read off a transcribed leaf, and a field quotes the cell that establishes it — an ER
+          was read off a transcribed leaf, and a field quotes the cell that establishes it. An ER
           diagram looks authoritative in exactly the way a table of figures does, so one invented
           attribute would be indistinguishable from a read one a year from now. Two of the
           conventions carry most of the argument: a <strong>dashed box</strong> is a table the leaf
@@ -230,11 +230,11 @@ export function SchemaPage() {
 
         <ol className="mt-5 max-w-3xl space-y-0">
           {[
-            ['Commissioned', 'the client and the date, in black — the obligation is incurred'],
+            ['Commissioned', 'the client and the date, in black: the obligation is incurred'],
             ['Itemised', 'what was drawn, one line each, with the price at the right'],
             ['Referenced', 'the client’s own order number, written beside the item'],
-            ['Billed', '« bill rendered », dated, still in black — a claim now exists'],
-            ['Settled', '« rec’d by check », dated, in red — and only this line is red'],
+            ['Billed', '« bill rendered », dated, still in black: a claim now exists'],
+            ['Settled', '« rec’d by check », dated, in red, and only this line is red'],
           ].map(([state, what], i, all) => (
             <li key={state} className="flex gap-4">
               <div className="flex flex-col items-center">
@@ -256,7 +256,7 @@ export function SchemaPage() {
         <div className="mt-2 grid gap-3 sm:grid-cols-3">
           <Card title="Colour is a status column">
             From May 1914 the convention is absolute and never breaks: entries and bills in black,
-            receipts in red — date, words and figure. One glance down a leaf says what has been
+            receipts in red: date, words and figure. One glance down a leaf says what has been
             paid. Today this is a status field, or a conditional format; there it is a second pen.
           </Card>
           <Card title="Order numbers are foreign keys">
@@ -273,8 +273,8 @@ export function SchemaPage() {
         <p className="prose-note mt-5 max-w-3xl">
           What it is not: double entry. There is no counter-account, no balance, no close of
           period, and no total for a year anywhere in the volume. It is single-entry cash
-          bookkeeping with an open-item receivables ledger laid over it — which is a more useful
-          thing to have than a trial balance, if what you want to know is who owed you what and
+          bookkeeping with an open-item receivables ledger laid over it, which is a more useful
+          thing to have than a trial balance if what you want to know is who owed you what and
           for how long.
         </p>
       </section>
@@ -288,7 +288,7 @@ export function SchemaPage() {
         <div className="mt-5 grid gap-3 sm:grid-cols-3">
           <Card title="The leaf number">
             Written on the paper by the Hoppers. What a citation cites, and what this site prints.
-            Not every sheet has one — <span className="tabular">{unnumbered}</span> of{' '}
+            Not every sheet has one: <span className="tabular">{unnumbered}</span> of{' '}
             <span className="tabular">{SHEETS.length}</span> carry no number at all, because
             nobody wrote one on a cover or a flyleaf.
           </Card>
@@ -307,13 +307,13 @@ export function SchemaPage() {
         </div>
         <ERDiagram model={ARCHIVE_MODEL} className="mt-5" />
         <p className="prose-note mt-1 max-w-3xl">
-          The archive’s own three tables — and the one place in any of this where a foreign key is
-          genuinely enforced.
+          The archive’s own three tables, and the one place in any of this where a foreign key
+          is genuinely enforced.
         </p>
         <p className="prose-note mt-4 max-w-3xl">
-          Each transcription joins two of the three explicitly —{' '}
+          Each transcription joins two of the three explicitly:{' '}
           <code className="font-mono text-[12.5px]">\sheet&#123;16853&#125;&#123;2&#125;</code>{' '}
-          means resource 16853 is the leaf numbered 2 — and{' '}
+          means resource 16853 is the leaf numbered 2. Then{' '}
           <code className="font-mono text-[12.5px]">npm run render</code> checks the pair against
           the Whitney’s own listing and <strong>fails the build on a disagreement</strong>. That
           is a foreign-key constraint, enforced at write time rather than hoped for. It is also
@@ -329,8 +329,8 @@ export function SchemaPage() {
           A price revised, a buyer who withdrew, an exhibition that fell through: she struck the
           line and left it legible, and wrote the new figure beside it. Nothing in these books is
           erased. That is an append-only history with a full audit trail, and it is the reason a
-          crossing-out is so often the more interesting half of an entry — a destructive edit
-          would have thrown away the fact that the sale nearly happened.
+          crossing-out is so often the more interesting half of an entry, since a destructive
+          edit would have thrown away the fact that the sale nearly happened.
         </p>
         <div className="mt-5 flex flex-wrap gap-x-10 gap-y-4">
           <Stat n={totals.macros.struck ?? 0} label="struck-out passages kept" />
@@ -341,8 +341,8 @@ export function SchemaPage() {
         <p className="prose-note mt-4 max-w-3xl">
           The last two are this project’s discipline rather than hers, and they follow the same
           principle one level up. An illegible figure is recorded as illegible and never filled
-          in, because an invented figure is a transaction that did not happen — at a price nobody
-          paid, to a buyer who never bought — and a table looks like data in a way that prose does
+          in, because an invented figure is a transaction that did not happen, at a price nobody
+          paid, to a buyer who never bought, and a table looks like data in a way that prose does
           not. See <a href={url('/method/')} className="text-brand-700 hover:underline">Method</a>{' '}
           for the whole apparatus.
         </p>
@@ -352,8 +352,8 @@ export function SchemaPage() {
         <h2 className="font-serif text-2xl text-ink-900">Dealers/Etchings is a second index</h2>
         <p className="mt-2 max-w-3xl text-[14.5px] leading-relaxed text-ink-700">
           The same prints that Book I records plate by plate appear again in Dealers/Etchings
-          organised by whose hands they passed through — Keppel, Kraushaar, Kennedy, the Downtown
-          Gallery, the Weyhe Book Shop, Vickery Atkins &amp; Torrey each get a leaf, and the
+          organised by whose hands they passed through: Keppel, Kraushaar, Kennedy, the Downtown
+          Gallery, the Weyhe Book Shop and Vickery Atkins &amp; Torrey each get a leaf, and the
           impressions move down it. Nothing new is recorded. It is one dataset given a second
           access path because the first one answered the wrong question, which is what a secondary
           index is for, and it is the clearest evidence on the whole shelf that she was thinking
@@ -361,7 +361,7 @@ export function SchemaPage() {
         </p>
         <p className="prose-note mt-4 max-w-3xl">
           Its leaves are numbered from 51, because the volume was begun in the middle of a book
-          already partly used — an offset that means something to whoever wrote it and nothing to
+          already partly used, an offset that means something to whoever wrote it and nothing to
           anyone else. Two of its leaves are written across the page rather than down it and were
           photographed turned.
         </p>
@@ -400,7 +400,7 @@ export function SchemaPage() {
               <em>{w}</em>
             </span>
           ))}{' '}
-          are now credited only where the full name appears — and every one of them was found by
+          are now credited only where the full name appears, and every one of them was found by
           reading the rows the surname had wrongly matched, not by reasoning about names.
         </p>
       </section>
@@ -408,8 +408,8 @@ export function SchemaPage() {
       <section className="border-b border-ink-200 py-8">
         <h2 className="font-serif text-2xl text-ink-900">The black notebook is not a schema</h2>
         <p className="mt-2 max-w-3xl text-[14.5px] leading-relaxed text-ink-700">
-          Josephine Hopper’s black notebook is read here too — {nbRead} sheets, one file — and it
-          is the control the six volumes need. It has no record type, no key and no column that
+          Josephine Hopper’s black notebook is read here too, {nbRead} sheets in one file, and
+          it is the control the six volumes need. It has no record type, no key and no column that
           means the same thing twice: a phonograph’s part numbers, French phrases, the tenants of
           the house, a temperature chart, a recipe, forty names with ticks. It is a memorandum
           book, and its modern counterpart is the file a person keeps for themselves, not a
@@ -425,20 +425,20 @@ export function SchemaPage() {
         )}
         <p className="mt-4 max-w-3xl text-[14.5px] leading-relaxed text-ink-700">
           Three things in it are nonetheless structured, and each shows what a structure was for
-          when she reached for one. The year chronicle is the one keyed list in the book — one
-          line to a year, 1961 back to 1906 on three pages and 1941 forward to 1958 on four —
-          and the key exists because the question it answers is « where were we in 1943 ». The
+          when she reached for one. The year chronicle is the one keyed list in the book, one
+          line to a year, 1961 back to 1906 on three pages and 1941 forward to 1958 on four, and
+          the key exists because the question it answers is « where were we in 1943 ». The
           mailing lists carry a tick against each name, a boolean field, with a key written at
           the foot; the key on page 52 says « came or wrote » and the key on page 53 says
           « wrote » with a double tick for « came », and neither governs the other page. And she
-          ruled a table exactly where there were columns of figures — an eye test, his suit
-          measurements, a frame bill with model, size, finish and price — and nowhere else. The
+          ruled a table exactly where there were columns of figures (an eye test, his suit
+          measurements, a frame bill with model, size, finish and price) and nowhere else. The
           rest is prose, because the rest was for her.
         </p>
         <p className="prose-note mt-4 max-w-3xl">
           Its figures are read off the same census as the volumes’ and kept out of the totals
           above, which are the six ledgers’ alone. What the notebook adds to the ledgers’
-          specification — frames, paper, what a frame shows of a canvas, what things cost — is on
+          specification (frames, paper, what a frame shows of a canvas, what things cost) is on
           the{' '}
           <a href={url('/technique/')} className="text-brand-700 hover:underline">
             Technique
@@ -461,7 +461,7 @@ export function SchemaPage() {
           <Card title="One date where two events happened">
             Book II writes a single date to a sale and does not separate the day the work went out
             from the day the cheque came. It is booked at the sale, and no payment is invented out
-            of it — which is why{' '}
+            of it, which is why{' '}
             <span className="tabular">
               {accounts.receivable.at(-1)?.outstanding.toLocaleString('en-US')}
             </span>{' '}
@@ -470,8 +470,8 @@ export function SchemaPage() {
           <Card title="The date column means different things">
             On the oils leaves the first column dates the sale; on the etchings leaves it dates
             the exhibition, and a sale in that row has no date of its own but the day its cheque
-            cleared. The same column position carries two meanings, and only the header — where
-            there is one — says which.
+            cleared. The same column position carries two meanings, and only the header says
+            which, where there is one.
           </Card>
           <Card title="No column headings at all in Book IV">
             The pocket book’s four fields are the stationer’s printed rules, and nobody ever wrote
@@ -483,13 +483,13 @@ export function SchemaPage() {
             against each other: <span className="tabular">{accounts.arithmetic.checkable}</span>{' '}
             rows are checkable, <span className="tabular">{accounts.arithmetic.agree}</span> agree
             and <span className="tabular">{accounts.arithmetic.disagree}</span> do not. A
-            disagreement is reported and never corrected — it most often means a figure was
+            disagreement is reported and never corrected. It most often means a figure was
             misread, and it points at the row to go back to.
           </Card>
         </div>
         <p className="prose-note mt-5 max-w-3xl">
-          One last time, because it is the whole caveat of this page: none of this vocabulary is
-          hers. She did not have a schema, an authority file or a state machine; she had a pen, a
+          None of this vocabulary is hers, which is the whole caveat of this page. She did not
+          have a schema, an authority file or a state machine; she had a pen, a
           second pen in red, and the habit of writing things down before they left the studio.
           That the habit turns out to be legible as a data model fifty years later is a fact about
           how much structure careful bookkeeping carries, not a claim that she was doing something
@@ -552,7 +552,7 @@ function Workbench() {
           <h4 className="font-serif text-lg text-ink-900">Keep this book yourself</h4>
           <p className="mt-1 max-w-3xl text-[13.5px] leading-relaxed text-ink-600">
             The fields below are this volume’s columns and nothing else. Write a line and it goes
-            onto the leaf in the pen the book would have used — which is the quickest way to feel
+            onto the leaf in the pen the book would have used, which is the quickest way to feel
             how much of the record is carried by the notation and how little by the form.{' '}
             <strong>It is a sandbox.</strong> What you type stays in your browser, and no figure
             that was not read off a photographed sheet may ever enter the edition.

@@ -190,9 +190,12 @@ export function TechniquePage() {
   const top = useMemo(() => F.sizes.slice(0, 8), []);
   const landscape = F.byOrientation.find((o) => o.orientation === 'landscape')!;
   const portrait = F.byOrientation.find((o) => o.orientation === 'portrait')!;
-  // Named rather than counted. Three exceptions in a hundred and sixty-five are
-  // worth pointing at, and one of them — the ± on the Paris watercolours — is
-  // an approximation she wrote herself rather than a measured sheet.
+  const square = F.byOrientation.find((o) => o.orientation === 'square');
+  // Named as well as counted: the exceptions are few enough to point at, and
+  // one of them, the ± on the Paris watercolours, is an approximation she
+  // wrote herself rather than a measured sheet. The count comes off the census,
+  // never off this prose.
+
   const portraitNames = useMemo(
     () =>
       F.sizes
@@ -214,12 +217,12 @@ export function TechniquePage() {
         <p className="mt-2 max-w-3xl text-[15px] leading-relaxed text-ink-700">
           The two things the leaves state about a work that are not about money: what it was made
           of, and what shape it was. Both stand under the title, in the same words, leaf after
-          leaf for thirty years — and neither is a remark about the picture. The description, the
+          leaf for thirty years, and neither is a remark about the picture. The description, the
           buyer and the cheque are all remarks. These are the specification.
         </p>
         <p className="mt-2 max-w-3xl text-[15px] leading-relaxed text-ink-700">
           They come from opposite hands. The <strong>size is Edward Hopper’s</strong>, lettered
-          beside his own record drawing — the inside cover of Book I says the drawings in the
+          beside his own record drawing; the inside cover of Book I says the drawings in the
           books are his. The <strong>formula is Josephine Hopper’s</strong>, like every other word
           written here. So this page holds his measurement of an object and her record of his
           practice, and what the two share is that neither can be wrong about an event, because
@@ -233,7 +236,7 @@ export function TechniquePage() {
         <h2 className="font-serif text-2xl text-ink-900">What he painted with</h2>
         <p className="mt-2 max-w-3xl text-[14px] leading-relaxed text-ink-700">
           From Book II onward nearly every work leaf carries a short block naming the colourman,
-          the canvas and its priming, the white, the oil and the thinner — in that order, and
+          the canvas and its priming, the white, the oil and the thinner, in that order and
           usually in four lines. {M.worksWithFormula} of the {M.works} work headings read so far
           carry one. It is the only surviving statement of what was on the palette on a given day.
         </p>
@@ -261,7 +264,7 @@ export function TechniquePage() {
           year, its size standing for how many works that year names it. Read down the page and
           the changes are plain: Rembrandt colours and zinc white in poppy oil at the start,
           Winsor &amp; Newton and flake white in linseed oil and turpentine from the middle 1940s
-          to the end, and underneath them the canvas turning over — National, then Herga — with
+          to the end, and underneath them the canvas turning over, National and then Herga, with
           the priming going from double to single as it does.
         </p>
         <p className="prose-note mt-2 max-w-3xl">{M.dating}</p>
@@ -355,9 +358,9 @@ export function TechniquePage() {
       <section className="border-b border-ink-200 py-8">
         <h2 className="font-serif text-xl text-ink-900">The formulae he came back to</h2>
         <p className="mt-2 max-w-3xl text-[14px] leading-relaxed text-ink-700">
-          Not the ingredients but the whole recipes: the set of materials one leaf names, counted
-          as a set. This is the nearest thing the archive has to a statement of habit, and the
-          commonest of them stands on {M.formulae[0]?.works ?? 0} leaves.
+          Whole recipes rather than single ingredients: the set of materials one leaf names,
+          counted as a set. This is the nearest thing the archive has to a statement of habit,
+          and the commonest of them stands on {M.formulae[0]?.works ?? 0} leaves.
         </p>
         <ul className="mt-4 max-w-3xl">
           {topFormulae.map((f) => (
@@ -394,7 +397,7 @@ export function TechniquePage() {
         <p className="prose-note mt-3 max-w-3xl">
           {M.formulae.length - topFormulae.length} further combinations occur once each and are
           not listed. A formula here is what one leaf happens to write down, so a leaf that names
-          the white and not the oil makes a shorter formula than a leaf that names both — the
+          the white and not the oil makes a shorter formula than a leaf that names both. The
           list is of what was recorded, not of what was in the room.
         </p>
       </section>
@@ -503,10 +506,13 @@ export function TechniquePage() {
           Width across, height up, one dot to a format and its area standing for how many works
           were made at it. The diagonal is where a picture would be square, and{' '}
           <strong>almost nothing rises to it</strong>: {landscape.works} of the {F.counted} works
-          read so far are wider than they are tall. Three are not — they are the only dots above
-          the line, and they are {portraitNames} — and not one work in the archive is square. The
-          clusters below are the trades: etching plates down in the corner, watercolours through
-          the middle, the late oils out at the top right.
+          read so far are wider than they are tall. The {portrait.works} that are not sit at{' '}
+          {portrait.formats} formats, the only dots above the line: {portraitNames}.{' '}
+          {square && square.works > 0
+            ? `${square.works} of the works read so far are square.`
+            : 'Not one work in the archive is square.'}{' '}
+          The clusters below are the trades: etching plates down in the corner, watercolours
+          through the middle, the late oils out at the top right.
         </p>
 
         <div className="mt-5 overflow-x-auto">
@@ -573,7 +579,7 @@ export function TechniquePage() {
               fill="var(--color-ink-500)"
               transform="rotate(-33 355 195)"
             >
-              square — nothing reaches it
+              square: nothing reaches it
             </text>
 
             {F.sizes.map((s) => (
@@ -754,13 +760,13 @@ export function TechniquePage() {
           because that is what a studio memorandum book is for: between 1948 and 1961 she wrote
           down the frame makers and their bills, the frames standing in the rack by size and by
           the picture they fitted, what a frame shows of a canvas, the sheet sizes of water
-          colour paper and mat board and what they cost by the pound, and — taken down with
-          Bertram Hartman — how to finish a plain wood frame.
+          colour paper and mat board and what they cost by the pound, and, taken down with
+          Bertram Hartman, how to finish a plain wood frame.
         </p>
         <p className="prose-note mt-2 max-w-3xl">
-          Two cautions. The pictures are mostly hers — the frames list her own show of 1958 and
-          her water colours, with Edward Hopper’s Chop Suey and Shakespeare at Dusk among them —
-          and the sizes are of frames and mats rather than of works, so none of them enters the
+          Two cautions. The pictures are mostly hers: the frames list her own show of 1958 and
+          her water colours, with Edward Hopper’s Chop Suey and Shakespeare at Dusk among them.
+          The sizes are of frames and mats rather than of works, so none of them enters the
           formats census above, which stays his hand. And the register is declared by hand and
           checked against the page: every entry below carries a pattern that{' '}
           <code className="font-mono text-[12px]">scripts/framing.mjs</code> must find on a

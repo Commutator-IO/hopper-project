@@ -219,6 +219,16 @@ function receiptIn(text) {
 /* --------------------------------------------------------------- go */
 
 const files = readTranscripts(root);
+/**
+ * The ledger files alone, which is what this page's coverage is a fraction of.
+ *
+ * `readTranscripts` returns the notebooks too, and they belong in `files`
+ * because the spending register is read out of one of them. They do not belong
+ * in `coverage`: a notebook is another document, it has no ruled sale row and
+ * contributes no entry here, and counting its sittings gave a numerator of 667
+ * against the ledgers' 504. Nothing a reader could check made sense of that.
+ */
+const ledgerFiles = files.filter((f) => f.ledger !== 'notebooks');
 const entries = [];
 const unparsed = [];
 /**
@@ -418,7 +428,7 @@ for (const file of files) {
       if (exhibitionDated && sales.length) {
         unparsed.push({
           reason:
-            'the date column of this leaf dates the exhibition, not the sale — the sale has no ' +
+            'the date column of this leaf dates the exhibition, not the sale; the sale has no ' +
             'date of its own, only the date its cheque cleared',
           receiptYear: yearOf(cells[cells.length - 1] ?? '') ?? null,
           ...where,
@@ -437,7 +447,7 @@ for (const file of files) {
         // safe automatic answer, so it is reported and left out of the totals.
         unparsed.push({
           reason:
-            'a group sale — one transaction written on the leaf of every work in the group, ' +
+            'a group sale: one transaction written on the leaf of every work in the group, ' +
             'so counting the per-work average here would multiply it',
           ...where,
           row: cells,
@@ -613,7 +623,7 @@ const iiiFigures = (text) =>
       if (!found.length) {
         unparsed.push({
           reason:
-            'a Book III work whose prose carries figures but no sale written as « price - 1/3 » — ' +
+            'a Book III work whose prose carries figures but no sale written as « price - 1/3 »; ' +
             'a museum sixth over the gallery third, a price with its payments, a prize',
           ...where,
           row: [passages.join(' ').replace(/\s+/g, ' ').slice(0, 160)],
@@ -1133,7 +1143,7 @@ const ivEntryTrace = new Map();
       if (working) {
         unparsed.push({
           reason:
-            'a Book IV row that works a sum in pencil across the columns — « 1800 + 560 | 53 » — ' +
+            'a Book IV row that works a sum in pencil across the columns, « 1800 + 560 | 53 », ' +
             'so the money cell holds the cents of the addition and not a figure of its own',
           ledger: row.ledger,
           batch: row.batch,
@@ -1223,7 +1233,7 @@ const ivEntryTrace = new Map();
         ivUnreadMoney++;
         unparsed.push({
           reason:
-            'a Book IV row whose money columns carry writing that is not a figure in dollars — ' +
+            'a Book IV row whose money columns carry writing that is not a figure in dollars: ' +
             'a sum in pounds sterling, a ditto standing for the sum above, or an expense the ' +
             'leaf writes with a minus sign in front of it',
           ledger: row.ledger,
@@ -1495,7 +1505,7 @@ const ivEntryTrace = new Map();
       unparsed.push({
         reason:
           'a money row in Book IV standing after a gap in the transcribed batches, so no year ' +
-          'can be carried to it — the volume states a year once and lets it run',
+          'can be carried to it; the volume states a year once and lets it run',
         ...r.where,
         work: null,
         row: r.cells,
@@ -2505,33 +2515,34 @@ const out = {
   limit:
     'The accrual basis reaches the oils and not the etchings, and the ledgers are the reason. ' +
     'On the oils leaves the first column dates the sale. On the etchings leaves it dates the ' +
-    'exhibition — the header reads « Date | accepted / Refused | Exhibitions | Sold to, and ' +
-    'terms | Received » — and one line carries an impression\'s whole history, so a sale in it ' +
+    'exhibition. The header reads « Date | accepted / Refused | Exhibitions | Sold to, and ' +
+    'terms | Received », and one line carries an impression\'s whole history, so a sale in it ' +
     'has no date of its own but the day its cheque cleared. Those rows are in `unparsed` with ' +
     'their receipt year rather than dated wrongly, and a cash-basis account could be built from ' +
     'them without re-reading a leaf. Book II rules no columns at all, and it needs the other ' +
-    'half of the same rule: a leaf there is one work with one sale line — buyer, price and the ' +
-    'cut, the cheque, the date — so the date is in the last column and never in the first. It ' +
+    'half of the same rule: a leaf there is one work with one sale line, carrying buyer, price ' +
+    'and the cut, the cheque and the date, so the date is in the last column and never in the ' +
+    'first. It ' +
     'is read there only on a leaf that rules nothing, only where the first column dates nothing, ' +
     'and only where the last cell holds a date and nothing besides.',
   coverage: {
-    ledgersTranscribed: [...new Set(files.map((f) => f.ledger))],
+    ledgersTranscribed: [...new Set(ledgerFiles.map((f) => f.ledger))],
     ledgersCounted: [...new Set(entries.map((e) => e.ledger))].sort(),
-    batches: files.length,
-    sheets: files.reduce((n, f) => n + f.sheets.length, 0),
+    batches: ledgerFiles.length,
+    sheets: ledgerFiles.reduce((n, f) => n + f.sheets.length, 0),
     note:
       'Only the volumes and batches listed. Everything unread contributes nothing, and every ' +
       'figure here moves as batches land.',
     countedNote:
       'Transcribed and counted are not the same thing, and the difference is the ruling. Every ' +
-      'figure on this page is read out of a ruled row — a `ledgertable` in the .tex — because a ' +
+      'figure on this page is read out of a ruled row, a `ledgertable` in the .tex, because a ' +
       'row puts the price in one cell and the date in another, and the column a date stands in ' +
       'is what says whether it dates the sale or the cheque. Book III rules nothing and writes ' +
-      'the sale as a sentence, and one sentence only — « 6000 - 1/3 = 4000. Feb. 17 » — so its ' +
+      'the sale as a sentence, and one sentence only, « 6000 - 1/3 = 4000. Feb. 17 », so its ' +
       'works are read for that sentence and nothing else: the price, the third, the figure she ' +
       'writes for what is left, the date beside it. A passage with figures and no such sentence ' +
       'is reported below, not guessed at. Book V is still read here and counted nowhere: its ' +
-      'money is on the sheets, in the transcriptions, and outside these totals — and naming it ' +
+      'money is on the sheets, in the transcriptions, and outside these totals, and naming it ' +
       'is the point, since a total that quietly omitted it would look like a smaller number ' +
       'rather than a narrower one.',
   },
@@ -2549,7 +2560,7 @@ const out = {
     'The same money split by which trade earned it: Books I, II, III, V and the dealers\' book ' +
     'record Edward Hopper selling his own work, Book IV records him being paid for magazine and ' +
     'advertising drawings. Through the years transcribed the two barely overlap, which is the ' +
-    'point of separating them — the illustration income is the part the paintings books do not ' +
+    'point of separating them: the illustration income is the part the paintings books do not ' +
     'mention at all. Three buckets and not two: « not recorded » is money whose row states no ' +
     'receipt of any kind, and it is nearly all art, because the pocket book dates its cheques ' +
     'and the work books often do not. Reading it as debt would compare a silence with a sum.',
@@ -2596,7 +2607,7 @@ const out = {
       'a cheque follows it and the priced lines directly above add to it, or repeats it to the ' +
       'cent under a priced item when they do not; or where another item follows it and two or ' +
       'more priced lines above add to it, ' +
-      'which is the sum ruled off part-way down an entry — the oils totalled, then the water ' +
+      'which is the sum ruled off part-way down an entry: the oils totalled, then the water ' +
       'colours, and only then the commission. The leaf rules a line above every one of these and ' +
       'the transcription does not record the rule, so the rule is recovered from the arithmetic. ' +
       'A receipt standing directly under a « less » line, where the net would be written and ' +
@@ -2607,20 +2618,20 @@ const out = {
       'is a gallery account rather than an invoice book, and one sale is written down the leaf ' +
       'four or five times over: the items, their subtotal, « less commission », the net, « less ' +
       'photographs », the net again. Only the items are counted. A « less » line is a ' +
-      'subtraction and never a charge — this volume writes those words for the deduction and ' +
-      'for the figure it leaves indifferently — and what stands between it and the cheque is ' +
+      'subtraction and never a charge, since this volume writes those words for the deduction ' +
+      'and for the figure it leaves indifferently, and what stands between it and the cheque is ' +
       'that running net restated. A sum ruled off under the last cheque on a leaf, with nothing ' +
       'unsettled above it, is the leaf or the year carried and not a fresh debt. A figure ' +
       'written wholly inside a struck-out ' +
       'entry is neither charge nor receipt. Receipts are kept as their own stream: a cheque ' +
       'settles a run of work, not a line of it, and the runs overlap. The year is carried from ' +
-      'the last one the volume states — on a line of its own, in the date cell of a described ' +
+      'the last one the volume states: on a line of its own, in the date cell of a described ' +
       'row, or in pencil in the margin, which the edition records after the table.',
   },
   years,
   receivable,
   yearsNote:
-    'The art alone — Books I, II and the dealers\' book. The illustration income is in ' +
+    'The art alone: Books I, II and the dealers\' book. The illustration income is in ' +
     '`activities`, and is deliberately not added in here: these figures have meant the sale of ' +
     "Edward Hopper's own work since this file was first written, and quietly widening them " +
     'would change every total on the page without changing its label.',
@@ -2638,7 +2649,7 @@ const out = {
     attributed +
     ' of ' +
     deduped.length +
-    ' sale rows name a work at all — the rest carry a price on a line that names no title — so ' +
+    ' sale rows name a work at all, and the rest carry a price on a line that names no title, so ' +
     'this is a floor that moves with every batch transcribed, and a work absent from it may ' +
     'simply be on a leaf nobody has read.',
   instalments: {
@@ -2650,7 +2661,7 @@ const out = {
       '500 », « 2\'\' \'\' | 1700 », « 3\'\' \'\' | 300 », each with its third taken off and its own ' +
       'date. Read row by row that is three sales of one picture; read as she wrote it, it is one ' +
       'sale of 2500 paid in three parts, and the sale is booked once, on the first of them. What ' +
-      'identifies them is her words — a row that says « payment », or dittoes one that does — and ' +
+      'identifies them is her words, a row that says « payment » or dittoes one that does, and ' +
       'not the arithmetic alone. The water colour returned toward the purchase is not added in: ' +
       'it is valued at 500 here and was sold for 500 on leaf 71, where its own 333 1/3 is already ' +
       'booked to 1930, so counting it would be this reader adding what she did not add.',
@@ -2673,12 +2684,13 @@ const out = {
     ambiguous,
     counted: deduped.length,
     note:
-      'Who stands beside the price. On the etchings leaves that is almost always the dealer — ' +
-      '« Keppel 30 - 1/3 » — and the person who took the print home is named only where Jo ' +
+      'Who stands beside the price. On the etchings leaves that is almost always the dealer, ' +
+      '« Keppel 30 - 1/3 », and the person who took the print home is named only where Jo ' +
       'Hopper knew it, which is why the second table is the shorter one. The two are told apart ' +
       'by the facet the transcription itself declares: dealer:, against person: and collection:. ' +
-      'No string test could do it — « Corcoran Gallery » is a museum and « Downtown Gallery » is ' +
-      'a dealer — so a party nobody tagged cannot appear here however often the leaves sold to ' +
+      'No string test could do it, since « Corcoran Gallery » is a museum and « Downtown ' +
+      'Gallery » is a dealer, so a party nobody tagged cannot appear here however often the ' +
+      'leaves sold to ' +
       'them, and this ranks what has been tagged inside what has been transcribed.',
     matchNote:
       'A row is credited to a party when it carries that party\'s name or their surname. Two ' +

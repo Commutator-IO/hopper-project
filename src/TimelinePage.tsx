@@ -393,15 +393,15 @@ export function TimelinePage() {
         <h1 className="font-serif text-3xl text-ink-900">Timeline</h1>
         <p className="mt-2 max-w-3xl text-[15px] leading-relaxed text-ink-700">
           A reminder to keep beside a dated leaf: what year it is in, and what was happening in
-          it. Every entry names the source that states it and links to that page — nothing here
-          is written from memory, and where sources disagree the disagreement is printed rather
-          than resolved.
+          it. Every entry names the source that states it and links to that page. Nothing here
+          is written from memory, and where sources disagree the disagreement is printed, not
+          resolved.
         </p>
         <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-ink-700">
           Three kinds of source stand in the year sections, and the link after each entry says
           which: the Whitney&rsquo;s own pages; Josephine Hopper&rsquo;s black notebook, read
           here, where the link opens the page she wrote it on; and Madeleine Larson&rsquo;s typed
-          transcripts of the diaries at Provincetown — all five parts, read page by page off the
+          transcripts of the diaries at Provincetown, all five parts, read page by page off the
           scans and cited by the typescript&rsquo;s own page number. The diaries are hers, in her words, and are
           quoted rather than paraphrased.
         </p>
@@ -416,15 +416,15 @@ export function TimelinePage() {
         <p className="prose-note mt-3 max-w-3xl">
           <strong>The calendar is not a record of days Edward Hopper worked</strong>, and it is
           worth being blunt about that before looking at it, because a dense grid reads as
-          productivity. What is dated is a transaction &mdash; a cheque cleared, a bill
-          rendered, a plate sold. Josephine Hopper wrote almost every line of it. The data says
-          so itself: Sunday carries a sixth of the days a weekday does, and August is the
-          thinnest month in the year, because August is Truro and Gloucester with the dealers
-          left behind in New York. <strong>The painting season is the gap.</strong>
+          productivity. What is dated is a transaction: a cheque cleared, a bill rendered, a
+          plate sold. Josephine Hopper wrote almost every line of it. The data says so itself.
+          Sunday carries a sixth of the days a weekday does, and August is the thinnest month in
+          the year, because August is Truro and Gloucester with the dealers left behind in New
+          York. The painting season is the gap in this grid.
         </p>
         <p className="prose-note mt-3 max-w-3xl">
           A year lists two kinds of leaf, and what separates them is <strong>whose date it
-          is</strong> — not, any longer, whether anybody has read the sheet. Every volume has now
+          is</strong>, no longer whether anybody has read the sheet. Every volume has now
           been read
           {census.read !== null && (
             <>
@@ -437,17 +437,17 @@ export function TimelinePage() {
           <span className="rounded-full border border-relu-200 bg-relu-50 px-1.5 py-px text-relu-700">
             green
           </span>{' '}
-          leaves carry a year <strong>written on the leaf</strong> in Jo Hopper’s hand — in a
+          leaves carry a year <strong>written on the leaf</strong> in Jo Hopper’s hand: in a
           ruled date column where the leaf has one, and in the sentence that records the sale
           where it has not. Three of the six volumes rule no columns at all, so reading only the
-          columns would have shown them as read and dateless, which is a fact about their ruling
-          rather than about their contents. Green leaves today come from {greenLedgers}.{' '}
+          columns would have shown them as read and dateless, which says something about their
+          ruling and nothing about their contents. Green leaves today come from {greenLedgers}.{' '}
           <span className="rounded-full border border-ink-200 px-1.5 py-px text-ink-700">
             grey
           </span>{' '}
-          leaves are dated by the Whitney’s <em>own</em> descriptor — the cataloguer’s year,
-          arrived at without reading the hand — and that is Book IV and nothing else, because it
-          is a running account and its cataloguer had a date for every leaf. Book I’s
+          leaves are dated by the Whitney’s <em>own</em> descriptor, the cataloguer’s year,
+          arrived at without reading the hand. That is Book IV and nothing else, because it is a
+          running account and its cataloguer had a date for every leaf. Book I’s
           descriptors say « Page 56 [multiple works] » and name no year, which is why none of its{' '}
           {census.bookI} sheets appears in grey however much of it is transcribed. A volume’s
           range is never spread over its leaves to make the page look fuller.
@@ -457,10 +457,10 @@ export function TimelinePage() {
             Book IV having been read, grey has stopped standing in for a volume nobody had
             opened and become a second opinion. Of the {cross.dated} sheets whose descriptor
             names a year, {cross.read} now carry a year on the leaf as well: {cross.agree} agree
-            with the cataloguer and {cross.disagree} do not, and the disagreement is printed on
-            both rows rather than settled by preferring one. The other {cross.only} write a
-            month and a day under a year opened further up the run — there the descriptor is the
-            only year there is, which is why the grey row stays.
+            with the cataloguer and {cross.disagree} do not, and both rows print the
+            disagreement; neither year is preferred. The other {cross.only} write a month and a
+            day under a year opened further up the run. There the descriptor is the only year
+            there is, which is why the grey row stays.
           </p>
         )}
       </header>
@@ -550,15 +550,15 @@ export function TimelinePage() {
         </div>
 
         <p className="prose-note mt-4">
-          <a href={`#y${calYear}`} className="underline decoration-ink-300 underline-offset-2">
-            Read {calYear} below ↓
-          </a>{' '}
-          — the events, the sheets and the works for the year now open above. The reading is
+          The events, the sheets and the works for the year are now open above. The reading is
           derived: {STREAK.rowsWithMonthUnresolved} further rows name a month but yield no day
           and are counted rather than dropped, and {STREAK.yearRolls} dates in the whole corpus
           roll into the next year where a leaf runs December into January under a heading that
-          names both. Dates are transcribed as written — the ledgers are frequently out of
-          order, and none has been corrected to make a sequence work.
+          names both. Dates are transcribed as written; the ledgers are frequently out of order,
+          and none has been corrected to make a sequence work.{' '}
+          <a href={`#y${calYear}`} className="underline decoration-ink-300 underline-offset-2">
+            Read {calYear} below ↓
+          </a>
         </p>
       </section>
 
@@ -757,9 +757,9 @@ export function TimelinePage() {
         <h2 className="font-serif text-xl text-ink-900">Catalogue raisonné</h2>
         <p className="mt-2 max-w-3xl text-[15px] leading-relaxed text-ink-700">
           The strip above ends in 1995 and not at either death, because that is the year the
-          Whitney published Hopper’s catalogue raisonné — “a project twenty years in the
-          making,” by the museum’s own account. It is the reason these six books matter beyond
-          themselves: the standard listing of what Edward Hopper made was assembled while Jo
+          Whitney published Hopper’s catalogue raisonné, “a project twenty years in the making,”
+          by the museum’s own account. It is why these six books matter beyond themselves: the
+          standard listing of what Edward Hopper made was assembled while Jo
           Hopper’s own listing sat in the archive, and the research behind it became the Edward
           and Josephine Hopper Research Collection, “compiled by Whitney curators while preparing
           exhibitions of Hopper’s work and the Hopper Catalogue Raisonné.”
@@ -774,8 +774,8 @@ export function TimelinePage() {
             </dt>
             <dd className="mt-0.5 text-ink-700">
               Nearly three thousand items reached the Whitney when Jo Hopper died in 1968. The
-              ledgers are not credited to that: four of the six read “Gift of Lloyd Goodrich” —
-              the friend who organised the 1964 retrospective — and two were purchased, one with
+              ledgers are not credited to that: four of the six read “Gift of Lloyd Goodrich”,
+              the friend who organised the 1964 retrospective, and two were purchased, one with
               funds from an anonymous donor. Those credit lines are the museum’s and are printed
               unchanged beside each volume. <em>When</em> the six were accessioned is not
               something these pages state, and their numbers are not read here as a date.
@@ -787,10 +787,10 @@ export function TimelinePage() {
             </dt>
             <dd className="mt-0.5 text-ink-700">
               On page 59, under the heading « Owned by J.H. gift of E.H. », Josephine Hopper
-              lists eight of his drawings in her own possession — « Helen Hayes House - ‘Pretty
+              lists eight of his drawings in her own possession: « Helen Hayes House - ‘Pretty
               Penny’ preliminary to water color », « Light Battery at Gettysburg - preliminary »,
               « Girlie Show - preliminary, crayon », « Teddy N. on rug - seated - small penciled
-              drawing » — « Repacked Thu. Jan. 17" 61 ». It is a provenance statement in the
+              drawing », and under them « Repacked Thu. Jan. 17" 61 ». It is a provenance statement in the
               owner’s hand, three decades before the catalogue, and the only place in the archive
               where a preparatory drawing is tied to the canvas it prepared. The frames lists of
               pages 8, 18 and 122 name his canvases by the frames they stood in. Where a work the
@@ -807,10 +807,10 @@ export function TimelinePage() {
             <dt className="font-medium text-ink-900">The compiler is Gail Levin.</dt>
             <dd className="mt-0.5 text-ink-700">
               The Whitney’s account says when the catalogue raisonné appeared and how long it
-              took, and does not say who compiled it; the catalogue’s own title page does —{' '}
+              took, and does not say who compiled it. The catalogue’s own title page does:{' '}
               <em>Edward Hopper: A Catalogue Raisonné</em>, Gail Levin, Whitney Museum of American
-              Art with W. W. Norton, 1995 — and so does the published edition of these record
-              books, Deborah Lyons’s <em>Edward Hopper: A Journal of His Work</em> of 1997. For a
+              Art with W. W. Norton, 1995. So does the published edition of these record books,
+              Deborah Lyons’s <em>Edward Hopper: A Journal of His Work</em> of 1997. For a
               while this card said the name was not stated and left the gap standing; the gap was
               in the source consulted, not in the record, and a site whose whole method is marking
               which hand wrote what should name the hands that read these books before it.
@@ -818,8 +818,8 @@ export function TimelinePage() {
           </div>
         </dl>
         <p className="prose-note mt-4 max-w-3xl">
-          The Whitney has since published images of all six ledger books — “documenting his
-          career” — which is what this site reads.{' '}
+          The Whitney has since published images of all six ledger books, “documenting his
+          career”, and that is what this site reads.{' '}
           {['whitney-hoppers', 'whitney-resources'].map((k, i) => (
             <span key={k}>
               {i > 0 && ' · '}
@@ -860,24 +860,24 @@ export function TimelinePage() {
       <section className="border-t border-ink-200 py-8">
         <h2 className="font-serif text-xl text-ink-900">Works the ledgers name</h2>
         <p className="prose-note mt-2 max-w-3xl">
-          {WORKS.length} works, read out of the transcribed leaves themselves — a title is here
+          {WORKS.length} works, read out of the transcribed leaves themselves: a title is here
           because a leaf carries it in a <code>\work{'{}'}</code>, and for no other reason. Four
-          titles in Book I are refused for being holes rather than names: an initial under a
-          clipping is not a work. {WORKS.filter((w) => w.date).length} are dated, and the date is
-          always the museum’s, never the leaf’s — a leaf’s date column is the day a work went to
-          a dealer or a jury, which is often a decade off the year it was made. The
+          titles in Book I are refused, because an initial under a clipping is a hole and not a
+          name. {WORKS.filter((w) => w.date).length} are dated, and the date is always the
+          museum’s, never the leaf’s, since a leaf’s date column is the day a work went to a
+          dealer or a jury, which is often a decade off the year it was made.
           {' '}Of the rest, {WORKS.filter((w) => !w.date && w.ledgerYear).length} carries a date
           written on the leaf in Edward Hopper’s own hand (marked <span className="text-brand-700">*</span>),
           and {WORKS.filter((w) => !w.date && !w.ledgerYear && w.notLaterThan).length} carry a
-          bound rather than a date — <span className="text-ink-400">≤</span> means the work was
+          bound instead of a date: <span className="text-ink-400">≤</span> means the work was
           made no later than that year, because it is the earliest year the ledger records
           anything happening to it, and a plate cannot be sold before it is cut. The remaining{' '}
           {WORKS.filter((w) => !w.date && !w.ledgerYear && !w.notLaterThan).length} have nothing
           and stay that way.
         </p>
         <p className="prose-note mt-2 max-w-3xl">
-          Where Josephine Hopper’s black notebook names one of these works — a frame listed for
-          it, a drawing for it that she owned, its purchase — the mention is added to the work’s
+          Where Josephine Hopper’s black notebook names one of these works (a frame listed for
+          it, a drawing for it that she owned, its purchase), the mention is added to the work’s
           leaves as <span className="text-brand-700">notebook p. N</span> and opens the notebook
           at that page. The notebook adds no title of its own: its pictures are as often hers as
           his, and a title read out of a memorandum book would be a claim the ledgers do not make.
@@ -887,7 +887,7 @@ export function TimelinePage() {
         <p className="prose-note mt-2 max-w-3xl">
           <strong className="font-semibold text-ink-700">What is deliberately not done here:</strong>{' '}
           reading a date off the leaves either side. Book I’s etchings section is not in
-          chronological order — across the twenty works on leaves 2 to 44 that a museum dates, the
+          chronological order: across the twenty works on leaves 2 to 44 that a museum dates, the
           correlation between leaf number and year of making is r&nbsp;=&nbsp;−0.33, and leaf 16
           is 1918 sitting between 1923 and 1919. Interpolating from neighbours would produce
           confident wrong answers. The bound produces only what cannot fail to be true, and it was
@@ -1006,7 +1006,7 @@ export function TimelinePage() {
                 of it, unfolded, into the batch PDF. */}
             <p className="prose-note mt-1">
               The only prose on this site a reader cannot check by looking at the sheet, so every
-              sentence carries the source that states it. Open a note to see them — or read them
+              sentence carries the source that states it. Open a note to see them, or read them
               set out in full at the back of the batch’s PDF, which is where they go when this
               page is not to hand.
             </p>

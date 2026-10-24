@@ -452,6 +452,48 @@ well-formed with `xmllint` when it is installed.
 | `scripts/tei.mjs` | The transcription → TEI P5 |
 | `scripts/works.mjs` | Queries the Met and the Art Institute for works the ledgers name |
 
+### The card a shared link shows
+
+A link to this site posted on LinkedIn or in a chat window renders from its
+Open Graph tags. Every page carried a title, a description and a URL and no
+image, which is the grey box with a line of text under it.
+
+The image cannot be a leaf. The repository stores no photograph of the
+archive and commits none, and the rights are the Heirs' and the museum's. So
+`npm run og` draws the card instead, from what this project does own: its own
+ruling, its own palette, and its own counts, read from the manifest and the
+catalogue so that a card cannot claim a sheet nobody transcribed. It is
+compiled with Tectonic and rasterised at exactly 1200 by 630, the pipeline
+the article's figures already use, and written to `public/og.png`, which is
+generated and git-ignored like everything else derived.
+
+The same script fails the build when a page carries no `og:image`, reading
+the page list from `vite.config.ts` rather than a list of its own, so a tab
+added later cannot quietly start sharing as a grey box.
+
+### The dependencies, inventoried and re-scanned
+
+The build publishes a static site, so almost every package here runs once on a
+runner and never in a reader's browser. That is a reason to be careful with
+the few that do, not a reason to stop looking. `.github/workflows/sbom.yml`
+writes a CycloneDX inventory of the dependency tree and scans it against
+current vulnerability data.
+
+Two inventories are scanned, and not at the same times. The commit being
+checked is scanned when a change to the dependencies is pushed or proposed,
+which answers whether that change brings in something known to be bad. What
+the site is serving is scanned every Monday, because the advisories that
+concern a running site are published after it was built, and that is the
+question worth asking again when nothing on our side has changed. The second
+inventory is the one `deploy.yml` kept when it last built the site, and it is
+a separate thing from the first: a push whose Lean certificates or TEI
+validation fail changes `main` and not `hopper.commutator.io`.
+
+A finding that cannot be reached in what is served is recorded in
+`.github/vex.openvex.json` — the decision, its justification and its date, in
+the repository where a reader can see it — rather than silenced by a scanner
+setting.
+
 ### Why the transcript pane is an iframe
 
 The reading view carries a complete stylesheet of its own, so that a transcript

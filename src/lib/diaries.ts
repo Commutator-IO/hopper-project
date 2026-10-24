@@ -59,7 +59,7 @@ export const PAAM_PARALLELS: { notebook: string; part: string; page: number; wha
     notebook: 'black-notebook',
     part: 'Part V',
     page: 325,
-    what: 'a year chronicle of 1944 and 1945 in nearly the words of the notebook’s page 21 — the Salmagundi prize, the election to the Institute — with « xmas ’45 » where the notebook has « Xmas 44 »',
+    what: 'a year chronicle of 1944 and 1945 in nearly the words of the notebook’s page 21, the Salmagundi prize and the election to the Institute, with « xmas ’45 » where the notebook has « Xmas 44 »',
   },
 ];
 
