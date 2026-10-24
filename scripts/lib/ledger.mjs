@@ -60,7 +60,7 @@ export const workKey = (title) =>
 export const plainOf = (tex) =>
   tex
     .replace(/\\ill\{\}|\\ill\b/g, '')
-    .replace(/\\(uncertain|add|struck|emph|textit|textbf|texttt)\{/g, '{')
+    .replace(/\\(uncertain|add|supplied|struck|emph|textit|textbf|texttt)\{/g, '{')
     .replace(/\\hand\{[a-z]+\}\{/g, '{')
     .replace(/\\ink\{[a-z]+\}\{/g, '{')
     .replace(/\\ruledoff\b/g, '')
