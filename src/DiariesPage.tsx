@@ -39,9 +39,9 @@ export function DiariesPage() {
         </h1>
         <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-ink-700">
           The ledgers record what a work sold for and to whom. The diaries are the other half of
-          the same working life, and the ledgers’ own descriptive passages — the anecdotes Jo
-          Hopper wrote under pictures her husband would not discuss — are plainly continuous with
-          them. Four of them, digitised by the Whitney, are read here whole — every sheet that
+          the same working life, and the ledgers’ own descriptive passages, the anecdotes Jo
+          Hopper wrote under pictures her husband would not discuss, are plainly continuous with
+          them. Four of them, digitised by the Whitney, are read here whole: every sheet that
           carries writing, beside its photograph. The rest are not in this corpus, and this page
           is the account of what would have to be true before a single page of them was read
           here, and of the typed transcripts that already exist.
@@ -111,9 +111,9 @@ export function DiariesPage() {
           listing exactly as the ledgers were, one collection to a notebook. The titles are hers,
           as written on the cover or the first page; the dates and the scope notes are the
           Whitney’s. Each tab shows every sheet, fetched from the Whitney as it is looked at, with
-          the transcription beside it as far as one has been read — the count on each card is
+          the transcription beside it as far as one has been read, and the count on each card is
           read off the file. The coverage mark says only that PAAM publishes a typed transcript
-          for those years — not that it is of that notebook.
+          for those years, not that it is of that notebook.
         </p>
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           {NOTEBOOKS.map((n) => {
@@ -159,8 +159,8 @@ export function DiariesPage() {
           <p>
             The diaries are not, as the ledgers were, an unread hand waiting for a first pass.
             PAAM publishes <strong>typed transcripts</strong> of Josephine Hopper’s diaries in five
-            parts, the work of Madeleine Larson at PAAM — including, it says, diaries not in its
-            own collection — and holds microfilm images of the diaries from 1933 to 1965, which
+            parts, the work of Madeleine Larson at PAAM, including, it says, diaries not in its
+            own collection, and holds microfilm images of the diaries from 1933 to 1965, which
             it makes available to researchers on request. Gail Levin’s <em>Edward Hopper: An
             Intimate Biography</em> (1995) was written from the diaries and her catalogue raisonné
             of the same year from the record books, and the prior this site states for the
@@ -170,7 +170,7 @@ export function DiariesPage() {
             been.
           </p>
           <p>
-            The five parts, as PAAM shares them —{' '}
+            The five parts, as PAAM shares them:{' '}
             {PAAM_PARTS.map((p, i) => (
               <span key={p.part}>
                 {i > 0 && ' · '}
@@ -179,7 +179,7 @@ export function DiariesPage() {
                 </a>
               </span>
             ))}{' '}
-            — in{' '}
+            in{' '}
             <a href={PAAM_FOLDER_URL} target="_blank" rel="noreferrer" className={A}>
               one folder ↗
             </a>
@@ -217,15 +217,15 @@ export function DiariesPage() {
           </li>
           <li>
             <strong>The rights position, established independently.</strong> The ledgers’
-            position — © Heirs of Josephine N. Hopper, licensed by ARS, the Whitney holding the
-            object rights — is not assumed to carry over to a different document in a different
+            position (© Heirs of Josephine N. Hopper, licensed by ARS, the Whitney holding the
+            object rights) is not assumed to carry over to a different document in a different
             museum.
           </li>
           <li>
             <strong>What this site would add to PAAM’s transcripts</strong> rather than
-            duplicate: at the least, the apparatus — what was read, what was guessed, what is
-            illegible, whose hand — and a date that is the entry’s own subject rather than a leaf
-            number.
+            duplicate: at the least the apparatus, which is to say what was read, what was
+            guessed, what is illegible and whose hand, and a date that is the entry’s own subject
+            rather than a leaf number.
           </li>
           <li>
             <strong>The unit of work</strong> in place of the twelve-sheet batch, and whether the
@@ -253,7 +253,7 @@ export function DiariesPage() {
         <h2 className="font-serif text-2xl text-ink-900">Why the diaries are not a tab</h2>
         <p className="mt-2 max-w-3xl text-[14.5px] leading-relaxed text-ink-700">
           The header switches between the ledgers and the diaries before it shows anything else,
-          and the ledgers’ pages — the six volumes, the{' '}
+          and the ledgers’ pages, the six volumes, the{' '}
           <a href={url('/timeline/')} className={A}>
             timeline
           </a>
@@ -261,7 +261,7 @@ export function DiariesPage() {
           <a href={url('/accounts/')} className={A}>
             accounts
           </a>
-          , the schema — do not appear here. They are ways of reading one document in six
+          , and the schema, do not appear here. They are ways of reading one document in six
           volumes, and none of them could be built from a diary. Filing the diaries beside them
           would have made a notebook look like a seventh ledger.
         </p>

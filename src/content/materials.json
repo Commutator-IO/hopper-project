@@ -1,13 +1,13 @@
 {
   "basis": "the paint formula written on the leaf, read from \\hand{} bodies only",
   "note": "What the pictures were made of, as the leaves state it. From Book II onward nearly every work leaf carries a short block under the title naming the colourman, the canvas and its priming, the white, the oil and the thinner, in that order and in the same words for thirty years. It is the only surviving statement of what was on the palette on a given day, and unlike the size and the price it is neither a measurement of an object nor a report of an event: it is her hand recording his practice.",
-  "method": "Only the argument of \\hand{} is read — the words somebody wrote on the leaf. A transcription file also carries \\note{}, which is the transcriber's own prose, and \\marginal{}, whose body ends in an editorial gloss; both discuss materials constantly, and a count that read them would report that Winton is common because somebody remarked on how rare it is. Counted once per work, not once per mention: a leaf that abbreviates the colourman three times used one colourman.",
-  "normalisation": "Spellings are folded to one name for counting and published beside it. Chremnitz, Cremnitz and Crimnitz are one white; Winsor and Windsor one colourman; turpentine, tarpentine and terpentine one bottle. Nothing corrects the leaf. Words that mean a material in one sentence and something else in another are left out rather than guessed at — « canvas » is a support in the formula and a picture in the prose, so the makers and the priming are counted and the bare word is not.",
+  "method": "Only the argument of \\hand{} is read, the words somebody wrote on the leaf. A transcription file also carries \\note{}, which is the transcriber's own prose, and \\marginal{}, whose body ends in an editorial gloss; both discuss materials constantly, and a count that read them would report that Winton is common because somebody remarked on how rare it is. Counted once per work, not once per mention: a leaf that abbreviates the colourman three times used one colourman.",
+  "normalisation": "Spellings are folded to one name for counting and published beside it. Chremnitz, Cremnitz and Crimnitz are one white; Winsor and Windsor one colourman; turpentine, tarpentine and terpentine one bottle. Nothing corrects the leaf. Words that mean a material in one sentence and something else in another are left out rather than guessed at: « canvas » is a support in the formula and a picture in the prose, so the makers and the priming are counted and the bare word is not.",
   "dating": "A work is dated where she wrote « Painted in … 1950 » in the same statement, or where Edward put the year in the title line. Everything else is undated and stays out of the chronology. Dating a canvas by a sale date on the same leaf would date the paint by the year somebody bought the picture.",
-  "works": 270,
+  "works": 276,
   "worksWithFormula": 77,
-  "handsRead": 1631,
-  "looseHands": 1109,
+  "handsRead": 2313,
+  "looseHands": 1772,
   "dated": 43,
   "undated": 34,
   "groups": [
@@ -1418,7 +1418,7 @@
   ],
   "byLedger": {
     "book-i": {
-      "works": 69,
+      "works": 75,
       "withFormula": 0,
       "materials": {}
     },

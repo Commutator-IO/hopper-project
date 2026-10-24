@@ -271,7 +271,7 @@ export function Reader({
         <a
           href={url('/method/#glossary')}
           className="rounded-full border border-ink-200 px-2.5 py-0.5 text-[11.5px] text-ink-600 transition hover:border-ink-400"
-          title="Inv., Bklyn., Rec'd, « 30 - 1/3 » — what she wrote, and what it means"
+          title="Inv., Bklyn., Rec'd, « 30 - 1/3 »: what she wrote, and what it means"
         >
           Glossary
         </a>

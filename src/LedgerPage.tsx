@@ -107,7 +107,7 @@ export function LedgerPage({ id }: { id: LedgerKey }) {
           <div className="mt-5 border-t border-ink-100 pt-4">
             <p className="prose-note max-w-3xl">
               Tags come from the <code>\keywords{'{}'}</code> line of a transcription, which is
-              their only source — so no tag can describe a sheet nobody has read. Each one names
+              their only source, so no tag can describe a sheet nobody has read. Each one names
               the batches it was written in; choosing one narrows the sheet list below to those.
             </p>
             <div className="mt-3">
@@ -129,8 +129,8 @@ export function LedgerPage({ id }: { id: LedgerKey }) {
           Read a batch
         </h2>
         <p className="prose-note mt-1 max-w-3xl">
-          Twelve sheets to a batch — what one pass sustains against a ruled leaf forty lines
-          deep. The transcript opens on the left and the Whitney’s photograph on the right;
+          Twelve sheets to a batch, which is what one pass sustains against a ruled leaf forty
+          lines deep. The transcript opens on the left and the Whitney’s photograph on the right;
           scrolling the one turns the other.
         </p>
         <div className="mt-4">
@@ -141,7 +141,7 @@ export function LedgerPage({ id }: { id: LedgerKey }) {
       <section className="py-8">
         <h2 className="font-serif text-xl text-ink-900">Every sheet, in the order it was bound</h2>
         <p className="prose-note mt-1.5 max-w-3xl">
-          Each caption is the Whitney’s own File or Component Descriptor, unshortened — including
+          Each caption is the Whitney’s own File or Component Descriptor, unshortened, including
           the ones recording that a leaf is turned on its side, or that a sheet came loose between
           two others.
           {ledger.quotedBare && (
@@ -157,7 +157,7 @@ export function LedgerPage({ id }: { id: LedgerKey }) {
           <p className="mt-3 flex flex-wrap items-center gap-2 text-[13px] text-ink-700">
             <span>
               Showing the {shown.length} sheets of{' '}
-              {active.batches.length === 1 ? 'batch' : 'batches'} {active.batches.join(', ')} —
+              {active.batches.length === 1 ? 'batch' : 'batches'} {active.batches.join(', ')},
               the {active.batches.length === 1 ? 'one whose transcription carries' : 'ones whose transcriptions carry'}{' '}
               <strong className="font-medium">{active.tag}</strong>.
             </span>

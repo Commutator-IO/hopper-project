@@ -113,7 +113,7 @@ export function Cite({
   if (batch >= 1 && batch <= batchCount(all.length)) {
     rows.push({
       key: 'batch',
-      label: 'Batch — the transcription itself',
+      label: 'Batch: the transcription itself',
       text: citeBatch({ ledger, batch, all, state, pass: entry?.pass, transcribed: has(entry) }),
     });
   }
@@ -125,7 +125,7 @@ export function Cite({
       <button
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
-        title="A reference to copy — the leaf and the resource ref together, so the museum can be asked about it"
+        title="A reference to copy: the leaf and the resource ref together, so the museum can be asked about it"
         className={`rounded-full border px-2.5 py-0.5 text-[11.5px] transition ${
           open
             ? 'border-brand-400 text-brand-700'
@@ -142,7 +142,7 @@ export function Cite({
         // a panel wide enough to hold a citation is wider than what remains.
         <div className="absolute right-0 top-full z-10 mt-1.5 w-[min(34rem,calc(100vw-1.5rem))] rounded-card border border-ink-200 bg-white p-3 shadow-lg max-sm:fixed max-sm:inset-x-3 max-sm:bottom-3 max-sm:top-auto max-sm:mt-0 max-sm:max-h-[70vh] max-sm:w-auto max-sm:overflow-y-auto">
           <p className="mb-2.5 text-[11.5px] leading-relaxed text-ink-500">
-            The <strong>sheet</strong> is the default — one photograph, and the only unit with a
+            The <strong>sheet</strong> is the default: one photograph, and the only unit with a
             unique address. The <strong>leaf</strong> is what somebody holding the volume can find.
             The <strong>batch</strong> is for citing the transcription itself.
           </p>
@@ -152,7 +152,7 @@ export function Cite({
             ))}
           </div>
           <p className="prose-note mt-3 border-t border-ink-200 pt-2 text-[11.5px] leading-relaxed">
-            Each of these cites <em>a reading</em>, not a fact — which is why the pass that
+            Each of these cites <em>a reading</em>, not a fact, which is why the pass that
             produced it is named in the sentence. Readings here are corrected, and a corrected
             one keeps its address; until{' '}
             <a

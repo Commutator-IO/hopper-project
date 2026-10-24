@@ -130,7 +130,7 @@ export function IndexPage() {
             </h3>
             <p className="prose-note mt-2">
               Every entry comes from the <code>\keywords{'{}'}</code> line that closes a
-              transcription, which is the only source of tags in this project — there is no tags
+              transcription, which is the only source of tags in this project. There is no tags
               file and there will not be one. A term exists because somebody read the sheets and
               then wrote it. So the index covers{' '}
               <span className="tabular">{readLedgers}</span> of the{' '}
@@ -159,9 +159,9 @@ export function IndexPage() {
             </h3>
             <p className="prose-note mt-2">
               The facet is declared in the transcription and never guessed from the string. Where
-              two volumes placed the same name differently — Duncan Phillips is a person in Book I
-              and a collection in Book IV, and both are true of him — the term stands under both
-              headings and says so. Choosing one would be a reading, performed by a merge, in the
+              two volumes placed the same name differently, as Duncan Phillips is a person in
+              Book I and a collection in Book IV and both are true of him, the term stands under
+              both headings and says so. Choosing one would be a reading, performed by a merge, in the
               one place nobody would look for it.
             </p>
           </div>
@@ -181,7 +181,7 @@ export function IndexPage() {
             <p className="prose-note mt-1 max-w-3xl">
               The vocabulary is closed and deliberately small, so that a reader can find the
               museums without reading past the places; <span className="tabular">{facetsUsed}</span>{' '}
-              of its facets are in use, and one is not a facet at all —{' '}
+              of its facets are in use, and one is not a facet at all:{' '}
               <em>Not placed</em> is where a term stands that no reading placed. The counts are the
               corpus’s own, and a term placed under two facets is counted under both, which is why
               they sum past the <span className="tabular">{terms.length}</span> terms.

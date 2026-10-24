@@ -1,8 +1,8 @@
 {
   "basis": "the size written in the \\work{} heading, in Edward Hopper's hand",
-  "note": "The size is the one figure on these leaves the artist wrote himself — the inside cover of Book I says the drawings and their lettering are his and everything else is hers — and it is the only quantity in the archive that measures an object rather than reporting an event. Read from the heading only: sizes mentioned in the prose are remarks about a size rather than statements of one.",
-  "normalisation": "Nothing is rounded and nothing is reordered. 23 1/2 × 28 and 23 1/2 × 28 3/4 are two formats because they are two things she wrote, and the first figure stays the first figure — she writes height then width, so 35 × 60 is a very wide canvas and not a tall one. The fractions are parsed to numbers so the shapes can be plotted; the label keeps the figures as written.",
-  "headings": 270,
+  "note": "The size is the one figure on these leaves the artist wrote himself, since the inside cover of Book I says the drawings and their lettering are his and everything else is hers, and it is the only quantity in the archive that measures an object rather than reporting an event. Read from the heading only: sizes mentioned in the prose are remarks about a size rather than statements of one.",
+  "normalisation": "Nothing is rounded and nothing is reordered. 23 1/2 × 28 and 23 1/2 × 28 3/4 are two formats because they are two things she wrote, and the first figure stays the first figure: she writes height then width, so 35 × 60 is a very wide canvas and not a tall one. The fractions are parsed to numbers so the shapes can be plotted; the label keeps the figures as written.",
+  "headings": 276,
   "counted": 199,
   "formats": 78,
   "repeated": 34,
@@ -1677,7 +1677,7 @@
     ]
   },
   "unsized": {
-    "count": 71,
+    "count": 77,
     "note": "Work headings that state no size. Most are running-list leaves where the title stands alone and the measurement is in a column of its own, and a few are titles read only in part. Reported because they are the denominator: a format table drawn from the headings that happen to carry a size says nothing until you know how many did not.",
     "sample": [
       {
@@ -1814,46 +1814,46 @@
         "heading": "Shore Acres"
       },
       {
-        "ledger": "book-ii",
-        "leaf": "2",
-        "ref": 17332,
-        "title": "Dauphinée House",
-        "heading": "Dauphinée House."
+        "ledger": "book-i",
+        "leaf": "80",
+        "ref": 17529,
+        "title": "Hotel Room",
+        "heading": "Hotel Room"
       },
       {
-        "ledger": "book-ii",
-        "leaf": "2",
-        "ref": 17332,
-        "title": "Mrs. Scott's House",
-        "heading": "Mrs. Scott's House"
+        "ledger": "book-i",
+        "leaf": "80",
+        "ref": 17529,
+        "title": "The Camel's Hump",
+        "heading": "The Camel's Hump"
       },
       {
-        "ledger": "book-ii",
-        "leaf": "3",
-        "ref": 17965,
-        "title": "City Roofs",
-        "heading": "City Roofs -"
+        "ledger": "book-i",
+        "leaf": "80",
+        "ref": 17529,
+        "title": "N.Y., New Haven + Hartford",
+        "heading": "N.Y., New Haven + Hartford"
       },
       {
-        "ledger": "book-ii",
-        "leaf": "3",
-        "ref": 17965,
-        "title": "Ryder House",
-        "heading": "Ryder House"
+        "ledger": "book-i",
+        "leaf": "80",
+        "ref": 17529,
+        "title": "Room in Brooklyn",
+        "heading": "Room in Brooklyn"
       },
       {
-        "ledger": "book-ii",
-        "leaf": "4",
-        "ref": 18397,
-        "title": "Cape Cod Sunset",
-        "heading": "Cape Cod Sunset."
+        "ledger": "book-i",
+        "leaf": "81",
+        "ref": 18310,
+        "title": "Barber Shop",
+        "heading": "Barber Shop"
       },
       {
-        "ledger": "book-ii",
-        "leaf": "4",
-        "ref": 18397,
-        "title": "Sun on Prospect St",
-        "heading": "Sun on Prospect St."
+        "ledger": "book-i",
+        "leaf": "81",
+        "ref": 18310,
+        "title": "Room in N.Y",
+        "heading": "Room in N.Y."
       }
     ]
   }

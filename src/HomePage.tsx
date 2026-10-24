@@ -19,14 +19,15 @@ export function HomePage() {
         </h1>
         <p className="mt-5 max-w-3xl text-[16px] leading-relaxed text-ink-700">
           A reading and transcription workbench for the six artist’s ledgers at the Whitney
-          Museum of American Art — {SHEETS.length} digitised sheets, 1907 to 1967. Every
-          transcription sits beside the photograph it came from, so that any reading can be
-          checked against the hand it was read out of, on one screen.
+          Museum of American Art: {SHEETS.length} digitised sheets, 1907 to 1967. Every
+          transcription sits beside the photograph it came from, so any reading can be checked
+          against the hand it was read out of, on one screen.
           {read > 0 && read >= SHEETS.length - 8 && (
             <>
-              {' '}All six volumes are now transcribed: {read} of the {SHEETS.length} sheets, the
-              rest being back covers and the chipboard folded round Book IV — a first pass by a
-              machine, checked by a person leaf by leaf nowhere yet, and open for correction.
+              {' '}All six volumes are now transcribed: {read} of the {SHEETS.length} sheets. The
+              rest are back covers and the chipboard folded round Book IV. It is a first pass by a
+              machine. No batch has yet been checked by a person leaf by leaf, and every reading
+              is open for correction.
             </>
           )}
         </p>
@@ -45,13 +46,13 @@ export function HomePage() {
           <div className="space-y-3 text-[14.5px] leading-relaxed text-ink-700">
             <p>
               After Hopper finished a work he meant to sell, he drew it small at the head of a
-              leaf — a precise thing of bold strokes and cross-hatching, made for the record and
+              leaf: a precise thing of bold strokes and cross-hatching, made for the record and
               not for anyone to see. The books were ordinary ledgers from Woolworth’s.
             </p>
             <p>
               Jo Hopper wrote everything else: the date it was finished, the size, the price, the
               buyer, the exhibitions it went to and whether the jury took it, the commission, the
-              date the cheque cleared. And descriptions — long, particular, often inventing an
+              date the cheque cleared. And descriptions, long and particular, often inventing an
               anecdote for a picture her husband would not discuss. Leaf 2 of Book I carries
               thirty-one lines under one etching, running from 1921 to 1927.
             </p>
@@ -59,7 +60,7 @@ export function HomePage() {
           <div className="space-y-3 text-[14.5px] leading-relaxed text-ink-700">
             <p>
               So the archive is two documents at once. It is the business record of a painter’s
-              working life, complete and continuous in a way almost no artist’s is — Book IV
+              working life, complete and continuous in a way almost no artist’s is. Book IV
               alone runs without a gap from November 1913 to March 1967. And it is a record of
               Josephine Hopper’s own work, which was to decide what about a painting was worth
               writing down.
@@ -67,7 +68,7 @@ export function HomePage() {
             <p>
               This site keeps the two hands apart. The transcription marks every passage with
               whose hand wrote it, and <em>unidentified</em> is a permitted and frequent answer.
-              Flattening them would destroy the archive’s chief documentary value.
+              Flatten the hands together and the archive loses most of what it documents.
             </p>
           </div>
         </div>
@@ -113,10 +114,10 @@ export function HomePage() {
       <section className="border-b border-ink-200 py-10">
         <h2 className="font-serif text-2xl text-ink-900">The other half of the same working life</h2>
         <p className="prose-note mt-1.5 max-w-3xl">
-          Josephine Hopper also kept diaries — ninety notebooks, now in the Whitney’s Sanborn
-          Hopper Archive. They are not a seventh ledger and are not filed as one: nothing in them
-          could be read into a timeline or an account. Four of them, the ones the Whitney has
-          digitised, are read whole on their own pages —{' '}
+          Josephine Hopper also kept diaries: ninety notebooks, now in the Whitney’s Sanborn
+          Hopper Archive. They are not filed as a seventh ledger, because nothing in them could be
+          read into a timeline or an account. Four of them, the ones the Whitney has digitised,
+          are read whole on their own pages:{' '}
           {notebookSheets
             ? `${notebookSheets} sheets of a journal, two notebooks of the Washington Square fight of 1947, and a studio memorandum book that says what the ledgers never do: what a picture was framed in, what things cost, and where the two of them went each year.`
             : 'for now nothing transcribed.'}
@@ -134,8 +135,8 @@ export function HomePage() {
       <section className="border-b border-ink-200 py-10">
         <h2 className="font-serif text-2xl text-ink-900">Whose work this rests on</h2>
         <p className="prose-note mt-1.5 max-w-3xl">
-          Nothing here is a first reading of these books in the sense that matters. Three people
-          read them before this site did, and their work is the prior every page states.
+          Nothing here is a first reading of these books. Three people read them before this
+          site did, and their work is the prior every page states.
         </p>
         <dl className="mt-4 grid max-w-5xl gap-4 md:grid-cols-3">
           <div className="card p-5">
@@ -152,7 +153,7 @@ export function HomePage() {
             <dt className="font-serif text-lg text-ink-900">Deborah Lyons</dt>
             <dd className="prose-note mt-2">
               <em>Edward Hopper: A Journal of His Work</em> (Whitney Museum of American Art with
-              W. W. Norton, 1997), the published edition of the record books — the leaves in
+              W. W. Norton, 1997), the published edition of the record books: the leaves in
               facsimile with a reading beside them, which is the form this site takes on a
               screen. Where a reading here differs from Lyons’s, the leaf decides and the note
               says so.
@@ -162,9 +163,9 @@ export function HomePage() {
             <dt className="font-serif text-lg text-ink-900">Madeleine Larson</dt>
             <dd className="prose-note mt-2">
               The typed transcripts of Josephine Hopper’s diaries, 1933 to 1956, in five parts,
-              at the Provincetown Art Association and Museum — the reading that exists for the
-              diaries this site cannot show in facsimile, and the one it keeps closed during a
-              pass so that a doubtful word is settled off the page.{' '}
+              at the Provincetown Art Association and Museum. It is the reading that exists for
+              the diaries this site cannot show in facsimile, and the one kept closed during a
+              pass, so that a doubtful word is settled off the page.{' '}
               <a href={url('/diaries/')} className="text-brand-700 hover:underline">
                 The diaries →
               </a>
@@ -184,18 +185,18 @@ export function HomePage() {
             <code className="font-mono text-[13px]">*.jpg</code> outright.
           </p>
           <p>
-            That is simpler than it might have been, and the simplicity was measured rather than
-            assumed. The Whitney’s ResourceSpace answers a cross-origin request, echoes the{' '}
+            That is simpler than it might have been, and it was measured before it was relied
+            on. The Whitney’s ResourceSpace answers a cross-origin request, echoes the{' '}
             <code className="font-mono text-[13px]">Origin</code> it is sent, holds a current
-            certificate and applies no referer check. Only framing is forbidden — and an image
+            certificate and applies no referer check. Only framing is forbidden, and an image
             belongs in an <code className="font-mono text-[13px]">&lt;img&gt;</code>, which that
             restriction does not govern. The project this method comes from needs a deployed
-            relay to show a facsimile at all; here a browser may simply ask.
+            relay to show a facsimile at all. Here a browser may simply ask.
           </p>
           <p className="text-ink-600">
-            The largest size the Whitney publishes is 1292 × 2000, about 3 MB — enough to read
-            Jo Hopper’s figures, which was the first thing checked before any of this was built.
-            The 2239 × 3465 original needs a login, and whoever wants it asks the Whitney.
+            The largest size the Whitney publishes is 1292 × 2000, about 3 MB, which is enough
+            to read Jo Hopper’s figures. That was the first thing checked, before any of this was
+            built. The 2239 × 3465 original needs a login, and whoever wants it asks the Whitney.
           </p>
         </div>
       </section>
@@ -206,17 +207,16 @@ export function HomePage() {
           <p>
             No transcription here is an edition, and none of it has been checked sheet by sheet
             by a person. It is first-pass machine work, published because a reading that can be
-            compared with its photograph is worth more than one nobody can check — and because
-            the corrections are the point.
+            compared with its photograph is worth more than one nobody can check, and because the
+            corrections are what the site is for.
           </p>
           <p>
             Gail Levin’s catalogue raisonné and her biography of Hopper worked from these very
-            books. Anything this site appears to discover is, in the first instance, probably in
-            Levin already; the{' '}
+            books. Anything this site appears to discover is probably in Levin already; the{' '}
             <a href={url('/method/')} className="text-brand-700 underline decoration-brand-200 underline-offset-2 hover:decoration-brand-600">
               method page
             </a>{' '}
-            says how that prior is handled rather than leaving it implied.
+            says how that prior is handled.
           </p>
         </div>
       </section>

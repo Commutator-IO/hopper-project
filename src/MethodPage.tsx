@@ -47,7 +47,7 @@ const GLOSSARY_BLURB = {
   notation:
     'Forms that are not short for anything. They mean something other than what they look like, and the first of them is the one that has misled every reader of these books at least once.',
   spelling:
-    'Not corrections. She spells several names more than one way, and the transcription keeps every form as written — which means a reader searching for the right spelling will miss the leaf. These are finding aids: the wrong form, and the leaf that has it. The notebooks are searched with the ledgers, and a form found on a notebook page opens that page.',
+    'Not corrections. She spells several names more than one way, and the transcription keeps every form as written, so a reader searching for the right spelling will miss the leaf. These are finding aids: the wrong form, and the leaf that has it. The notebooks are searched with the ledgers, and a form found on a notebook page opens that page.',
 } as const;
 
 /**
@@ -155,30 +155,29 @@ export function MethodPage() {
       </section>
 
       <section className="border-b border-ink-200 py-8">
-        <h2 className="font-serif text-2xl text-ink-900">The critical apparatus is the point</h2>
+        <h2 className="font-serif text-2xl text-ink-900">What the apparatus marks</h2>
         <p className="mt-2 max-w-3xl text-[14.5px] leading-relaxed text-ink-700">
           A transcription that smooths over a doubtful figure has destroyed the only thing it was
-          made for. In a manuscript of mathematics an invented word is a wrong word. Here an
-          invented figure is a <strong>sale that did not happen</strong>, at a price nobody paid,
-          to a buyer who never bought — and it will be cited, because a table looks like data in a
-          way that prose does not.
+          made for. An invented figure here is a <strong>sale that did not happen</strong>, at a
+          price nobody paid, to a buyer who never bought, and it will be cited, because a table
+          looks like data in a way that prose does not.
         </p>
         <table className="mt-5 w-full max-w-3xl text-[13.5px]">
           <tbody>
             {[
-              ['\\sheet{16853}{2}', 'this sheet begins — the resource ref, then the number written on the paper. This is what turns the photograph as the transcript is scrolled.'],
+              ['\\sheet{16853}{2}', 'this sheet begins: the resource ref, then the number written on the paper. This is what turns the photograph as the transcript is scrolled.'],
               ['\\ill{}', 'illegible; never guessed'],
               ['\\uncertain{…}', 'a reading offered, and flagged as doubtful'],
-              ['\\add{…}', 'an editorial addition — an expanded abbreviation, an implied dollar sign'],
+              ['\\add{…}', 'an editorial addition: an expanded abbreviation, an implied dollar sign'],
               ['\\struck{…}', 'struck out in the book. Jo Hopper struck a great deal, and a crossing-out is often the more interesting half of an entry'],
-              ['\\note{…}', 'the transcriber’s note — ours'],
-              ['\\marginal{…}', 'a marginal note in the book — theirs'],
+              ['\\note{…}', 'the transcriber’s note, ours'],
+              ['\\marginal{…}', 'a marginal note in the book, theirs'],
               ['\\hand{edward|jo|later|unidentified}{…}', 'whose hand wrote it. These books were written by two people and annotated by more, and a transcription that flattened the three would destroy what they chiefly record'],
               ['\\sketch{…}', 'Edward Hopper’s ink record drawing stands here. The argument is what is written on it, never a description of it'],
               ['\\clipping{…}', 'something printed and pasted to the leaf; the argument transcribes its printed text'],
-              ['ledgertable', 'the ruled columns. Jo Hopper ruled them herself; the table is not a presentation of the content, it is the content'],
+              ['ledgertable', 'the ruled columns. Jo Hopper ruled them herself, and the columns are content, not formatting'],
               ['\\notebook{black-notebook}', 'a notebook rather than a ledger: one file for the whole notebook, appended to sitting by sitting, and no batch. Everything above holds in it, and two macros are added'],
-              ['\\entry{Sat. Mar. 5" 38}{1938-03-05}', 'a diary entry begins: the date exactly as she wrote it, and beside it the date the transcriber assigns — as much of one as the page supports and no more, which is the one editorial claim an entry carries. Where the page gives nothing to assign, the second argument is left empty'],
+              ['\\entry{Sat. Mar. 5" 38}{1938-03-05}', 'a diary entry begins: the date exactly as she wrote it, and beside it the date the transcriber assigns. That date is as much of one as the page supports and no more, and it is the one editorial claim an entry carries. Where the page gives nothing to assign, the second argument is left empty'],
             ].map(([macro, meaning]) => (
               <tr key={macro} className="border-b border-ink-200 align-top">
                 <td className="w-64 py-2 pr-4 font-mono text-[12px] text-brand-700">{macro}</td>
@@ -257,12 +256,12 @@ export function MethodPage() {
         <p className="mt-2 max-w-3xl text-[14.5px] leading-relaxed text-ink-700">
           Three numbering systems overlap in these books and only one of them is an address. The
           Hoppers wrote leaf numbers on the paper. The Whitney&rsquo;s digitisation counts{' '}
-          <em>photographs</em> — the covers, the versos, the flyleaves and the loose insertions
-          included — so it agrees with the leaf numbers nowhere. ResourceSpace holds a resource
-          ref, which is in no order at all and is the only thing in the archive naming exactly one
-          image. <strong>“Leaf 58” names six different things across six volumes — and inside Book I
-          alone it names three photographs, refs 18297, 17062 and 17411. Ref 18297 names
-          one.</strong> So a citation from here prints both: the leaf, because it is what the book
+          <em>photographs</em>, covers and versos and flyleaves and loose insertions included, so
+          it agrees with the leaf numbers nowhere. ResourceSpace holds a resource ref, which is in
+          no order at all and is the only thing in the archive naming exactly one image.{' '}
+          <strong>“Leaf 58” names six different things across six volumes. Inside Book I alone it
+          names three photographs, refs 18297, 17062 and 17411. Ref 18297 names one.</strong> So a
+          citation from here prints both: the leaf, because it is what the book
           itself says and the only number a reader of the photograph can see, and the ref, because
           it is the one the museum can be asked about.
         </p>
@@ -276,10 +275,10 @@ export function MethodPage() {
             September 2026).
           </p>
           <figcaption className="mt-2 border-t border-ink-200 pt-2 text-[12.5px] leading-relaxed text-ink-500">
-            Two clauses. <strong>The object</strong> — authors, volume, leaf, ref, institution,
-            accession — is the Whitney’s, and stays true whatever happens to this site.{' '}
-            <strong>The reading</strong> — this site, the batch, the pass — is a claim of ours, it
-            is dated, and it may be wrong.
+            Two clauses. <strong>The object</strong> (authors, volume, leaf, ref, institution,
+            accession) is the Whitney’s, and stays true whatever happens to this site.{' '}
+            <strong>The reading</strong> (this site, the batch, the pass) is a claim of ours. It is
+            dated, and it may be wrong.
           </figcaption>
         </figure>
 
@@ -299,15 +298,15 @@ export function MethodPage() {
           <tbody>
             {[
               [
-                'a sheet — one photograph, ref 18297',
+                'a sheet: one photograph, ref 18297',
                 'By default. It is the only unit with a unique address.',
               ],
               [
-                'a leaf — leaf 58 (refs 18297, 17062, 17411)',
-                'When somebody holding the volume should be able to find it. A leaf may be several photographs — the Whitney shot hinged leaves and pasted-in clippings more than once — so every ref is printed, in binding order, rather than one being quietly picked. Its link is the leaf- form, resolved on arrival, which keeps working if the batching ever changes.',
+                'a leaf: leaf 58 (refs 18297, 17062, 17411)',
+                'When somebody holding the volume should be able to find it. A leaf may be several photographs, since the Whitney shot hinged leaves and pasted-in clippings more than once, so every ref is printed in binding order instead of one being quietly picked. Its link is the leaf- form, resolved on arrival, which keeps working if the batching ever changes.',
               ],
               [
-                'a batch — batch-06 (sheets 61–72, leaves 56–63)',
+                'a batch: batch-06 (sheets 61–72, leaves 56–63)',
                 'When what is cited is the transcription itself: a reading, a note, an editorial decision. It names the sheets and the leaves it covers, because a batch number is ours and means nothing to anybody holding the book.',
               ],
             ].map(([unit, when]) => (
@@ -321,26 +320,25 @@ export function MethodPage() {
 
         <div className="mt-5 max-w-3xl space-y-4 text-[14.5px] leading-relaxed text-ink-700">
           <Diff title="A sheet nobody numbered is cited as an unnumbered leaf">
-            A cover, a flyleaf, an index leaf, a loose insertion — about one sheet in nine — carries
-            no number, and is cited by its ref as an <em>unnumbered leaf</em>. That is the same
-            answer the TEI gives as <code className="font-mono text-[13px]">n=&quot;unnumbered&quot;</code>,
-            and it is an answer rather than an omission: nobody wrote a number on that leaf, and
-            inventing one for the sake of a tidy citation would be inventing a fact about the
-            object. Such a sheet has no leaf citation at all, because there is nothing to name it
-            by.
+            A cover, a flyleaf, an index leaf or a loose insertion, about one sheet in nine,
+            carries no number, and is cited by its ref as an <em>unnumbered leaf</em>. That is the
+            same answer the TEI gives as <code className="font-mono text-[13px]">n=&quot;unnumbered&quot;</code>,
+            and it is an answer, not an omission: nobody wrote a number on that leaf, and
+            inventing one for a tidy citation would invent a fact about the object. Such a sheet
+            has no leaf citation at all, because there is nothing to name it by.
           </Diff>
           <Diff title="A sheet nobody has transcribed keeps its object and loses its reading">
             The object clause stands whole and the reading clause is replaced by{' '}
             <em>Not transcribed; sheet listed in Hopper Ledgers</em>. The photograph is there and
-            this site will show it; there is simply no reading of ours to cite, and saying so is an
-            answer rather than a gap. A batch <em>declared</em> to hold nothing to transcribe says
-            something else, because that is a decision rather than a gap: <em>No transcription:
-            this batch is declared to hold nothing to transcribe.</em>
+            this site will show it. There is simply no reading of ours to cite, and the sentence
+            says so. A batch <em>declared</em> to hold nothing to transcribe says something else,
+            because that was a decision: <em>No transcription: this batch is declared to hold
+            nothing to transcribe.</em>
           </Diff>
-          <Diff title="Nothing in the sentence is invented — the TEI already emits all of it">
+          <Diff title="Nothing in the sentence is invented: the TEI already emits all of it">
             The authors are the file’s <code className="font-mono text-[13px]">&lt;author&gt;</code>{' '}
-            elements, in the order it lists them — Josephine first, because the writing in these
-            books is overwhelmingly hers — the leaf is its{' '}
+            elements, in the order it lists them (Josephine first, because the writing in these
+            books is overwhelmingly hers), the leaf is its{' '}
             <code className="font-mono text-[13px]">&lt;pb n=&quot;58&quot;/&gt;</code>, the ref is
             the same tag’s <code className="font-mono text-[13px]">facs</code> and{' '}
             <code className="font-mono text-[13px]">xml:id</code>, the accession is its{' '}
@@ -350,8 +348,8 @@ export function MethodPage() {
             disagree.
           </Diff>
           <Diff title="It cites a reading, which may change">
-            The pass is named in the sentence — which model read the sheets, and on what day —
-            because a citation of this site cites a <em>reading</em>, not a fact. A reading that
+            The sentence names the pass, which model read the sheets and on what day, because a
+            citation of this site cites a <em>reading</em> and not a fact. A reading that
             could not be dated could not be superseded, and “the site says X” would stay true
             forever and be worth nothing. Where a person has gone sheet by sheet against the
             photograph the sentence says that too, and only a person may declare it. Until{' '}
@@ -387,9 +385,9 @@ export function MethodPage() {
           </Diff>
           <Diff title="Twelve sheets to a batch">
             A ledger leaf is a ruled table forty lines deep, and every line carries a date, a
-            place, a price and a fraction — the commissions run “25 – 1/3” and the figures
-            “16.66” — none of which can be skimmed and any one of which is wrong if it is
-            guessed. Twelve is what one pass of sustained attention actually covers.
+            place, a price and a fraction. The commissions run “25 – 1/3” and the figures
+            “16.66”. None of it can be skimmed, and any of it is wrong if it is guessed. Twelve
+            sheets is what one pass of sustained attention covers.
           </Diff>
           <Diff title="A notebook is read in entries, in sittings, into one file">
             The Whitney has digitised four of Josephine Hopper’s notebooks, and the black
@@ -399,25 +397,25 @@ export function MethodPage() {
             becomes a table. Three things were decided on the way. The typed transcripts of the
             diaries that Provincetown publishes were <em>not</em> open beside the photograph, so
             every doubtful word here was settled or flagged off the page and not off somebody
-            else’s guess. The Whitney’s descriptors give the page numbers even where they slip —
-            the black notebook’s « Pages 125–126 » follows its « Pages 124–125 » — because that
-            is what a reader’s page turn lands on, and the file says so once. And what she drew
-            round a block — a ring, a box, a brace, a stroke of red crayon — is described in a
-            note and never transcribed, while a block written up the fore-edge or across the leaf
-            at an angle is rotated before anybody decides the page is blank: « Brian + Barbara
-            O’Doherty » reads as nothing at all until the crop is turned seventy degrees.
+            else’s guess. The Whitney’s descriptors give the page numbers even where they slip,
+            and the black notebook’s « Pages 125–126 » follows its « Pages 124–125 ». That is
+            what a reader’s page turn lands on, and the file says so once. What she drew round a
+            block, a ring or a box or a brace or a stroke of red crayon, is described in a note
+            and never transcribed. A block written up the fore-edge or across the leaf at an angle
+            is rotated before anybody decides the page is blank: « Brian + Barbara O’Doherty »
+            reads as nothing at all until the crop is turned seventy degrees.
           </Diff>
           <Diff title="No grouping of ours, anywhere">
             The archive’s six volumes are the site’s six pages. An earlier version offered
             reading books that were threads we had drawn across the volumes, and each had to
-            announce at its head whose grouping it was — which is honest, and still a second
+            announce at its head whose grouping it was. That was honest, and it was still a second
             organisation laid over one that already had an author.
           </Diff>
           <Diff title="The inventory is harvested by a person, once">
             The Whitney’s HTML pages sit behind a JavaScript bot-check, which this project does
             not impersonate. So the listing is taken in a browser with the snippet in{' '}
             <code className="font-mono text-[13px]">scripts/harvest.js</code> and committed to{' '}
-            <code className="font-mono text-[13px]">harvest/</code> — which has the side benefit
+            <code className="font-mono text-[13px]">harvest/</code>, which has the side benefit
             that the inventory this site rests on is reviewable in a diff. The images themselves
             need no such step: <code className="font-mono text-[13px]">download.php</code> is
             open, and <code className="font-mono text-[13px]">robots.txt</code>’s ten-second crawl
@@ -449,14 +447,14 @@ export function MethodPage() {
             <strong>see the work</strong> link beside it, to that museum’s own record.{' '}
             <code className="font-mono text-[13px]">npm run works</code> builds the index by
             querying the Metropolitan Museum of Art and the Art Institute of Chicago and keeping
-            only objects whose artist field their catalogue gives as <em>Edward Hopper</em> — so
-            no URL here was typed from memory, and re-running it drops a link that has rotted
-            rather than leaving it in the site being wrong.
+            only objects whose artist field their catalogue gives as <em>Edward Hopper</em>. No
+            URL here was typed from memory, and re-running it drops a link that has rotted instead
+            of leaving it on the site to be wrong.
           </p>
           <p>
             The Whitney holds far more Hopper than either and is deliberately absent:{' '}
             <code className="font-mono text-[13px]">whitney.org</code> publishes no API, and its
-            collection listing ignores every search parameter tried — the same thirty works come
+            collection listing ignores every search parameter tried: the same thirty works come
             back each time. A link built on a parameter the server ignores would take a reader
             somewhere else, which is worse than no link.
           </p>
@@ -470,14 +468,14 @@ export function MethodPage() {
             <code className="font-mono text-[13px]">sameAs</code>.
           </Diff>
           <Diff title="An identification that is a judgement is marked">
-            Matching normalises three things and three only — a leading article, an ampersand,
-            case — so “Cow &amp; Rocks” finds “Cow and Rocks” unaided. Everything beyond that is
+            Matching normalises three things only, a leading article, an ampersand and case, so
+            “Cow &amp; Rocks” finds “Cow and Rocks” unaided. Everything beyond that is
             declared by hand with a <code className="font-mono text-[13px]">mapping</code> of{' '}
             <em>certain</em> or <em>likely</em>, and a <strong>*</strong> on the link says which.
             “Night in the L Train” is <em>likely</em> the plate both museums catalogue as “Night
             on the El Train”; saying so is not the same as knowing it.
           </Diff>
-          <Diff title="A blank is an answer">
+          <Diff title="A title hidden under a clipping links to nothing">
             On Book I leaf 4 the plate&rsquo;s title is under a pasted clipping, so the
             transcription reads <code className="font-mono text-[13px]">\work&#123;Night in
             \ill&#123;&#125;&#125;</code> and links nothing. The plate is named in the index four
@@ -495,9 +493,9 @@ export function MethodPage() {
           That makes the prior on any “discovery” here very strong and very specific: most of what
           a first pass finds surprising is in Levin already. The findings apparatus this project
           inherits therefore records, for every candidate, <em>what was actually searched</em> and
-          how far it got — and a candidate nobody has checked against Levin says{' '}
-          <code className="font-mono text-[13px]">unsearched</code>, which is the truth, rather
-          than implying otherwise by silence. No entry may say who was first.
+          how far it got. A candidate nobody has checked against Levin says{' '}
+          <code className="font-mono text-[13px]">unsearched</code>, which is the truth; silence
+          would imply otherwise. No entry may say who was first.
         </p>
       </section>
 
@@ -514,7 +512,7 @@ export function MethodPage() {
         <div className="mt-3 max-w-3xl space-y-3 text-[14.5px] leading-relaxed text-ink-700">
           <p>
             <em>A Machine Reads the Hopper Ledgers: Constrained Transcription, Mechanical TEI
-            Export, and Checkability as the Editorial Condition</em> — the paper this edition was
+            Export, and Checkability as the Editorial Condition</em>, the paper this edition was
             built to test, prepared for the{' '}
             <a
               href="https://journal.tei-c.org/"
@@ -523,8 +521,7 @@ export function MethodPage() {
               className="text-brand-700 underline decoration-brand-200 underline-offset-2 hover:decoration-brand-600"
             >Journal of the Text Encoding Initiative</a>. It describes the corpus, the
             transcription rules, the TEI customisation, the derived data and the interface, and
-            then what the method does not do — which is the half worth reading. Licensed CC BY
-            4.0.
+            then what the method does not do. Licensed CC BY 4.0.
           </p>
           <p>
             <a
@@ -608,8 +605,8 @@ export function MethodPage() {
         <h2 className="font-serif text-2xl text-ink-900">The six volumes</h2>
         <p className="prose-note mt-1.5 max-w-3xl">
           The archive’s organisation is the site’s organisation. An earlier version of this
-          project offered six reading “books” — three reproducing a volume and three drawn across
-          volumes by us — each having to announce at its head whose grouping it was. The Hoppers
+          project offered six reading “books”, three reproducing a volume and three drawn across
+          volumes by us, and each had to announce at its head whose grouping it was. The Hoppers
           numbered their books and the Whitney accessioned them; a second organisation laid over
           that would only ever have been ours, and every URL here would have named something the
           museum cannot be asked about.
@@ -644,8 +641,8 @@ export function MethodPage() {
         <h3 className="mt-8 font-serif text-[17px] text-ink-900">The four notebooks</h3>
         <p className="prose-note mt-1.5 max-w-3xl">
           Josephine Hopper’s, under <a href={url('/diaries/')} className="text-brand-700 hover:underline">the diaries</a>{' '}
-          rather than beside the ledgers, because none of the ledgers’ pages — the timeline, the
-          accounts, the schema — could be built from a diary. Each is one file, read in sittings
+          rather than beside the ledgers, because none of the ledgers’ pages (the timeline, the
+          accounts, the schema) could be built from a diary. Each is one file, read in sittings
           of twelve sheets; the count is read off the file.
         </p>
         <table className="mt-4 w-full max-w-3xl text-[13.5px]">
