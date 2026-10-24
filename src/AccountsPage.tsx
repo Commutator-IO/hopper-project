@@ -3,7 +3,7 @@ import { Page } from './components/Frame.tsx';
 import { resolveLeaf } from './components/Reader.tsx';
 import accountsData from './content/accounts.json';
 import spentData from './content/spent.json';
-import { LEDGERS } from './content/catalogue.ts';
+import { LEDGERS, SHEETS } from './content/catalogue.ts';
 import { url } from './lib/base.ts';
 
 /**
@@ -422,7 +422,8 @@ export function AccountsPage() {
           <p className="text-[13.5px] leading-relaxed text-ink-800">
             <strong className="font-semibold">This is not Edward Hopper’s income.</strong>{' '}
             {A.coverage.batches} batches of {A.coverage.ledgersTranscribed.map(named).join(', ')} are
-            transcribed, {A.coverage.sheets} sheets of the 504 in the six volumes. Every figure
+            transcribed, {A.coverage.sheets} sheets of the {SHEETS.length} in the six volumes.
+            Every figure
             below is a floor under a number nobody knows yet, and it moves as batches land.
           </p>
           {illustration && illustration.rows > 0 && (

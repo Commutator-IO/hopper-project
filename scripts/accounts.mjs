@@ -219,6 +219,16 @@ function receiptIn(text) {
 /* --------------------------------------------------------------- go */
 
 const files = readTranscripts(root);
+/**
+ * The ledger files alone, which is what this page's coverage is a fraction of.
+ *
+ * `readTranscripts` returns the notebooks too, and they belong in `files`
+ * because the spending register is read out of one of them. They do not belong
+ * in `coverage`: a notebook is another document, it has no ruled sale row and
+ * contributes no entry here, and counting its sittings gave a numerator of 667
+ * against the ledgers' 504. Nothing a reader could check made sense of that.
+ */
+const ledgerFiles = files.filter((f) => f.ledger !== 'notebooks');
 const entries = [];
 const unparsed = [];
 /**
@@ -2516,10 +2526,10 @@ const out = {
     'is read there only on a leaf that rules nothing, only where the first column dates nothing, ' +
     'and only where the last cell holds a date and nothing besides.',
   coverage: {
-    ledgersTranscribed: [...new Set(files.map((f) => f.ledger))],
+    ledgersTranscribed: [...new Set(ledgerFiles.map((f) => f.ledger))],
     ledgersCounted: [...new Set(entries.map((e) => e.ledger))].sort(),
-    batches: files.length,
-    sheets: files.reduce((n, f) => n + f.sheets.length, 0),
+    batches: ledgerFiles.length,
+    sheets: ledgerFiles.reduce((n, f) => n + f.sheets.length, 0),
     note:
       'Only the volumes and batches listed. Everything unread contributes nothing, and every ' +
       'figure here moves as batches land.',
