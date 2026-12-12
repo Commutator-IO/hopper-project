@@ -20,6 +20,7 @@ const OTHER_PAGES: { path: string; label: string }[] = [
   { path: '/technique/', label: 'Technique' },
   { path: '/schema/', label: 'Schema' },
   { path: '/method/', label: 'Method' },
+  { path: '/review/', label: 'Review' },
   { path: '/contribute/', label: 'Contribute' },
 ];
 
