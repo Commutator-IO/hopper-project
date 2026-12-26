@@ -1137,8 +1137,8 @@
       "written": "\" · \" \" \"",
       "means": "A ditto: this line repeats the line above, in that column. A row of nothing but dittoes is the row above it over again — a second cheque to the same client, most often — and it carries no new fact except its own figure.",
       "match": "(^|│ )\\s*(?:\"|”)(?:\\s*(?:\"|”))*\\s*(?= │|$)",
-      "count": 440,
-      "sheets": 87,
+      "count": 439,
+      "sheets": 86,
       "seen": [
         {
           "ledger": "dealers",

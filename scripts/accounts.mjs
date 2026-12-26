@@ -1015,11 +1015,9 @@ const ivStruck = (raw) => {
  * The same test on `\uncertain{}`, for a different reason. A figure the
  * transcriber could only offer is still read — a doubtful reading is a
  * reading — unless the row below it on the same leaf carries the same figure
- * plainly, in which case the doubtful one is the draft of it. Leaf 130 writes
- * the Artex dividend across the client's own row, rubs it out, and writes it
- * again on the line below; the edition gives the rubbed line as
- * `\uncertain{7} | \uncertain{75}` and says in its note that it was written
- * again. Read as two rows it was two dividends.
+ * plainly, in which case the doubtful one is the draft of it. Read as two rows
+ * it would be two sales. A draft whose figure is certain is `\struck{}`, as
+ * the Artex dividend rubbed out on leaf 130 is.
  */
 const IV_UNCERTAIN_CELL = /^\\uncertain\s*\{[^{}]*\}$/;
 const ivUncertainFigure = (raw) => {
@@ -1161,7 +1159,12 @@ const ivEntryTrace = new Map();
         sheet = row.ref;
         expensing = false;
       }
-      const cells = row.plain;
+      // Cents cancelled beside dollars that stand are not part of the figure:
+      // leaf 100's red 2000 has a 50 rubbed out next to it, and is 2000.
+      const cells =
+        IV_STRUCK_CELL.test((row.cells.at(-1) ?? '').trim()) && !ivStruck(row.cells)
+          ? [...row.plain.slice(0, -1), '']
+          : row.plain;
       // « Billed » or « rec'd » cancelled at the head of the description does not
       // say what the row is. « Billed » rubbed out on leaf 5 bills nothing — read as live, it
       // waited for a figure and took the next entry's — and the « rec'd »

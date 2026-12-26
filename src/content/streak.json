@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:19:06.695Z",
+ "generated": "2026-12-26T16:27:47.384Z",
  "basis": "Every row of the six ledgers whose date column resolves to a calendar day. These are the days the books record a transaction, not the days Edward Hopper worked, and Josephine Hopper wrote almost all of them.",
  "span": [
   1913,
@@ -14,8 +14,8 @@
   "dealers"
  ],
  "rowsDated": 2147,
- "distinctDays": 1205,
- "rowsWithMonthUnresolved": 151,
+ "distinctDays": 1206,
+ "rowsWithMonthUnresolved": 152,
  "yearRolls": 7,
  "perLedger": {
   "book-i": 355,
@@ -32,9 +32,9 @@
  ],
  "dow": [
   34,
-  197,
-  197,
-  180,
+  198,
+  198,
+  179,
   214,
   208,
   175
@@ -43,15 +43,15 @@
   145,
   119,
   142,
-  111,
+  110,
   104,
   112,
-  67,
+  68,
   31,
   54,
   96,
   98,
-  126
+  127
  ],
  "years": [
   [
@@ -76,7 +76,7 @@
   ],
   [
    1917,
-   74,
+   75,
    82
   ],
   [
@@ -142,7 +142,7 @@
   [
    1930,
    42,
-   90
+   91
   ],
   [
    1931,
@@ -247,7 +247,7 @@
   [
    1951,
    10,
-   25
+   24
   ],
   [
    1952,
@@ -1413,7 +1413,13 @@
   ],
   [
    "1917-07-06",
-   2,
+   1,
+   8,
+   "book-iv/3/18372"
+  ],
+  [
+   "1917-07-09",
+   1,
    8,
    "book-iv/3/18372"
   ],
@@ -5487,7 +5493,7 @@
   ],
   [
    "1930-03-28",
-   6,
+   7,
    9,
    "book-i/7/16704"
   ],
@@ -6848,12 +6854,6 @@
    "book-iv/11/17173"
   ],
   [
-   "1951-04-04",
-   2,
-   8,
-   "book-iv/11/17686"
-  ],
-  [
    "1951-04-07",
    2,
    8,
@@ -6882,6 +6882,12 @@
    1,
    8,
    "book-iv/11/17181"
+  ],
+  [
+   "1951-12-04",
+   1,
+   8,
+   "book-iv/11/17686"
   ],
   [
    "1951-12-21",
