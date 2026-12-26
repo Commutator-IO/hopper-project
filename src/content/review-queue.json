@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T16:27:47.734Z",
+  "generated": "2026-12-26T16:28:40.395Z",
   "basis": "Read off the transcriptions, transcripts/status.json, the accounts and the declared work aliases. The counts are the true totals; the items listed under the apparatus marks are a sample of a couple per batch, because there are thousands of them and a list of all of them is a file nobody opens.",
   "totals": {
     "uncertain": 1028,
@@ -10,7 +10,7 @@
     "unparsed": 200,
     "likely": 4
   },
-  "answered": 0,
+  "answered": 26,
   "items": [
     {
       "id": "book-i-1-16800-uncertain-1",
@@ -680,20 +680,6 @@
       "ref": "16955",
       "section": "Leaf 71 again: the blocks under the Farm at Essex clipping",
       "word": "",
-      "before": "",
-      "after": "oncrete Road '' --- in the left",
-      "link": "/book-i/#book-i/8/16955"
-    },
-    {
-      "id": "book-i-8-16955-ill-2",
-      "kind": "ill",
-      "ledger": "book-i",
-      "notebook": null,
-      "batch": 8,
-      "leaf": "71",
-      "ref": "16955",
-      "section": "Leaf 71 again: the blocks under the Farm at Essex clipping",
-      "word": "",
       "before": "complete an entry batch 7 gave as",
       "after": "at sheet",
       "link": "/book-i/#book-i/8/16955"
@@ -711,6 +697,20 @@
       "before": "carries, in pencil, « for 400",
       "after": "500 », and below it in ink",
       "link": "/book-i/#book-i/8/16955"
+    },
+    {
+      "id": "book-i-8-17138-ill-2",
+      "kind": "ill",
+      "ledger": "book-i",
+      "notebook": null,
+      "batch": 8,
+      "leaf": "75",
+      "ref": "17138",
+      "section": "Leaf 75: Methodist Church Tower, and Summer 1931 South Truro",
+      "word": "",
+      "before": "that places it after those words. The",
+      "after": "in the Roofs of the Cobb",
+      "link": "/book-i/#book-i/8/17138"
     },
     {
       "id": "unchecked-book-i#8",
@@ -1827,20 +1827,6 @@
       "link": "/book-iii/"
     },
     {
-      "id": "book-iv-1-18532-ill-1",
-      "kind": "ill",
-      "ledger": "book-iv",
-      "notebook": null,
-      "batch": 1,
-      "leaf": "8",
-      "ref": "18532",
-      "section": "Leaf 8: May 1914",
-      "word": "",
-      "before": "",
-      "after": "Order 11664 (Eclair)",
-      "link": "/book-iv/#book-iv/1/18532"
-    },
-    {
       "id": "unchecked-book-iv#1",
       "kind": "unchecked",
       "ledger": "book-iv",
@@ -1865,20 +1851,6 @@
       "link": "/book-iv/"
     },
     {
-      "id": "book-iv-3-17172-ill-1",
-      "kind": "ill",
-      "ledger": "book-iv",
-      "notebook": null,
-      "batch": 3,
-      "leaf": "26",
-      "ref": "17172",
-      "section": "Leaf 26: July to October 1917",
-      "word": "",
-      "before": "",
-      "after": "",
-      "link": "/book-iv/#book-iv/3/17172"
-    },
-    {
       "id": "unchecked-book-iv#3",
       "kind": "unchecked",
       "ledger": "book-iv",
@@ -1889,34 +1861,6 @@
       "section": null,
       "sheets": 12,
       "link": "/book-iv/"
-    },
-    {
-      "id": "book-iv-4-17282-ill-1",
-      "kind": "ill",
-      "ledger": "book-iv",
-      "notebook": null,
-      "batch": 4,
-      "leaf": "38",
-      "ref": "17282",
-      "section": "Leaf 38: November 1918 to February 1919",
-      "word": "",
-      "before": "",
-      "after": "175",
-      "link": "/book-iv/#book-iv/4/17282"
-    },
-    {
-      "id": "book-iv-4-18290-ill-2",
-      "kind": "ill",
-      "ledger": "book-iv",
-      "notebook": null,
-      "batch": 4,
-      "leaf": "39",
-      "ref": "18290",
-      "section": "Leaf 39: January to March 1919",
-      "word": "",
-      "before": "",
-      "after": "--- two or three characters in pencil,",
-      "link": "/book-iv/#book-iv/4/18290"
     },
     {
       "id": "unchecked-book-iv#4",
@@ -1957,34 +1901,6 @@
       "link": "/book-iv/"
     },
     {
-      "id": "book-iv-6-17258-ill-1",
-      "kind": "ill",
-      "ledger": "book-iv",
-      "notebook": null,
-      "batch": 6,
-      "leaf": "60",
-      "ref": "17258",
-      "section": "Leaf 60: November 1922 to March 1923",
-      "word": "",
-      "before": "1",
-      "after": "House Tops 15",
-      "link": "/book-iv/#book-iv/6/17258"
-    },
-    {
-      "id": "book-iv-6-17097-ill-2",
-      "kind": "ill",
-      "ledger": "book-iv",
-      "notebook": null,
-      "batch": 6,
-      "leaf": "64",
-      "ref": "17097",
-      "section": "Leaf 64: June to August 1923",
-      "word": "",
-      "before": "\"",
-      "after": "50",
-      "link": "/book-iv/#book-iv/6/17097"
-    },
-    {
       "id": "unchecked-book-iv#6",
       "kind": "unchecked",
       "ledger": "book-iv",
@@ -2009,20 +1925,6 @@
       "link": "/book-iv/"
     },
     {
-      "id": "book-iv-8-18157-ill-1",
-      "kind": "ill",
-      "ledger": "book-iv",
-      "notebook": null,
-      "batch": 8,
-      "leaf": "85",
-      "ref": "18157",
-      "section": "Leaf 85: October to December 1927",
-      "word": "",
-      "before": "",
-      "after": "1333 34",
-      "link": "/book-iv/#book-iv/8/18157"
-    },
-    {
       "id": "unchecked-book-iv#8",
       "kind": "unchecked",
       "ledger": "book-iv",
@@ -2033,34 +1935,6 @@
       "section": null,
       "sheets": 12,
       "link": "/book-iv/"
-    },
-    {
-      "id": "book-iv-9-17018-ill-1",
-      "kind": "ill",
-      "ledger": "book-iv",
-      "notebook": null,
-      "batch": 9,
-      "leaf": "100",
-      "ref": "17018",
-      "section": "Leaf 100: January 1932 to January 1933",
-      "word": "",
-      "before": "\" \"",
-      "after": "",
-      "link": "/book-iv/#book-iv/9/17018"
-    },
-    {
-      "id": "book-iv-9-17018-ill-2",
-      "kind": "ill",
-      "ledger": "book-iv",
-      "notebook": null,
-      "batch": 9,
-      "leaf": "100",
-      "ref": "17018",
-      "section": "Leaf 100: January 1932 to January 1933",
-      "word": "",
-      "before": "\" \"",
-      "after": "",
-      "link": "/book-iv/#book-iv/9/17018"
     },
     {
       "id": "unchecked-book-iv#9",
@@ -2084,23 +1958,23 @@
       "ref": "17968",
       "section": "Leaf 110: February 1939 to February 1940",
       "word": "",
-      "before": "",
-      "after": "",
+      "before": "the row is left",
+      "after": ". It stands where a running total",
       "link": "/book-iv/#book-iv/10/17968"
     },
     {
-      "id": "book-iv-10-17968-ill-2",
+      "id": "book-iv-10-18224-ill-2",
       "kind": "ill",
       "ledger": "book-iv",
       "notebook": null,
       "batch": 10,
-      "leaf": "110",
-      "ref": "17968",
-      "section": "Leaf 110: February 1939 to February 1940",
+      "leaf": "115",
+      "ref": "18224",
+      "section": "Leaf 115: March to October 1943",
       "word": "",
-      "before": "the row is left",
-      "after": ". It stands where a running total",
-      "link": "/book-iv/#book-iv/10/17968"
+      "before": "\" 2 rec'd by",
+      "after": "20",
+      "link": "/book-iv/#book-iv/10/18224"
     },
     {
       "id": "unchecked-book-iv#10",
@@ -2113,34 +1987,6 @@
       "section": null,
       "sheets": 12,
       "link": "/book-iv/"
-    },
-    {
-      "id": "book-iv-11-16778-ill-1",
-      "kind": "ill",
-      "ledger": "book-iv",
-      "notebook": null,
-      "batch": 11,
-      "leaf": "121",
-      "ref": "16778",
-      "section": "Leaf 121: January 1947 to January 1948",
-      "word": "",
-      "before": "red \" 12 red rec'd",
-      "after": "500 00",
-      "link": "/book-iv/#book-iv/11/16778"
-    },
-    {
-      "id": "book-iv-11-17734-ill-2",
-      "kind": "ill",
-      "ledger": "book-iv",
-      "notebook": null,
-      "batch": 11,
-      "leaf": "124",
-      "ref": "17734",
-      "section": "Leaf 124: June 1949 to March 1950",
-      "word": "",
-      "before": "",
-      "after": "",
-      "link": "/book-iv/#book-iv/11/17734"
     },
     {
       "id": "unchecked-book-iv#11",

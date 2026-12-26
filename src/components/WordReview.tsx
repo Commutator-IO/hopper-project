@@ -143,7 +143,13 @@ export function WordReview() {
     };
   }, []);
 
-  const list = useMemo(() => (words ?? []).filter((w) => !framedOnly || w.box), [words, framedOnly]);
+  // Frames are placed by hand, a set of sheets at a time; with none waiting,
+  // every word is shown.
+  const anyFramed = (words ?? []).some((w) => w.box);
+  const list = useMemo(
+    () => (words ?? []).filter((w) => !framedOnly || !anyFramed || w.box),
+    [words, framedOnly, anyFramed],
+  );
   const open = list.filter((w) => !answers[w.id]);
   const current = list.find((w) => w.id === id) ?? open[0] ?? null;
 
@@ -202,9 +208,11 @@ export function WordReview() {
           {open.length} {t.left}, {given.length} {t.answered}
         </span>
         <span className="ml-auto flex flex-wrap gap-x-4">
-          <button type="button" className={quiet} onClick={() => { setFramedOnly(!framedOnly); setId(null); }}>
-            {framedOnly ? t.all : t.framed}
-          </button>
+          {anyFramed && (
+            <button type="button" className={quiet} onClick={() => { setFramedOnly(!framedOnly); setId(null); }}>
+              {framedOnly ? t.all : t.framed}
+            </button>
+          )}
           <button type="button" className={quiet} onClick={() => setLang(lang === 'en' ? 'fr' : 'en')}>
             {lang === 'en' ? 'Français' : 'English'}
           </button>

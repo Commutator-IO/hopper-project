@@ -201,6 +201,7 @@ const linkFor = (dir, batch, ref) =>
  * an answer still names the same word after a row is inserted above it.
  */
 const words = [];
+const settled = new Set();
 const boxes = JSON.parse(readFileSync(join(ROOT, 'src/content/review-boxes.json'), 'utf8')).boxes;
 
 /** The text with every `\note{…}` blanked, its line breaks kept. */
@@ -251,11 +252,13 @@ for (const f of files()) {
 
     for (const mark of marksOn(bare[at].replaceAll('\\ill[under paper]{}', ' ').trim())) {
       const dir = isNotebook ? notebook : f.dir;
-      const id = uniq(
-        `word-${dir}-${ref}-${mark.kind}-${digest([mark.before, mark.word, mark.after].join('|'))}`,
-      );
+      const context = digest([mark.before, mark.word, mark.after].join('|'));
+      const id = uniq(`word-${dir}-${ref}-${mark.kind}-${context}`);
       seenIds.add(id);
-      if (answered.has(id)) continue;
+      if (answered.has(id)) {
+        settled.add(`${ref}-${mark.kind}-${context}`);
+        continue;
+      }
       words.push({
         id,
         kind: mark.kind,
@@ -272,6 +275,9 @@ for (const f of files()) {
 
     for (const mark of marksOn(line)) {
       bump(mark.kind);
+      // A word somebody has already tried and could not read is not asked again.
+      const context = digest([mark.before, mark.word, mark.after].join('|'));
+      if (settled.has(`${ref}-${mark.kind}-${context}`)) continue;
       if (perBatch[mark.kind] >= SAMPLES[mark.kind]) continue;
       perBatch[mark.kind] += 1;
       const n = perBatch[mark.kind];
