@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T15:18:27.313Z",
+  "generated": "2026-12-26T16:27:44.140Z",
   "basis": "accrual, dated at the leaf's own date column",
   "note": "Sales the transcriptions record, dated at the sale rather than at the cheque. Built only from transcribed leaves, so every figure is a floor under a number nobody knows yet, not a total of Edward Hopper's income. Nothing here is taken from any source but the .tex files.",
   "limit": "The accrual basis reaches the oils and not the etchings, and the ledgers are the reason. On the oils leaves the first column dates the sale. On the etchings leaves it dates the exhibition. The header reads « Date | accepted / Refused | Exhibitions | Sold to, and terms | Received », and one line carries an impression's whole history, so a sale in it has no date of its own but the day its cheque cleared. Those rows are in `unparsed` with their receipt year rather than dated wrongly, and a cash-basis account could be built from them without re-reading a leaf. Book II rules no columns at all, and it needs the other half of the same rule: a leaf there is one work with one sale line, carrying buyer, price and the cut, the cheque and the date, so the date is in the last column and never in the first. It is read there only on a leaf that rules nothing, only where the first column dates nothing, and only where the last cell holds a date and nothing besides.",
@@ -91,44 +91,44 @@
         },
         {
           "year": 1920,
-          "accrued": 2950,
+          "accrued": 2960,
           "received": 2794,
           "notRecorded": 0,
-          "outstanding": -209
+          "outstanding": -199
         },
         {
           "year": 1922,
           "accrued": 1075,
           "received": 1075,
           "notRecorded": 0,
-          "outstanding": -209
+          "outstanding": -199
         },
         {
           "year": 1923,
           "accrued": 1279.2,
           "received": 1304.2,
           "notRecorded": 0,
-          "outstanding": -234
+          "outstanding": -224
         },
         {
           "year": 1924,
           "accrued": 1015,
           "received": 980,
           "notRecorded": 0,
-          "outstanding": -199
+          "outstanding": -189
         },
         {
           "year": 1925,
           "accrued": 1218.67,
           "received": 1218.67,
           "notRecorded": 0,
-          "outstanding": -199
+          "outstanding": -189
         }
       ],
       "totals": {
-        "accrued": 14455.87,
+        "accrued": 14465.87,
         "collected": 14654.87,
-        "outstanding": -199,
+        "outstanding": -189,
         "notRecorded": 0
       }
     },
@@ -1067,7 +1067,7 @@
     ],
     "jobs": {
       "count": 247,
-      "charged": 14455.87,
+      "charged": 14465.87,
       "received": 14000.87,
       "years": [
         1913,
@@ -1132,7 +1132,7 @@
         {
           "client": "Greeley Square Hotel Co",
           "jobs": 7,
-          "charged": 360
+          "charged": 370
         },
         {
           "client": "Chas Scribners Sons",
@@ -1446,9 +1446,9 @@
     "deductionsExcluded": 125,
     "netsExcluded": 82,
     "carriedSumsExcluded": 92,
-    "struckExcluded": 1,
+    "struckExcluded": 3,
     "wordlessReceipts": 0,
-    "rubbedExcluded": 5,
+    "rubbedExcluded": 4,
     "pencilSumsExcluded": 14,
     "readByInk": 16,
     "inkConflicts": 0,
@@ -12560,7 +12560,7 @@
       "ref": "18532",
       "section": "Leaf 8: May 1914",
       "work": null,
-      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' (Ins) Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
+      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
     },
     {
       "year": 1914,
@@ -12581,7 +12581,7 @@
       "ref": "18532",
       "section": "Leaf 8: May 1914",
       "work": null,
-      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' (Ins) Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
+      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
     },
     {
       "year": 1914,
@@ -12602,7 +12602,7 @@
       "ref": "18532",
       "section": "Leaf 8: May 1914",
       "work": null,
-      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' (Ins) Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
+      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
     },
     {
       "year": 1914,
@@ -12623,7 +12623,7 @@
       "ref": "16812",
       "section": "Leaf 9: May to July 1914",
       "work": null,
-      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' (Ins) Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
+      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
     },
     {
       "year": 1914,
@@ -12644,7 +12644,7 @@
       "ref": "16812",
       "section": "Leaf 9: May to July 1914",
       "work": null,
-      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' (Ins) Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
+      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
     },
     {
       "year": 1914,
@@ -15164,7 +15164,7 @@
       "ref": "17801",
       "section": "Leaf 27: October to December 1917",
       "work": null,
-      "entryWords": "Every Week Every Week 2 line drawings The Adoption of Bobby In San Fransico rec'd by check"
+      "entryWords": " Every Week 2 line drawings The Adoption of Bobby In San Fransico rec'd by check"
     },
     {
       "year": 1917,
@@ -15185,7 +15185,7 @@
       "ref": "17801",
       "section": "Leaf 27: October to December 1917",
       "work": null,
-      "entryWords": "Every Week Every Week 2 line drawings The Adoption of Bobby In San Fransico rec'd by check"
+      "entryWords": " Every Week 2 line drawings The Adoption of Bobby In San Fransico rec'd by check"
     },
     {
       "year": 1917,
@@ -15311,7 +15311,7 @@
       "ref": "16614",
       "section": "Leaf 28: December 1917 to January 1918",
       "work": null,
-      "entryWords": "Wells Fargo & Co 1 half tone drawing Your Boy and Mine bill rec'd by check"
+      "entryWords": "Wells Fargo & Co 1 half tone drawing bill rec'd by check"
     },
     {
       "year": 1917,
@@ -17815,10 +17815,10 @@
     {
       "year": 1920,
       "yearFrom": "the year the volume last stated, carried forward",
-      "gross": 65,
+      "gross": 75,
       "rateWritten": null,
       "commission": 0,
-      "net": 65,
+      "net": 75,
       "receiptWritten": null,
       "receiptYear": null,
       "check": null,
@@ -23753,7 +23753,7 @@
       "ref": "16650",
       "section": "Leaf 104: July 1935 to March 1936",
       "work": null,
-      "entryWords": " Pittsburgh travel expenses Springfield Travel expenses Whitney Museum 1 water color, com. 250 House on Pamet River rec'd by check commission 250"
+      "entryWords": " Pittsburgh travel expenses Springfield Travel expenses Whitney Museum 1 water color, com. 250 House on Pamet River rec'd by check 250"
     },
     {
       "year": 1936,
@@ -23774,7 +23774,7 @@
       "ref": "16650",
       "section": "Leaf 104: July 1935 to March 1936",
       "work": null,
-      "entryWords": " Pittsburgh travel expenses Springfield Travel expenses Whitney Museum 1 water color, com. 250 House on Pamet River rec'd by check commission 250"
+      "entryWords": " Pittsburgh travel expenses Springfield Travel expenses Whitney Museum 1 water color, com. 250 House on Pamet River rec'd by check 250"
     },
     {
       "year": 1936,
@@ -23795,7 +23795,7 @@
       "ref": "16650",
       "section": "Leaf 104: July 1935 to March 1936",
       "work": null,
-      "entryWords": " Pittsburgh travel expenses Springfield Travel expenses Whitney Museum 1 water color, com. 250 House on Pamet River rec'd by check commission 250"
+      "entryWords": " Pittsburgh travel expenses Springfield Travel expenses Whitney Museum 1 water color, com. 250 House on Pamet River rec'd by check 250"
     },
     {
       "year": 1936,
@@ -25076,7 +25076,7 @@
       "ref": "18089",
       "section": "Leaf 117: April to June 1944",
       "work": null,
-      "entryWords": "Frank K. M. Rehn w.c. Sierra Madre at Saltillo w.c. Oregon Coast w.c. Sierra Madre at Monterrey w.c. Four Dead Trees Shakespeare at Dusk Cape Cod Evening w.c. Roofs of Cobb's Barns  less commission expenses \" expenses rec'd by check"
+      "entryWords": "Frank K. M. Rehn w.c. Sierra Madre at Saltillo w.c. Oregon Coast w.c. Sierra Madre at Monterrey w.c. Four Dead Trees Shakespeare at Dusk Cape Cod Evening w.c. Roofs of Cobb's Barns  less commission \" expenses rec'd by check"
     },
     {
       "year": 1944,
@@ -25097,7 +25097,7 @@
       "ref": "18089",
       "section": "Leaf 117: April to June 1944",
       "work": null,
-      "entryWords": "Frank K. M. Rehn w.c. Sierra Madre at Saltillo w.c. Oregon Coast w.c. Sierra Madre at Monterrey w.c. Four Dead Trees Shakespeare at Dusk Cape Cod Evening w.c. Roofs of Cobb's Barns  less commission expenses \" expenses rec'd by check"
+      "entryWords": "Frank K. M. Rehn w.c. Sierra Madre at Saltillo w.c. Oregon Coast w.c. Sierra Madre at Monterrey w.c. Four Dead Trees Shakespeare at Dusk Cape Cod Evening w.c. Roofs of Cobb's Barns  less commission \" expenses rec'd by check"
     },
     {
       "year": 1944,
@@ -25118,7 +25118,7 @@
       "ref": "18089",
       "section": "Leaf 117: April to June 1944",
       "work": null,
-      "entryWords": "Frank K. M. Rehn w.c. Sierra Madre at Saltillo w.c. Oregon Coast w.c. Sierra Madre at Monterrey w.c. Four Dead Trees Shakespeare at Dusk Cape Cod Evening w.c. Roofs of Cobb's Barns  less commission expenses \" expenses rec'd by check"
+      "entryWords": "Frank K. M. Rehn w.c. Sierra Madre at Saltillo w.c. Oregon Coast w.c. Sierra Madre at Monterrey w.c. Four Dead Trees Shakespeare at Dusk Cape Cod Evening w.c. Roofs of Cobb's Barns  less commission \" expenses rec'd by check"
     },
     {
       "year": 1944,
@@ -25139,7 +25139,7 @@
       "ref": "18089",
       "section": "Leaf 117: April to June 1944",
       "work": null,
-      "entryWords": "Frank K. M. Rehn w.c. Sierra Madre at Saltillo w.c. Oregon Coast w.c. Sierra Madre at Monterrey w.c. Four Dead Trees Shakespeare at Dusk Cape Cod Evening w.c. Roofs of Cobb's Barns  less commission expenses \" expenses rec'd by check"
+      "entryWords": "Frank K. M. Rehn w.c. Sierra Madre at Saltillo w.c. Oregon Coast w.c. Sierra Madre at Monterrey w.c. Four Dead Trees Shakespeare at Dusk Cape Cod Evening w.c. Roofs of Cobb's Barns  less commission \" expenses rec'd by check"
     },
     {
       "year": 1944,
@@ -25160,7 +25160,7 @@
       "ref": "18089",
       "section": "Leaf 117: April to June 1944",
       "work": null,
-      "entryWords": "Frank K. M. Rehn w.c. Sierra Madre at Saltillo w.c. Oregon Coast w.c. Sierra Madre at Monterrey w.c. Four Dead Trees Shakespeare at Dusk Cape Cod Evening w.c. Roofs of Cobb's Barns  less commission expenses \" expenses rec'd by check"
+      "entryWords": "Frank K. M. Rehn w.c. Sierra Madre at Saltillo w.c. Oregon Coast w.c. Sierra Madre at Monterrey w.c. Four Dead Trees Shakespeare at Dusk Cape Cod Evening w.c. Roofs of Cobb's Barns  less commission \" expenses rec'd by check"
     },
     {
       "year": 1944,
@@ -25181,7 +25181,7 @@
       "ref": "18089",
       "section": "Leaf 117: April to June 1944",
       "work": null,
-      "entryWords": "Frank K. M. Rehn w.c. Sierra Madre at Saltillo w.c. Oregon Coast w.c. Sierra Madre at Monterrey w.c. Four Dead Trees Shakespeare at Dusk Cape Cod Evening w.c. Roofs of Cobb's Barns  less commission expenses \" expenses rec'd by check"
+      "entryWords": "Frank K. M. Rehn w.c. Sierra Madre at Saltillo w.c. Oregon Coast w.c. Sierra Madre at Monterrey w.c. Four Dead Trees Shakespeare at Dusk Cape Cod Evening w.c. Roofs of Cobb's Barns  less commission \" expenses rec'd by check"
     },
     {
       "year": 1944,
@@ -26105,7 +26105,7 @@
       "ref": "17734",
       "section": "Leaf 124: June 1949 to March 1950",
       "work": null,
-      "entryWords": "total Life Magazine, reproduction Early Sunday Morning rec'd by check"
+      "entryWords": " Life Magazine, reproduction Early Sunday Morning rec'd by check"
     },
     {
       "year": 1949,
@@ -27008,7 +27008,7 @@
       "ref": "17132",
       "section": "Leaf 132: May to July 1954",
       "work": null,
-      "entryWords": " 52 Kennedy & Co 1 Les Deux Pigeons rec'd by check"
+      "entryWords": "  Kennedy & Co 1 Les Deux Pigeons rec'd by check"
     },
     {
       "year": 1954,
@@ -30763,7 +30763,7 @@
     {
       "year": 1917,
       "amount": 35,
-      "date": "July 6th",
+      "date": "July 9th",
       "ledger": "book-iv",
       "batch": 3,
       "leaf": "24",
@@ -33931,7 +33931,7 @@
     {
       "year": 1930,
       "amount": 3036.74,
-      "date": "\"",
+      "date": "\" 28",
       "ledger": "book-iv",
       "batch": 9,
       "leaf": "96",
