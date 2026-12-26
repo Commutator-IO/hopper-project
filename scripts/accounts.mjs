@@ -329,7 +329,37 @@ const instalmentRun = (rows) => {
     marks.set(p.row, i === 0 ? 'first' : 'part');
     amounts.set(p.row, p.sale.gross);
   });
-  return { rows: marks, parts: amounts, price, sale };
+  // What came in, over all the parts: the figure before the date on each row.
+  // The first cheque alone is a third of the money and would be compared with
+  // the whole price. Null as soon as one part does not show its figure.
+  const cheques = parts.map((p) => {
+    const cell = (p.row.plain[p.row.plain.length - 2] ?? '').trim();
+    return /^\d[\d,]*\.?$/.test(cell) ? Number(cell.replace(/[,.]/g, '')) : receiptIn(cell);
+  });
+  const receipt = cheques.every((c) => c !== null) ? cheques.reduce((a, c) => a + c, 0) : null;
+  return { rows: marks, parts: amounts, price, sale, receipt };
+};
+
+/**
+ * The cheques of a sale whose price stands on its own row and whose payments
+ * are numbered beside it: Book I leaf 59, Corn Hill, « 2000 - 1/3 | 1000 \quad
+ * 1st payment = 666 2/3 », and under it « 1000 | 2nd '' '' 666 2/3 ». The
+ * figure to hold against the net is the sum of the payments. Null where the
+ * row numbers no payment or no second one follows it.
+ */
+const numberedPayments = (rows, row) => {
+  const last = (r) => r.plain[r.plain.length - 1] ?? '';
+  if (!/\b1st\s+payment\b/i.test(last(row))) return null;
+  let sum = receiptIn(last(row));
+  let n = 1;
+  for (const next of rows.slice(rows.indexOf(row) + 1)) {
+    if ((next.plain[0] ?? '').trim() || !/^\s*(2nd|3rd|\dth)\b/i.test(last(next))) break;
+    const part = receiptIn(last(next));
+    if (part === null || sum === null) return null;
+    sum += part;
+    n++;
+  }
+  return n > 1 ? sum : null;
 };
 
 /** Rows set aside as instalments of a price written out above them. */
@@ -470,7 +500,9 @@ for (const file of files) {
       // leaves Book II's rows ending on the figure she wrote for the cheque —
       // « 1200 - 1/3 - | 800. » — which is what the check below is for.
       const money = cells.filter((_, i) => i !== dateCol);
-      const receipt = receiptIn(money[money.length - 1] ?? '');
+      const receipt =
+        (paid?.rows.has(row) ? paid.receipt : numberedPayments(rows, row)) ??
+        receiptIn(money[money.length - 1] ?? '');
       // When the money came. She writes it either in its own « When rec'd. »
       // column or, on the leaves that rule fewer columns, in the same cell as
       // the amount — « 3000 \quad June 3, 1931. » Both are looked at, and the
@@ -1130,10 +1162,22 @@ const ivEntryTrace = new Map();
         expensing = false;
       }
       const cells = row.plain;
-      const body = cells
+      // « Billed » or « rec'd » cancelled at the head of the description does not
+      // say what the row is. « Billed » rubbed out on leaf 5 bills nothing — read as live, it
+      // waited for a figure and took the next entry's — and the « rec'd »
+      // rubbed out on leaf 122 leaves a subtotal and not a second cheque.
+      const cancelled = (/^\s*\\struck\{((?:[^{}]|\{[^{}]*\})*)\}/.exec(row.cells[1] ?? '')?.[1] ?? '')
+        .replace(/\\ill\{\}/g, '')
+        .replace(/\\\w+\{([^{}]*)\}/g, '$1')
+        .trim();
+      const written = cells
         .slice(1, cells.length - 2)
         .join(' ')
         .trim();
+      const body =
+        (IV_BILL.test(cancelled) || IV_RECEIPT.test(cancelled)) && written.startsWith(cancelled)
+          ? written.slice(cancelled.length).trim()
+          : written;
       const read = bookIVAmount(cells);
       // A sum being worked across the columns is not a figure in the money
       // column, whatever stands there: the cell holds the cents of the
