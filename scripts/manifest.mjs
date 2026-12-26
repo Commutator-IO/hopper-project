@@ -367,6 +367,11 @@ const MACROS = [
   'uncertain',
   'struck',
   'add',
+  // Split from `add` by #33: the writer's own insertion is `add`, what the
+  // transcriber supplies is `supplied`. Counted apart because the census is
+  // what the schema page reports, and folding the two would hide how much of
+  // the reading is ours.
+  'supplied',
   'note',
   'marginal',
   'sketch',

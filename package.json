@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "npm run manifest && vite",
-    "build": "npm run manifest && npm run notes && npm run streak && npm run glossary && npm run framing && npm run spending && npm run places -- --check && tsc -b && vite build && npm run sitemap",
+    "build": "npm run manifest && npm run notes && npm run streak && npm run glossary && npm run framing && npm run spending && npm run places -- --check && npm run review && tsc -b && vite build && npm run sitemap",
     "lint": "oxlint --deny-warnings",
     "lint:md": "markdownlint-cli2",
     "preview": "vite preview",
@@ -27,6 +27,7 @@
     "lean": "node scripts/lean.mjs",
     "places": "node scripts/places.mjs",
     "notes": "node scripts/notes.mjs",
+    "review": "node scripts/review.mjs",
     "streak": "node scripts/streak.mjs",
     "formats": "node scripts/formats.mjs",
     "materials": "node scripts/materials.mjs",

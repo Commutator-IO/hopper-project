@@ -1,0 +1,4 @@
+{
+  "_comment": "Items of the review queue that somebody has answered, keyed by the id `npm run review` gives them, with the issue or commit that settled it. The only hand-written part of /review/: everything else on that page is read off the transcriptions, the status file and the accounts. Listing an id here removes the question from the page and records who answered it; it does not change the reading, which is corrected in the .tex itself. An id listed here that no longer occurs in the transcriptions is reported on stderr by the generator, so this file can be tidied when a reading changes under it.",
+  "items": {}
+}

@@ -89,6 +89,7 @@ export default defineConfig({
         technique: resolve(import.meta.dirname, 'technique/index.html'),
         schema: resolve(import.meta.dirname, 'schema/index.html'),
         method: resolve(import.meta.dirname, 'method/index.html'),
+        review: resolve(import.meta.dirname, 'review/index.html'),
         contribute: resolve(import.meta.dirname, 'contribute/index.html'),
         diaries: resolve(import.meta.dirname, 'diaries/index.html'),
         notebookGarrulities: resolve(import.meta.dirname, 'diaries/garrulities/index.html'),
