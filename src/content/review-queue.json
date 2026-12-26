@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T16:28:40.395Z",
+  "generated": "2026-12-26T16:51:34.554Z",
   "basis": "Read off the transcriptions, transcripts/status.json, the accounts and the declared work aliases. The counts are the true totals; the items listed under the apparatus marks are a sample of a couple per batch, because there are thousands of them and a list of all of them is a file nobody opens.",
   "totals": {
     "uncertain": 1028,
@@ -10,7 +10,7 @@
     "unparsed": 200,
     "likely": 4
   },
-  "answered": 26,
+  "answered": 167,
   "items": [
     {
       "id": "book-i-1-16800-uncertain-1",
@@ -179,20 +179,6 @@
       "link": "/book-i/#book-i/2/16548"
     },
     {
-      "id": "book-i-2-16548-ill-1",
-      "kind": "ill",
-      "ledger": "book-i",
-      "notebook": null,
-      "batch": 2,
-      "leaf": "6",
-      "ref": "16548",
-      "section": "Leaf 6: Night Shadows",
-      "word": "",
-      "before": "1926 Sold by E. P. Jennings to",
-      "after": "etchings which British Mus. rep",
-      "link": "/book-i/#book-i/2/16548"
-    },
-    {
       "id": "book-i-2-16548-uncertain-2",
       "kind": "uncertain",
       "ledger": "book-i",
@@ -207,7 +193,7 @@
       "link": "/book-i/#book-i/2/16548"
     },
     {
-      "id": "book-i-2-16548-ill-2",
+      "id": "book-i-2-16548-ill-1",
       "kind": "ill",
       "ledger": "book-i",
       "notebook": null,
@@ -219,6 +205,20 @@
       "before": "Keppel to Frank",
       "after": "\\$16 2/3 Jan. 19, 28.",
       "link": "/book-i/#book-i/2/16548"
+    },
+    {
+      "id": "book-i-2-17539-ill-2",
+      "kind": "ill",
+      "ledger": "book-i",
+      "notebook": null,
+      "batch": 2,
+      "leaf": "8",
+      "ref": "17539",
+      "section": "Leaf 8: East Side Interior",
+      "word": "",
+      "before": "of Modern Art - Edward Hopper Retrospective",
+      "after": "",
+      "link": "/book-i/#book-i/2/17539"
     },
     {
       "id": "unchecked-book-i#2",
@@ -504,8 +504,8 @@
       "ref": "17717",
       "section": "Leaf 49: One Man Shows",
       "word": "",
-      "before": "1929 Jan. Feb. \" \" \" \"",
-      "after": "\"",
+      "before": "jo 1934 ---",
+      "after": "--- Fogg Museum --- Harvard, Cambridge.",
       "link": "/book-i/#book-i/5/17717"
     },
     {
@@ -530,23 +530,23 @@
       "ref": "18392",
       "section": "Leaf 56: Oils 1928",
       "word": "",
-      "before": "Ap. 17, 28.",
-      "after": "",
+      "before": "Every",
+      "after": "above is text under paper rather than",
       "link": "/book-i/#book-i/6/18392"
     },
     {
-      "id": "book-i-6-18392-ill-2",
+      "id": "book-i-6-18424-ill-2",
       "kind": "ill",
       "ledger": "book-i",
       "notebook": null,
       "batch": 6,
-      "leaf": "56",
-      "ref": "18392",
-      "section": "Leaf 56: Oils 1928",
+      "leaf": "57",
+      "ref": "18424",
+      "section": "Leaf 57: Oils 1928--29 (clipping turned back)",
       "word": "",
-      "before": "Ap. 17, 28.",
+      "before": "",
       "after": "",
-      "link": "/book-i/#book-i/6/18392"
+      "link": "/book-i/#book-i/6/18424"
     },
     {
       "id": "book-i-6-18424-uncertain-1",
@@ -762,8 +762,8 @@
       "ref": "17162",
       "section": "Leaf 85: Current Exhibitions continued",
       "word": "",
-      "before": "jo",
-      "after": "5, 1927.",
+      "before": "clipping begins; each",
+      "after": "means « under paper ». They are",
       "link": "/book-i/#book-i/9/17162"
     },
     {
@@ -776,8 +776,8 @@
       "ref": "17162",
       "section": "Leaf 85: Current Exhibitions continued",
       "word": "",
-      "before": "",
-      "after": "aned by",
+      "before": "jo",
+      "after": "sent on loan - (Mrs. Harper .)",
       "link": "/book-i/#book-i/9/17162"
     },
     {

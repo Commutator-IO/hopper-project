@@ -27,6 +27,8 @@ interface Word {
   after: string;
   /** Left, top, right, bottom, as fractions of the photograph. */
   box?: [number, number, number, number];
+  /** A second reading, offered when the word was framed. */
+  alt?: string;
 }
 
 type Verdict = 'yes' | 'other' | 'unreadable' | 'hers' | 'ours';
@@ -55,6 +57,7 @@ const TEXT = {
     uncertainFar: (w: string) => `Is this word on the sheet “${w}”?`,
     add: (w: string) => `Is “${w}” written on the sheet?`,
     yes: 'Yes',
+    alt: (w: string) => `It reads “${w}”`,
     other: 'Another word',
     send: 'Save',
     unreadable: 'Cannot be read',
@@ -88,6 +91,7 @@ const TEXT = {
     uncertainFar: (w: string) => `Ce mot du feuillet est-il « ${w} » ?`,
     add: (w: string) => `« ${w} » est-il écrit sur le feuillet ?`,
     yes: 'Oui',
+    alt: (w: string) => `Je lis « ${w} »`,
     other: 'Un autre mot',
     send: 'Enregistrer',
     unreadable: 'Illisible',
@@ -245,6 +249,15 @@ export function WordReview() {
               {current.kind === 'uncertain' && (
                 <button type="button" className={button} onClick={() => answer({ verdict: 'yes' })}>
                   {t.yes}
+                </button>
+              )}
+              {current.alt && (
+                <button
+                  type="button"
+                  className={button}
+                  onClick={() => answer({ verdict: 'other', text: current.alt })}
+                >
+                  {t.alt(current.alt)}
                 </button>
               )}
               {current.kind === 'add' ? (

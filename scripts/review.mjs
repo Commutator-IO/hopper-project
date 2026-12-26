@@ -202,7 +202,9 @@ const linkFor = (dir, batch, ref) =>
  */
 const words = [];
 const settled = new Set();
-const boxes = JSON.parse(readFileSync(join(ROOT, 'src/content/review-boxes.json'), 'utf8')).boxes;
+const { boxes, readings = {} } = JSON.parse(
+  readFileSync(join(ROOT, 'src/content/review-boxes.json'), 'utf8'),
+);
 
 /** The text with every `\note{…}` blanked, its line breaks kept. */
 function withoutNotes(text) {
@@ -270,6 +272,7 @@ for (const f of files()) {
         word: mark.word,
         after: mark.after,
         ...(boxes[id] ? { box: boxes[id] } : {}),
+        ...(readings[id] ? { alt: readings[id] } : {}),
       });
     }
 
@@ -428,7 +431,10 @@ const out = {
 writeFileSync(resolve(ROOT, 'src/content/review-queue.json'), `${JSON.stringify(out, null, 2)}\n`);
 
 // The framed words first: they are the ones a person can answer at a glance.
-words.sort((a, b) => Number(!a.box) - Number(!b.box));
+// Among them, those with two readings to choose from, then the other doubts,
+// then the insertions, which only need to be seen on the sheet.
+const rank = (w) => (w.box ? 0 : 4) + (w.alt ? 0 : w.kind === 'add' ? 2 : 1);
+words.sort((a, b) => rank(a) - rank(b));
 writeFileSync(
   resolve(ROOT, 'src/content/review-words.json'),
   `{"items":[\n${words.map((w) => JSON.stringify(w)).join(',\n')}\n]}\n`,
