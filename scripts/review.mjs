@@ -189,9 +189,42 @@ function files() {
 const linkFor = (dir, batch, ref) =>
   dir === 'notebooks' ? null : `/${dir}/#${dir}/${batch}/${ref}`;
 
+/**
+ * Every word a person can settle, for the one-at-a-time view of /review/.
+ *
+ * The list above samples; this does not, because a person working through the
+ * words needs the next one and not a specimen. Left out: a mark inside a
+ * `\note{}`, which describes a reading rather than being one, and a word that
+ * lies under a pasted paper, which no photograph shows.
+ *
+ * The id is a digest of the word and its neighbours, not a position, so that
+ * an answer still names the same word after a row is inserted above it.
+ */
+const words = [];
+const boxes = JSON.parse(readFileSync(join(ROOT, 'src/content/review-boxes.json'), 'utf8')).boxes;
+
+/** The text with every `\note{…}` blanked, its line breaks kept. */
+function withoutNotes(text) {
+  let out = text;
+  const re = /\\note(\[[^\]]*\])?\{/g;
+  let m;
+  while ((m = re.exec(text))) {
+    const open = m.index + m[0].length - 1;
+    const arg = braced(text, open);
+    if (!arg) continue;
+    out =
+      out.slice(0, m.index) +
+      text.slice(m.index, arg.end + 1).replace(/[^\n]/g, ' ') +
+      out.slice(arg.end + 1);
+    re.lastIndex = arg.end;
+  }
+  return out;
+}
+
 for (const f of files()) {
   const text = readFileSync(f.path, 'utf8');
   const lines = text.split('\n');
+  const bare = withoutNotes(text).split('\n');
   const isNotebook = f.dir === 'notebooks';
   // A notebook's one file names itself; a ledger's batch is in its filename.
   const notebook = isNotebook
@@ -203,7 +236,7 @@ for (const f of files()) {
   let section = null;
   const perBatch = { ill: 0, uncertain: 0, add: 0 };
 
-  for (const raw of lines) {
+  for (const [at, raw] of lines.entries()) {
     const line = raw.trim();
     if (line.startsWith('%')) continue;
     const sheet = /\\sheet\{(\d+)\}\{([^}]*)\}/.exec(line);
@@ -215,6 +248,27 @@ for (const f of files()) {
     const sec = /\\section\*?\{([^}]*)\}/.exec(line);
     if (sec) section = sec[1].replace(/\\[a-zA-Z]+/g, '').trim();
     if (ref === null) continue;
+
+    for (const mark of marksOn(bare[at].replaceAll('\\ill[under paper]{}', ' ').trim())) {
+      const dir = isNotebook ? notebook : f.dir;
+      const id = uniq(
+        `word-${dir}-${ref}-${mark.kind}-${digest([mark.before, mark.word, mark.after].join('|'))}`,
+      );
+      seenIds.add(id);
+      if (answered.has(id)) continue;
+      words.push({
+        id,
+        kind: mark.kind,
+        ledger: isNotebook ? 'notebooks' : f.dir,
+        notebook,
+        leaf,
+        ref: Number(ref),
+        before: mark.before,
+        word: mark.word,
+        after: mark.after,
+        ...(boxes[id] ? { box: boxes[id] } : {}),
+      });
+    }
 
     for (const mark of marksOn(line)) {
       bump(mark.kind);
@@ -366,6 +420,15 @@ const out = {
   items,
 };
 writeFileSync(resolve(ROOT, 'src/content/review-queue.json'), `${JSON.stringify(out, null, 2)}\n`);
+
+// The framed words first: they are the ones a person can answer at a glance.
+words.sort((a, b) => Number(!a.box) - Number(!b.box));
+writeFileSync(
+  resolve(ROOT, 'src/content/review-words.json'),
+  `{"items":[\n${words.map((w) => JSON.stringify(w)).join(',\n')}\n]}\n`,
+);
+const lost = Object.keys(boxes).filter((id) => !seenIds.has(id));
+if (lost.length) process.stderr.write(`review: ${lost.length} frame(s) name no word: ${lost.join(', ')}\n`);
 
 const say = Object.entries(totals)
   .sort((a, b) => b[1] - a[1])

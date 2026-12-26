@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Page } from './components/Frame.tsx';
+import { WordReview } from './components/WordReview.tsx';
 import { LEDGERS, NOTEBOOKS, SHEETS } from './content/catalogue.ts';
 import QUEUE from './content/review-queue.json';
 import { url } from './lib/base.ts';
@@ -23,11 +24,11 @@ import { REPO } from './lib/report.ts';
  *
  * ## What it does not do
  *
- * It takes no answers. A correction belongs in the `.tex` file that holds the
- * reading, so that the apparatus and the TEI move with it, and the way to send
- * one is the issue link each item carries. A page that collected answers in a
- * browser would be a second record of the reading, disagreeing with the first
- * as soon as anybody edited a transcription.
+ * It changes no reading. A correction belongs in the `.tex` file that holds the
+ * reading, so that the apparatus and the TEI move with it. The one-at-a-time
+ * view (`WordReview`) keeps a reader's answers in their browser only until they
+ * are copied out and sent, and neither it nor the list declares a batch
+ * checked: that is a person's, sheet by sheet, in `transcripts/status.json`.
  */
 
 type Kind = 'unchecked' | 'uncertain' | 'ill' | 'add' | 'arithmetic' | 'unparsed' | 'likely';
@@ -192,6 +193,8 @@ export function ReviewPage() {
           <Stat n={QUEUE.answered} label="answered so far" />
         </dl>
       </header>
+
+      <WordReview />
 
       <section className="border-b border-ink-200 py-8">
         <h2 className="font-serif text-2xl text-ink-900">How to read this list</h2>
