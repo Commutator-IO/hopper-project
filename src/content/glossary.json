@@ -737,7 +737,7 @@
       "written": "Rec'd",
       "means": "Received. In Book I it heads the column of what actually came in; in Book IV it opens the red line under a charge — « rec'd by check » — that says the account is settled.",
       "match": "[Rr]ec['’]d",
-      "count": 717,
+      "count": 718,
       "sheets": 251,
       "seen": [
         {
@@ -1137,8 +1137,8 @@
       "written": "\" · \" \" \"",
       "means": "A ditto: this line repeats the line above, in that column. A row of nothing but dittoes is the row above it over again — a second cheque to the same client, most often — and it carries no new fact except its own figure.",
       "match": "(^|│ )\\s*(?:\"|”)(?:\\s*(?:\"|”))*\\s*(?= │|$)",
-      "count": 440,
-      "sheets": 87,
+      "count": 439,
+      "sheets": 86,
       "seen": [
         {
           "ledger": "dealers",

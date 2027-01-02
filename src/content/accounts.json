@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-24T17:54:16.547Z",
+  "generated": "2026-12-26T16:27:44.140Z",
   "basis": "accrual, dated at the leaf's own date column",
   "note": "Sales the transcriptions record, dated at the sale rather than at the cheque. Built only from transcribed leaves, so every figure is a floor under a number nobody knows yet, not a total of Edward Hopper's income. Nothing here is taken from any source but the .tex files.",
   "limit": "The accrual basis reaches the oils and not the etchings, and the ledgers are the reason. On the oils leaves the first column dates the sale. On the etchings leaves it dates the exhibition. The header reads « Date | accepted / Refused | Exhibitions | Sold to, and terms | Received », and one line carries an impression's whole history, so a sale in it has no date of its own but the day its cheque cleared. Those rows are in `unparsed` with their receipt year rather than dated wrongly, and a cash-basis account could be built from them without re-reading a leaf. Book II rules no columns at all, and it needs the other half of the same rule: a leaf there is one work with one sale line, carrying buyer, price and the cut, the cheque and the date, so the date is in the last column and never in the first. It is read there only on a leaf that rules nothing, only where the first column dates nothing, and only where the last cell holds a date and nothing besides.",
@@ -26,8 +26,8 @@
   },
   "arithmetic": {
     "checkable": 96,
-    "agree": 90,
-    "disagree": 6,
+    "agree": 92,
+    "disagree": 4,
     "note": "Where a row states one sale and one receipt, the receipt is compared with price less commission. A disagreement is reported, never corrected: it most often means a figure was misread, and it points at the row to go back to."
   },
   "activities": [
@@ -91,44 +91,44 @@
         },
         {
           "year": 1920,
-          "accrued": 2950,
+          "accrued": 2960,
           "received": 2794,
           "notRecorded": 0,
-          "outstanding": -209
+          "outstanding": -199
         },
         {
           "year": 1922,
           "accrued": 1075,
           "received": 1075,
           "notRecorded": 0,
-          "outstanding": -209
+          "outstanding": -199
         },
         {
           "year": 1923,
           "accrued": 1279.2,
           "received": 1304.2,
           "notRecorded": 0,
-          "outstanding": -234
+          "outstanding": -224
         },
         {
           "year": 1924,
           "accrued": 1015,
           "received": 980,
           "notRecorded": 0,
-          "outstanding": -199
+          "outstanding": -189
         },
         {
           "year": 1925,
           "accrued": 1218.67,
           "received": 1218.67,
           "notRecorded": 0,
-          "outstanding": -199
+          "outstanding": -189
         }
       ],
       "totals": {
-        "accrued": 14455.87,
+        "accrued": 14465.87,
         "collected": 14654.87,
-        "outstanding": -199,
+        "outstanding": -189,
         "notRecorded": 0
       }
     },
@@ -520,289 +520,289 @@
         },
         {
           "year": 1928,
-          "accrued": 7828.68,
+          "accrued": 7855.68,
           "received": 7870.68,
           "notRecorded": 0,
-          "outstanding": -1847.35
+          "outstanding": -1820.35
         },
         {
           "year": 1929,
           "accrued": 10660.86,
           "received": 10661.36,
           "notRecorded": 0,
-          "outstanding": -1847.85
+          "outstanding": -1820.85
         },
         {
           "year": 1930,
           "accrued": 5513.41,
           "received": 5533.41,
           "notRecorded": 0,
-          "outstanding": -1867.85
+          "outstanding": -1840.85
         },
         {
           "year": 1931,
           "accrued": 5829.18,
           "received": 10018.75,
           "notRecorded": 0,
-          "outstanding": -6057.42
+          "outstanding": -6030.42
         },
         {
           "year": 1932,
           "accrued": 2104.5,
           "received": 4421.84,
           "notRecorded": 0,
-          "outstanding": -8374.76
+          "outstanding": -8347.76
         },
         {
           "year": 1933,
           "accrued": 76.66,
           "received": 2081,
           "notRecorded": 0,
-          "outstanding": -10379.1
+          "outstanding": -10352.1
         },
         {
           "year": 1934,
           "accrued": 6510.34,
           "received": 4087,
           "notRecorded": 0,
-          "outstanding": -7955.76
+          "outstanding": -7928.76
         },
         {
           "year": 1935,
           "accrued": 609,
           "received": 2334.46,
           "notRecorded": 0,
-          "outstanding": -9681.22
+          "outstanding": -9654.22
         },
         {
           "year": 1936,
           "accrued": 2614.76,
           "received": 5639.91,
           "notRecorded": 0,
-          "outstanding": -12706.37
+          "outstanding": -12679.37
         },
         {
           "year": 1937,
           "accrued": 6983.34,
           "received": 5714.27,
           "notRecorded": 0,
-          "outstanding": -11437.3
+          "outstanding": -11410.3
         },
         {
           "year": 1938,
           "accrued": 10031.84,
           "received": 6171.05,
           "notRecorded": 0,
-          "outstanding": -7576.51
+          "outstanding": -7549.51
         },
         {
           "year": 1939,
           "accrued": 3250,
           "received": 2160.47,
           "notRecorded": 0,
-          "outstanding": -6486.98
+          "outstanding": -6459.98
         },
         {
           "year": 1940,
           "accrued": 6699.82,
           "received": 4438.16,
           "notRecorded": 0,
-          "outstanding": -4225.32
+          "outstanding": -4198.32
         },
         {
           "year": 1941,
           "accrued": 1590,
           "received": 874.6,
           "notRecorded": 0,
-          "outstanding": -3509.92
+          "outstanding": -3482.92
         },
         {
           "year": 1942,
           "accrued": 8430,
           "received": 5857.44,
           "notRecorded": 0,
-          "outstanding": -937.36
+          "outstanding": -910.36
         },
         {
           "year": 1943,
           "accrued": 4922.83,
           "received": 3338.37,
           "notRecorded": 0,
-          "outstanding": 647.1
+          "outstanding": 674.1
         },
         {
           "year": 1944,
           "accrued": 10455,
           "received": 6761.77,
           "notRecorded": 0,
-          "outstanding": 4340.33
+          "outstanding": 4367.33
         },
         {
           "year": 1945,
           "accrued": 4725.06,
           "received": 3632.18,
           "notRecorded": 0,
-          "outstanding": 5433.21
+          "outstanding": 5460.21
         },
         {
           "year": 1946,
           "accrued": 8050,
           "received": 5341.57,
           "notRecorded": 0,
-          "outstanding": 8141.64
+          "outstanding": 8168.64
         },
         {
           "year": 1947,
           "accrued": 3520.53,
           "received": 2360.53,
           "notRecorded": 0,
-          "outstanding": 9301.64
+          "outstanding": 9328.64
         },
         {
           "year": 1948,
           "accrued": 11383.49,
           "received": 7374.54,
           "notRecorded": 0,
-          "outstanding": 13310.59
+          "outstanding": 13337.59
         },
         {
           "year": 1949,
           "accrued": 9026.8,
           "received": 3661.14,
           "notRecorded": 0,
-          "outstanding": 18676.25
+          "outstanding": 18703.25
         },
         {
           "year": 1950,
           "accrued": 4790,
           "received": 3408.49,
           "notRecorded": 0,
-          "outstanding": 20057.76
+          "outstanding": 20084.76
         },
         {
           "year": 1951,
           "accrued": 4870,
           "received": 4870,
           "notRecorded": 0,
-          "outstanding": 20057.76
+          "outstanding": 20084.76
         },
         {
           "year": 1952,
           "accrued": 15625.25,
           "received": 11371.03,
           "notRecorded": 0,
-          "outstanding": 24311.98
+          "outstanding": 24338.98
         },
         {
           "year": 1953,
           "accrued": 4147.77,
           "received": 4029.07,
           "notRecorded": 0,
-          "outstanding": 24430.68
+          "outstanding": 24457.68
         },
         {
           "year": 1954,
           "accrued": 31213.48,
           "received": 20799.82,
           "notRecorded": 0,
-          "outstanding": 34844.34
+          "outstanding": 34871.34
         },
         {
           "year": 1955,
           "accrued": 9262.2,
           "received": 13406.39,
           "notRecorded": 0,
-          "outstanding": 30700.15
+          "outstanding": 30727.15
         },
         {
           "year": 1956,
           "accrued": 39457.13,
           "received": 26098.61,
           "notRecorded": 0,
-          "outstanding": 44058.67
+          "outstanding": 44085.67
         },
         {
           "year": 1957,
           "accrued": 25013.08,
           "received": 25013.08,
           "notRecorded": 0,
-          "outstanding": 44058.67
+          "outstanding": 44085.67
         },
         {
           "year": 1958,
           "accrued": 29687.53,
           "received": 19861.37,
           "notRecorded": 0,
-          "outstanding": 53884.83
+          "outstanding": 53911.83
         },
         {
           "year": 1959,
           "accrued": 20047.73,
           "received": 13289.92,
           "notRecorded": 0,
-          "outstanding": 60642.64
+          "outstanding": 60669.64
         },
         {
           "year": 1960,
           "accrued": 17040.73,
           "received": 11657.24,
           "notRecorded": 0,
-          "outstanding": 66026.13
+          "outstanding": 66053.13
         },
         {
           "year": 1961,
           "accrued": 15922.2,
           "received": 15637.21,
           "notRecorded": 0,
-          "outstanding": 66311.12
+          "outstanding": 66338.12
         },
         {
           "year": 1962,
           "accrued": 46516.97,
           "received": 40217.56,
           "notRecorded": 0,
-          "outstanding": 72610.53
+          "outstanding": 72637.53
         },
         {
           "year": 1963,
           "accrued": 47981.83,
           "received": 25657.16,
           "notRecorded": 0,
-          "outstanding": 94935.2
+          "outstanding": 94962.2
         },
         {
           "year": 1964,
           "accrued": 32819.98,
           "received": 21947.98,
           "notRecorded": 0,
-          "outstanding": 105807.2
+          "outstanding": 105834.2
         },
         {
           "year": 1965,
           "accrued": 25100,
           "received": 26100,
           "notRecorded": 0,
-          "outstanding": 104807.2
+          "outstanding": 104834.2
         },
         {
           "year": 1966,
           "accrued": 25000,
           "received": 18666.67,
           "notRecorded": 0,
-          "outstanding": 111140.53
+          "outstanding": 111167.53
         },
         {
           "year": 1967,
           "accrued": 8100,
           "received": 8157.06,
           "notRecorded": 0,
-          "outstanding": 111083.47
+          "outstanding": 111110.47
         }
       ],
       "totals": {
-        "accrued": 543354.84,
+        "accrued": 543381.84,
         "collected": 432271.37,
-        "outstanding": 111083.47,
+        "outstanding": 111110.47,
         "notRecorded": 0
       }
     }
@@ -999,7 +999,7 @@
           "The Dance of the Golden Gods",
           "Alone",
           "Alias John Doe",
-          "The Haunting of the Lady",
+          "The Haunting of the Lady Shannon",
           "Finish the Fight",
           "A Hand-Made Hero",
           "The Two Gun Girl",
@@ -1067,7 +1067,7 @@
     ],
     "jobs": {
       "count": 247,
-      "charged": 14455.87,
+      "charged": 14465.87,
       "received": 14000.87,
       "years": [
         1913,
@@ -1132,7 +1132,7 @@
         {
           "client": "Greeley Square Hotel Co",
           "jobs": 7,
-          "charged": 360
+          "charged": 370
         },
         {
           "client": "Chas Scribners Sons",
@@ -1442,13 +1442,13 @@
       ]
     },
     "receipts": 578,
-    "subtotalsExcluded": 59,
-    "deductionsExcluded": 124,
-    "netsExcluded": 81,
-    "carriedSumsExcluded": 91,
-    "struckExcluded": 1,
+    "subtotalsExcluded": 58,
+    "deductionsExcluded": 125,
+    "netsExcluded": 82,
+    "carriedSumsExcluded": 92,
+    "struckExcluded": 3,
     "wordlessReceipts": 0,
-    "rubbedExcluded": 6,
+    "rubbedExcluded": 4,
     "pencilSumsExcluded": 14,
     "readByInk": 16,
     "inkConflicts": 0,
@@ -1525,7 +1525,7 @@
       "gross": 18378,
       "commission": 6125.97,
       "net": 12252.03,
-      "disagreements": 1,
+      "disagreements": 0,
       "received": 2999.99
     },
     {
@@ -1543,7 +1543,7 @@
       "gross": 3880,
       "commission": 1293.33,
       "net": 2586.67,
-      "disagreements": 1,
+      "disagreements": 0,
       "received": 2400
     },
     {
@@ -7990,10 +7990,10 @@
       "rateWritten": "1/3",
       "commission": 666.67,
       "net": 1333.33,
-      "receiptWritten": 666.6666666666666,
+      "receiptWritten": 1333.3333333333333,
       "receiptYear": 1932,
-      "check": "disagrees",
-      "written": 666.6666666666666,
+      "check": "agrees",
+      "written": 1333.3333333333333,
       "activity": "art",
       "ledger": "book-i",
       "batch": 6,
@@ -8959,10 +8959,10 @@
       "rateWritten": "1/3",
       "commission": 833.33,
       "net": 1666.67,
-      "receiptWritten": 333.3333333333333,
+      "receiptWritten": 1666.6666666666665,
       "receiptYear": null,
-      "check": "disagrees",
-      "written": 333.3333333333333,
+      "check": "agrees",
+      "written": 1666.6666666666665,
       "activity": "art",
       "ledger": "book-i",
       "batch": 8,
@@ -12560,7 +12560,7 @@
       "ref": "18532",
       "section": "Leaf 8: May 1914",
       "work": null,
-      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' (Ins) Order 11667 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
+      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
     },
     {
       "year": 1914,
@@ -12581,7 +12581,7 @@
       "ref": "18532",
       "section": "Leaf 8: May 1914",
       "work": null,
-      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' (Ins) Order 11667 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
+      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
     },
     {
       "year": 1914,
@@ -12602,7 +12602,7 @@
       "ref": "18532",
       "section": "Leaf 8: May 1914",
       "work": null,
-      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' (Ins) Order 11667 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
+      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
     },
     {
       "year": 1914,
@@ -12623,7 +12623,7 @@
       "ref": "16812",
       "section": "Leaf 9: May to July 1914",
       "work": null,
-      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' (Ins) Order 11667 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
+      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
     },
     {
       "year": 1914,
@@ -12644,7 +12644,7 @@
       "ref": "16812",
       "section": "Leaf 9: May to July 1914",
       "work": null,
-      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' (Ins) Order 11667 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
+      "entryWords": "U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Petrof the Vassel'' (Eclair) Order 11398 U.S. Printing & Litho Co 1 line drawing (9 sheet) The Horrors of War (Eclair) Order 11529 U.S. Printing & Litho Co 1 line drawing (9 sheet) ``Whom the Gods Destroy'' Order 11664 (Eclair) Asc. Sunday Magazines 2 line drawings ``My Lucky Day'' ``Brick'' Received by check"
     },
     {
       "year": 1914,
@@ -14254,14 +14254,14 @@
       "check": null,
       "activity": "illustration",
       "charge": "an itemised charge",
-      "description": "The Menace of Trind Dolts",
+      "description": "The Menace of Trivial Doubts",
       "ledger": "book-iv",
       "batch": 2,
       "leaf": "19",
       "ref": "17669",
       "section": "Leaf 19: November 1916 to January 1917",
       "work": null,
-      "entryWords": "Asc. Sunday Magazines 3 line drawings The Menace of Trind Dolts Rec'd by check"
+      "entryWords": "Asc. Sunday Magazines 3 line drawings The Menace of Trivial Doubts Rec'd by check"
     },
     {
       "year": 1917,
@@ -15311,7 +15311,7 @@
       "ref": "16614",
       "section": "Leaf 28: December 1917 to January 1918",
       "work": null,
-      "entryWords": "Wells Fargo & Co 1 half tone drawing Your Boy and Mine bill rec'd by check"
+      "entryWords": "Wells Fargo & Co 1 half tone drawing bill rec'd by check"
     },
     {
       "year": 1917,
@@ -16193,7 +16193,7 @@
       "ref": "16966",
       "section": "Leaf 36: September to October 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -16214,7 +16214,7 @@
       "ref": "16966",
       "section": "Leaf 36: September to October 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -16235,7 +16235,7 @@
       "ref": "16966",
       "section": "Leaf 36: September to October 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -16256,7 +16256,7 @@
       "ref": "18168",
       "section": "Leaf 37: October to December 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -16277,7 +16277,7 @@
       "ref": "18168",
       "section": "Leaf 37: October to December 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -16298,7 +16298,7 @@
       "ref": "18168",
       "section": "Leaf 37: October to December 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -16319,7 +16319,7 @@
       "ref": "18168",
       "section": "Leaf 37: October to December 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -16333,14 +16333,14 @@
       "check": null,
       "activity": "illustration",
       "charge": "an itemised charge",
-      "description": "The Haunting of the Lady",
+      "description": "The Haunting of the Lady Shannon",
       "ledger": "book-iv",
       "batch": 4,
       "leaf": "37",
       "ref": "18168",
       "section": "Leaf 37: October to December 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -16361,7 +16361,7 @@
       "ref": "18168",
       "section": "Leaf 37: October to December 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -16382,7 +16382,7 @@
       "ref": "18168",
       "section": "Leaf 37: October to December 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -16403,7 +16403,7 @@
       "ref": "18168",
       "section": "Leaf 37: October to December 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -16424,7 +16424,7 @@
       "ref": "18168",
       "section": "Leaf 37: October to December 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -16445,7 +16445,7 @@
       "ref": "18168",
       "section": "Leaf 37: October to December 1918",
       "work": null,
-      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
+      "entryWords": "Adventure Magazine line drawings March 3rd issue Leete Protest Mis-Deal Dirty Jim The Finish The Dance of the Golden Gods Alone Alias John Doe The Haunting of the Lady Shannon Finish the Fight A Hand-Made Hero The Two Gun Girl Logotype Contents page  rec'd by check"
     },
     {
       "year": 1918,
@@ -17117,7 +17117,7 @@
       "ref": "17705",
       "section": "Leaf 44: December 1919 to March 1920",
       "work": null,
-      "entryWords": "The De Vinne Press 1 rough sketch 25 - bill rendered Porter Car bill rec'd by check"
+      "entryWords": "The De Vinne Press 1 rough sketch Feb 25 - bill rendered Porter Car bill rec'd by check"
     },
     {
       "year": 1920,
@@ -17138,7 +17138,7 @@
       "ref": "17705",
       "section": "Leaf 44: December 1919 to March 1920",
       "work": null,
-      "entryWords": "J. W. Thompson Co. time on 3 line drawings Charles Willeams Stores bill rec'd by check"
+      "entryWords": "J. W. Thompson Co. time on 3 line drawings Charles Williams Stores bill rec'd by check"
     },
     {
       "year": 1920,
@@ -17159,7 +17159,7 @@
       "ref": "17705",
       "section": "Leaf 44: December 1919 to March 1920",
       "work": null,
-      "entryWords": "Greeley Square Hotel Co 1 hlf tone drawing Mc Alpin Candy Shope bill rec'd by check"
+      "entryWords": "Greeley Square Hotel Co 1 hlf tone drawing Mc Alpin Candy Shop bill rec'd by check"
     },
     {
       "year": 1920,
@@ -17222,7 +17222,7 @@
       "ref": "18130",
       "section": "Leaf 45: January to February 1920",
       "work": null,
-      "entryWords": "Greeley Square Hotel Co 1 two color drawing March cover. S. Sophias bill rec'd by check"
+      "entryWords": "Greeley Square Hotel Co 1 two color drawing March cover. T. Topics bill rec'd by check"
     },
     {
       "year": 1920,
@@ -17306,7 +17306,7 @@
       "ref": "16469",
       "section": "Leaf 46: February to March 1920",
       "work": null,
-      "entryWords": "The Greeley Square Hotel Co 1 hlf tone drawing interior Siffin factory bill rec'd by check"
+      "entryWords": "The Greeley Square Hotel Co 1 hlf tone drawing interior Tiffin factory bill rec'd by check"
     },
     {
       "year": 1920,
@@ -17348,7 +17348,7 @@
       "ref": "17073",
       "section": "Leaf 47: March to May 1920",
       "work": null,
-      "entryWords": "Association Men 1 line drawing ``Billy Bradleys Snicker'' Greeley Square Hotel Co 2 hlf. drawings Our Vacation bill rec'd by check"
+      "entryWords": "Association Men 1 line drawing ``Billy Bradleys Snicker'' Greeley Square Hotel Co 2 line drawings Our Vacation bill rec'd by check"
     },
     {
       "year": 1920,
@@ -17579,7 +17579,7 @@
       "ref": "17045",
       "section": "Leaf 50: July to September 1920",
       "work": null,
-      "entryWords": "The Greeley Square Hotel Co 1 line drawing Gold Bronze Pierrot bill 10% dis 15 % rec'd by check"
+      "entryWords": "The Greeley Square Hotel Co 1 line drawing To a Bronze Pierrot bill 10% dis 15 % rec'd by check"
     },
     {
       "year": 1920,
@@ -17815,10 +17815,10 @@
     {
       "year": 1920,
       "yearFrom": "the year the volume last stated, carried forward",
-      "gross": 65,
+      "gross": 75,
       "rateWritten": null,
       "commission": 0,
-      "net": 65,
+      "net": 75,
       "receiptWritten": null,
       "receiptYear": null,
       "check": null,
@@ -17929,14 +17929,14 @@
       "check": null,
       "activity": "illustration",
       "charge": "an itemised charge",
-      "description": "Frisca.",
+      "description": "Fricca.",
       "ledger": "book-iv",
       "batch": 5,
       "leaf": "53",
       "ref": "16505",
       "section": "Leaf 53: December 1920 to March 1921",
       "work": null,
-      "entryWords": "Photoplay Pub. Co 1 line drawing Vamps of All Times Frisca. 2 bills 4 drawings rec'd by check"
+      "entryWords": "Photoplay Pub. Co 1 line drawing Vamps of All Times Fricca. 2 bills 4 drawings rec'd by check"
     },
     {
       "year": 1920,
@@ -18293,7 +18293,7 @@
       "ref": "16764",
       "section": "Leaf 57: March to June 1922",
       "work": null,
-      "entryWords": "Mutual Service Corp. 1 line drawing 3 cols. Vail & Globe for ``Our World'' bill rec'd by check"
+      "entryWords": "Mutual Service Corp. 1 line drawing 3 cols. Vail & globe for ``Our World'' bill rec'd by check"
     },
     {
       "year": 1922,
@@ -18377,7 +18377,7 @@
       "ref": "16871",
       "section": "Leaf 58: July to September 1922",
       "work": null,
-      "entryWords": "The Blackman Co. 1 line drawing Lamborne & Co Tallman Phillipine Sugar Mill bill rec'd by check"
+      "entryWords": "The Blackman Co. 1 line drawing Lamborn & Co Tallman Phillipine Sugar Mill bill rec'd by check"
     },
     {
       "year": 1922,
@@ -18398,7 +18398,7 @@
       "ref": "16871",
       "section": "Leaf 58: July to September 1922",
       "work": null,
-      "entryWords": "The Blackman Co. 1 line drawing Whitlock Hot clothes on Motor bill rec'd by check"
+      "entryWords": "The Blackman Co. 1 line drawing Mobiloil Welp Hot clothes on Motor bill rec'd by check"
     },
     {
       "year": 1922,
@@ -19280,7 +19280,7 @@
       "ref": "16797",
       "section": "Leaf 67: January to March 1924",
       "work": null,
-      "entryWords": "Mrs L. Whitins instruction 7 weeks Jan. 6th, 13th, 20,\" 27th Feb 3rd, 10,\" 17,\" rec'd by check"
+      "entryWords": "Mrs L. Melius instruction 7 weeks Jan. 6th, 13th, 20,\" 27th Feb 3rd, 10,\" 17,\" rec'd by check"
     },
     {
       "year": 1924,
@@ -19364,7 +19364,7 @@
       "ref": "18490",
       "section": "Leaf 68: March to June 1924",
       "work": null,
-      "entryWords": "Mrs L. Whitins instruction 4 weeks Feb. 24th Mar 2nd, 9th, 16th rec'd by check"
+      "entryWords": "Mrs L. Melius instruction 4 weeks Feb. 24th Mar 2nd, 9th, 16th rec'd by check"
     },
     {
       "year": 1924,
@@ -20225,7 +20225,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20246,7 +20246,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20267,7 +20267,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20288,7 +20288,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20302,14 +20302,14 @@
       "check": null,
       "activity": "cashbook",
       "charge": "an itemised charge",
-      "description": "Night on L. Train",
+      "description": "Night on the L Train",
       "ledger": "book-iv",
       "batch": 7,
       "leaf": "75",
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20330,7 +20330,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20351,7 +20351,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20372,7 +20372,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20393,7 +20393,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20414,7 +20414,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20435,7 +20435,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20456,7 +20456,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20477,7 +20477,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20498,7 +20498,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -20519,7 +20519,7 @@
       "ref": "17828",
       "section": "Leaf 75: May 1925",
       "work": null,
-      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on L. Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
+      "entryWords": "Metropolitan Museum 15 prints at $10. East Side Interior Eve Wind Cat Boat House tops Night on the L Train Marine Coast Night in the Park Train & Bathers Am. Landscape Aux Fortifications Rail Road Crossing Lonely House Night Shadows Les Deux Pigeons The Railroad  rec'd by check"
     },
     {
       "year": 1925,
@@ -21191,7 +21191,7 @@
       "ref": "16470",
       "section": "Leaf 81: December 1926 to February 1927",
       "work": null,
-      "entryWords": " Mories to (Beth Morrill) 1 etching The Railroad rec'd by check"
+      "entryWords": " Mories to (Bette Morrill) 1 etching The Railroad rec'd by check"
     },
     {
       "year": 1927,
@@ -21254,7 +21254,7 @@
       "ref": "16470",
       "section": "Leaf 81: December 1926 to February 1927",
       "work": null,
-      "entryWords": "Mories to (Beth Merrill) 1 etching Les Deux Pigeons rec'd by checks"
+      "entryWords": "Mories to (Bette Merrill) 1 etching Les Deux Pigeons rec'd by checks"
     },
     {
       "year": 1927,
@@ -21527,7 +21527,7 @@
       "ref": "17556",
       "section": "Leaf 84: May to October 1927",
       "work": null,
-      "entryWords": "Geo Allian 1 etching East Side Interior rec'd by check"
+      "entryWords": "Geo Illian 1 etching East Side Interior rec'd by check"
     },
     {
       "year": 1927,
@@ -21625,14 +21625,14 @@
       "check": null,
       "activity": "cashbook",
       "charge": "an itemised charge",
-      "description": "2 water colors (Blackheads)",
+      "description": "2 water colors (Blanchard)",
       "ledger": "book-iv",
       "batch": 8,
       "leaf": "85",
       "ref": "18157",
       "section": "Leaf 85: October to December 1927",
       "work": null,
-      "entryWords": "Frank K. M. Rehn 1 oil 2 water colors (Blackheads) 2 water colors (Blackheads) 8 etchings  rec'd by check"
+      "entryWords": "Frank K. M. Rehn 1 oil 2 water colors (Blanchard) 2 water colors (Blanchard) 8 etchings  rec'd by check"
     },
     {
       "year": 1927,
@@ -21653,7 +21653,7 @@
       "ref": "18157",
       "section": "Leaf 85: October to December 1927",
       "work": null,
-      "entryWords": "Frank K. M. Rehn 1 oil 2 water colors (Blackheads) 2 water colors (Blackheads) 8 etchings  rec'd by check"
+      "entryWords": "Frank K. M. Rehn 1 oil 2 water colors (Blanchard) 2 water colors (Blanchard) 8 etchings  rec'd by check"
     },
     {
       "year": 1927,
@@ -22120,10 +22120,10 @@
     {
       "year": 1928,
       "yearFrom": "the year the volume last stated, carried forward",
-      "gross": 3,
+      "gross": 30,
       "rateWritten": null,
       "commission": 0,
-      "net": 3,
+      "net": 30,
       "receiptWritten": null,
       "receiptYear": null,
       "check": null,
@@ -23753,7 +23753,7 @@
       "ref": "16650",
       "section": "Leaf 104: July 1935 to March 1936",
       "work": null,
-      "entryWords": " Pittsburgh travel expenses Springfield Travel expenses Whitney Museum 1 water color, com. 250 House on Pamet River rec'd by check"
+      "entryWords": " Pittsburgh travel expenses Springfield Travel expenses Whitney Museum 1 water color, com. 250 House on Pamet River rec'd by check 250"
     },
     {
       "year": 1936,
@@ -23774,7 +23774,7 @@
       "ref": "16650",
       "section": "Leaf 104: July 1935 to March 1936",
       "work": null,
-      "entryWords": " Pittsburgh travel expenses Springfield Travel expenses Whitney Museum 1 water color, com. 250 House on Pamet River rec'd by check"
+      "entryWords": " Pittsburgh travel expenses Springfield Travel expenses Whitney Museum 1 water color, com. 250 House on Pamet River rec'd by check 250"
     },
     {
       "year": 1936,
@@ -23795,7 +23795,7 @@
       "ref": "16650",
       "section": "Leaf 104: July 1935 to March 1936",
       "work": null,
-      "entryWords": " Pittsburgh travel expenses Springfield Travel expenses Whitney Museum 1 water color, com. 250 House on Pamet River rec'd by check"
+      "entryWords": " Pittsburgh travel expenses Springfield Travel expenses Whitney Museum 1 water color, com. 250 House on Pamet River rec'd by check 250"
     },
     {
       "year": 1936,
@@ -24698,7 +24698,7 @@
       "ref": "18175",
       "section": "Leaf 112: December 1940 to April 1941",
       "work": null,
-      "entryWords": "Frank K. M. Rehn Vermont Sugar House w.C Hen Coop w.C Corner Saloon o  less commission  less expenses of exhibition  rec'd by check"
+      "entryWords": "Frank K. M. Rehn Vermont Sugar House w.C Hen Coop w.C Corner Saloon o less commission less commission  less expenses of exhibition  rec'd by check"
     },
     {
       "year": 1941,
@@ -24719,7 +24719,7 @@
       "ref": "18175",
       "section": "Leaf 112: December 1940 to April 1941",
       "work": null,
-      "entryWords": "Frank K. M. Rehn Vermont Sugar House w.C Hen Coop w.C Corner Saloon o  less commission  less expenses of exhibition  rec'd by check"
+      "entryWords": "Frank K. M. Rehn Vermont Sugar House w.C Hen Coop w.C Corner Saloon o less commission less commission  less expenses of exhibition  rec'd by check"
     },
     {
       "year": 1941,
@@ -24740,7 +24740,7 @@
       "ref": "18175",
       "section": "Leaf 112: December 1940 to April 1941",
       "work": null,
-      "entryWords": "Frank K. M. Rehn Vermont Sugar House w.C Hen Coop w.C Corner Saloon o  less commission  less expenses of exhibition  rec'd by check"
+      "entryWords": "Frank K. M. Rehn Vermont Sugar House w.C Hen Coop w.C Corner Saloon o less commission less commission  less expenses of exhibition  rec'd by check"
     },
     {
       "year": 1942,
@@ -25454,7 +25454,7 @@
       "ref": "18551",
       "section": "Leaf 119: June to December 1945",
       "work": null,
-      "entryWords": " Rebate on Liability Ins Frank K. M. Rehn House with Vine w,c Saltillo Mansion w.C Monterrey Cathedral w.C Rooms for Tourists oil  less commission and photos  rec'd by check"
+      "entryWords": "Rebate on Liability Rebate on Liability Ins Frank K. M. Rehn House with Vine w,c Saltillo Mansion w.C Monterrey Cathedral w.C Rooms for Tourists oil  less commission and photos  rec'd by check"
     },
     {
       "year": 1946,
@@ -25475,7 +25475,7 @@
       "ref": "16926",
       "section": "Leaf 120: April 1946 to January 1947",
       "work": null,
-      "entryWords": " Rebate on Liability Ins Frank K. M. Rehn House with Vine w,c Saltillo Mansion w.C Monterrey Cathedral w.C Rooms for Tourists oil  less commission and photos  rec'd by check"
+      "entryWords": "Rebate on Liability Rebate on Liability Ins Frank K. M. Rehn House with Vine w,c Saltillo Mansion w.C Monterrey Cathedral w.C Rooms for Tourists oil  less commission and photos  rec'd by check"
     },
     {
       "year": 1946,
@@ -25496,7 +25496,7 @@
       "ref": "16926",
       "section": "Leaf 120: April 1946 to January 1947",
       "work": null,
-      "entryWords": " Rebate on Liability Ins Frank K. M. Rehn House with Vine w,c Saltillo Mansion w.C Monterrey Cathedral w.C Rooms for Tourists oil  less commission and photos  rec'd by check"
+      "entryWords": "Rebate on Liability Rebate on Liability Ins Frank K. M. Rehn House with Vine w,c Saltillo Mansion w.C Monterrey Cathedral w.C Rooms for Tourists oil  less commission and photos  rec'd by check"
     },
     {
       "year": 1946,
@@ -25517,7 +25517,7 @@
       "ref": "16926",
       "section": "Leaf 120: April 1946 to January 1947",
       "work": null,
-      "entryWords": " Rebate on Liability Ins Frank K. M. Rehn House with Vine w,c Saltillo Mansion w.C Monterrey Cathedral w.C Rooms for Tourists oil  less commission and photos  rec'd by check"
+      "entryWords": "Rebate on Liability Rebate on Liability Ins Frank K. M. Rehn House with Vine w,c Saltillo Mansion w.C Monterrey Cathedral w.C Rooms for Tourists oil  less commission and photos  rec'd by check"
     },
     {
       "year": 1946,
@@ -25538,7 +25538,7 @@
       "ref": "16926",
       "section": "Leaf 120: April 1946 to January 1947",
       "work": null,
-      "entryWords": " Rebate on Liability Ins Frank K. M. Rehn House with Vine w,c Saltillo Mansion w.C Monterrey Cathedral w.C Rooms for Tourists oil  less commission and photos  rec'd by check"
+      "entryWords": "Rebate on Liability Rebate on Liability Ins Frank K. M. Rehn House with Vine w,c Saltillo Mansion w.C Monterrey Cathedral w.C Rooms for Tourists oil  less commission and photos  rec'd by check"
     },
     {
       "year": 1946,
@@ -27008,7 +27008,7 @@
       "ref": "17132",
       "section": "Leaf 132: May to July 1954",
       "work": null,
-      "entryWords": " 52 Kennedy & Co 1 Les Deux Pigeons rec'd by check"
+      "entryWords": "  Kennedy & Co 1 Les Deux Pigeons rec'd by check"
     },
     {
       "year": 1954,
@@ -27244,7 +27244,7 @@
       "ref": "17057",
       "section": "Leaf 134: January to March 1955",
       "work": null,
-      "entryWords": "delayed receipt Re Zucker --- p income Tax Artex Prints, Inc. Royalties 1954 rec'd by check"
+      "entryWords": "delayed receipt Re Zucker --- for income Tax Artex Prints, Inc. Royalties 1954 rec'd by check"
     },
     {
       "year": 1955,
@@ -27307,7 +27307,7 @@
       "ref": "17308",
       "section": "Leaf 135: July 1955",
       "work": null,
-      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cafe French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
+      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cop French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
     },
     {
       "year": 1955,
@@ -27328,7 +27328,7 @@
       "ref": "17308",
       "section": "Leaf 135: July 1955",
       "work": null,
-      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cafe French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
+      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cop French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
     },
     {
       "year": 1955,
@@ -27349,7 +27349,7 @@
       "ref": "17308",
       "section": "Leaf 135: July 1955",
       "work": null,
-      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cafe French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
+      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cop French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
     },
     {
       "year": 1955,
@@ -27370,7 +27370,7 @@
       "ref": "17308",
       "section": "Leaf 135: July 1955",
       "work": null,
-      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cafe French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
+      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cop French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
     },
     {
       "year": 1955,
@@ -27391,7 +27391,7 @@
       "ref": "17308",
       "section": "Leaf 135: July 1955",
       "work": null,
-      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cafe French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
+      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cop French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
     },
     {
       "year": 1955,
@@ -27412,7 +27412,7 @@
       "ref": "17308",
       "section": "Leaf 135: July 1955",
       "work": null,
-      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cafe French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
+      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cop French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
     },
     {
       "year": 1955,
@@ -27433,7 +27433,7 @@
       "ref": "17308",
       "section": "Leaf 135: July 1955",
       "work": null,
-      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cafe French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
+      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cop French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
     },
     {
       "year": 1955,
@@ -27454,7 +27454,7 @@
       "ref": "17308",
       "section": "Leaf 135: July 1955",
       "work": null,
-      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cafe French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
+      "entryWords": "  Frank K. M. Rehn 1 Etching American Landscape 1 drawing Tree Maine W.C. Portugese Church Mountain at Guanajuato Rocky Cove Sugar Maple House at San Mateo La Concierge Paris Cop French Officer Type de Belleville La Grisette  less commission  less frames & photos  rec'd by check"
     },
     {
       "year": 1956,
@@ -28126,7 +28126,7 @@
       "ref": "18094",
       "section": "Leaf 142: January 1958",
       "work": null,
-      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Curls Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
+      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Acres Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
     },
     {
       "year": 1958,
@@ -28147,7 +28147,7 @@
       "ref": "18094",
       "section": "Leaf 142: January 1958",
       "work": null,
-      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Curls Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
+      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Acres Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
     },
     {
       "year": 1958,
@@ -28168,7 +28168,7 @@
       "ref": "18094",
       "section": "Leaf 142: January 1958",
       "work": null,
-      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Curls Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
+      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Acres Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
     },
     {
       "year": 1958,
@@ -28189,7 +28189,7 @@
       "ref": "18094",
       "section": "Leaf 142: January 1958",
       "work": null,
-      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Curls Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
+      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Acres Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
     },
     {
       "year": 1958,
@@ -28203,14 +28203,14 @@
       "check": null,
       "activity": "cashbook",
       "charge": "an itemised charge",
-      "description": "Shore Curls",
+      "description": "Shore Acres",
       "ledger": "book-iv",
       "batch": 12,
       "leaf": "142",
       "ref": "18094",
       "section": "Leaf 142: January 1958",
       "work": null,
-      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Curls Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
+      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Acres Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
     },
     {
       "year": 1958,
@@ -28231,7 +28231,7 @@
       "ref": "18094",
       "section": "Leaf 142: January 1958",
       "work": null,
-      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Curls Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
+      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Acres Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
     },
     {
       "year": 1958,
@@ -28252,7 +28252,7 @@
       "ref": "18094",
       "section": "Leaf 142: January 1958",
       "work": null,
-      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Curls Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
+      "entryWords": "Rec'd from Rehn Gallery Rehn date Dec 28, 1957 Oils Sunlight on Brownstones Bridle Path Weston Motel Macombs Dam Bridge  less 33 1/3 %  Water Colors Shore Acres Ranch House California Hills  less 33 1/3 %   less photographs  rec'd by check"
     },
     {
       "year": 1958,
@@ -28819,7 +28819,7 @@
       "ref": "17238",
       "section": "Leaf 149: May to June 1961",
       "work": null,
-      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Tram and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
+      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Train and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
     },
     {
       "year": 1961,
@@ -28840,7 +28840,7 @@
       "ref": "17238",
       "section": "Leaf 149: May to June 1961",
       "work": null,
-      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Tram and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
+      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Train and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
     },
     {
       "year": 1961,
@@ -28861,7 +28861,7 @@
       "ref": "17238",
       "section": "Leaf 149: May to June 1961",
       "work": null,
-      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Tram and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
+      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Train and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
     },
     {
       "year": 1961,
@@ -28875,14 +28875,14 @@
       "check": null,
       "activity": "cashbook",
       "charge": "an itemised charge",
-      "description": "Tram and Bathers",
+      "description": "Train and Bathers",
       "ledger": "book-iv",
       "batch": 13,
       "leaf": "149",
       "ref": "17238",
       "section": "Leaf 149: May to June 1961",
       "work": null,
-      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Tram and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
+      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Train and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
     },
     {
       "year": 1961,
@@ -28903,7 +28903,7 @@
       "ref": "17238",
       "section": "Leaf 149: May to June 1961",
       "work": null,
-      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Tram and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
+      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Train and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
     },
     {
       "year": 1961,
@@ -28924,7 +28924,7 @@
       "ref": "17238",
       "section": "Leaf 149: May to June 1961",
       "work": null,
-      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Tram and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
+      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Train and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
     },
     {
       "year": 1961,
@@ -28945,7 +28945,7 @@
       "ref": "17238",
       "section": "Leaf 149: May to June 1961",
       "work": null,
-      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Tram and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
+      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Train and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
     },
     {
       "year": 1961,
@@ -28966,7 +28966,7 @@
       "ref": "17238",
       "section": "Leaf 149: May to June 1961",
       "work": null,
-      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Tram and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
+      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Train and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
     },
     {
       "year": 1961,
@@ -28987,7 +28987,7 @@
       "ref": "17238",
       "section": "Leaf 149: May to June 1961",
       "work": null,
-      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Tram and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
+      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Train and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
     },
     {
       "year": 1961,
@@ -29008,7 +29008,7 @@
       "ref": "17238",
       "section": "Leaf 149: May to June 1961",
       "work": null,
-      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Tram and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
+      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Train and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
     },
     {
       "year": 1961,
@@ -29029,7 +29029,7 @@
       "ref": "17238",
       "section": "Leaf 149: May to June 1961",
       "work": null,
-      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Tram and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
+      "entryWords": " Rec'd from H. V. Allison & Co inc. Night in the Parks Deux Pigeons Girl on a Bridge Train and Bathers Cow and Rocks East Side Interior Night Shadows The Locomotive The Railroad The Locomotive East Side Interior  Less commission 33 1/3  rec'd by check"
     },
     {
       "year": 1961,
@@ -29113,7 +29113,7 @@
       "ref": "17889",
       "section": "Leaf 150: July 1961 to January 1962",
       "work": null,
-      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlantic Art Clb) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check",
+      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlanta Art As) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check",
       "instalmentOf": {
         "leaf": "152",
         "ref": "17664",
@@ -29132,14 +29132,14 @@
       "check": null,
       "activity": "cashbook",
       "charge": "an itemised charge",
-      "description": "Cape Elizabeth (Atlantic Art Clb)",
+      "description": "Cape Elizabeth (Atlanta Art As)",
       "ledger": "book-iv",
       "batch": 13,
       "leaf": "150",
       "ref": "17889",
       "section": "Leaf 150: July 1961 to January 1962",
       "work": null,
-      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlantic Art Clb) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check"
+      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlanta Art As) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check"
     },
     {
       "year": 1962,
@@ -29160,7 +29160,7 @@
       "ref": "17889",
       "section": "Leaf 150: July 1961 to January 1962",
       "work": null,
-      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlantic Art Clb) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check"
+      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlanta Art As) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check"
     },
     {
       "year": 1962,
@@ -29181,7 +29181,7 @@
       "ref": "17889",
       "section": "Leaf 150: July 1961 to January 1962",
       "work": null,
-      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlantic Art Clb) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check"
+      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlanta Art As) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check"
     },
     {
       "year": 1962,
@@ -29202,7 +29202,7 @@
       "ref": "17889",
       "section": "Leaf 150: July 1961 to January 1962",
       "work": null,
-      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlantic Art Clb) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check"
+      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlanta Art As) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check"
     },
     {
       "year": 1962,
@@ -29223,7 +29223,7 @@
       "ref": "17889",
       "section": "Leaf 150: July 1961 to January 1962",
       "work": null,
-      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlantic Art Clb) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check"
+      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlanta Art As) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check"
     },
     {
       "year": 1962,
@@ -29244,7 +29244,7 @@
       "ref": "17889",
       "section": "Leaf 150: July 1961 to January 1962",
       "work": null,
-      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlantic Art Clb) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check"
+      "entryWords": " Rec'd from Rehn Gallery Excursion into Philosophy on acct. Cape Elizabeth (Atlanta Art As) House nr Gloucester (Nathanson) \" near Eastham \" \" \" Gloucester Boat at Wharf (Fellin) ' My Roof Two Nudes Man & Woman (Alfredo Valente)  less 33 1/3 %  less photos  Rec'd by check"
     },
     {
       "year": 1962,
@@ -29737,7 +29737,7 @@
       "ref": "16483",
       "section": "Leaf 156: December 1964 to February 1965",
       "work": null,
-      "entryWords": " Water Colors Daniel Leshner ``House at Charlestown'' Painting Detroit ``Sun in an Empty Room''  less 33 1/3 %  Expenses Relining of ``East River'' (cleaning and varnishing) Frame by Kulicke for ``East River'' Frame by Granick for Houses at Charleston  rec'd by check"
+      "entryWords": " Water Colors Daniel Leshner ``House at Charlestown'' Painting Detroit ``Sun in an Empty Room''  less 33 1/3 %  Expenses Relining of ``East River'' (cleaning and varnishing) Frame by Kulicke for ``East River'' Frame by Granick for Houses at Charleston   rec'd by check"
     },
     {
       "year": 1964,
@@ -29758,7 +29758,7 @@
       "ref": "16483",
       "section": "Leaf 156: December 1964 to February 1965",
       "work": null,
-      "entryWords": " Water Colors Daniel Leshner ``House at Charlestown'' Painting Detroit ``Sun in an Empty Room''  less 33 1/3 %  Expenses Relining of ``East River'' (cleaning and varnishing) Frame by Kulicke for ``East River'' Frame by Granick for Houses at Charleston  rec'd by check"
+      "entryWords": " Water Colors Daniel Leshner ``House at Charlestown'' Painting Detroit ``Sun in an Empty Room''  less 33 1/3 %  Expenses Relining of ``East River'' (cleaning and varnishing) Frame by Kulicke for ``East River'' Frame by Granick for Houses at Charleston   rec'd by check"
     },
     {
       "year": 1945,
@@ -29821,7 +29821,7 @@
       "ref": "16307",
       "section": "Leaf 157: January to December 1965",
       "work": null,
-      "entryWords": "Rec'd from Rehn Gallery Dr. Levitt ``East River'' oil less 33 1/3  rec'd by check"
+      "entryWords": "Rec'd from Rehn Gallery Dr. Irving Levitt ``East River'' oil less 33 1/3  rec'd by check"
     },
     {
       "year": 1965,
@@ -30763,7 +30763,7 @@
     {
       "year": 1917,
       "amount": 35,
-      "date": "July th",
+      "date": "July 9th",
       "ledger": "book-iv",
       "batch": 3,
       "leaf": "24",
@@ -33931,7 +33931,7 @@
     {
       "year": 1930,
       "amount": 3036.74,
-      "date": "\"",
+      "date": "\" 28",
       "ledger": "book-iv",
       "batch": 9,
       "leaf": "96",
@@ -35526,7 +35526,7 @@
     {
       "year": 1954,
       "amount": 1433,
-      "date": "",
+      "date": "\" 12",
       "ledger": "book-iv",
       "batch": 12,
       "leaf": "132",

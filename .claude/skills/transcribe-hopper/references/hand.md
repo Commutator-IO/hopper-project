@@ -577,7 +577,7 @@ braces, leaf 79's brace joining 1923 and 1924 to one « Gloucester ».
   *(leaf 80)*; **`pavellion`** *(leaf 74)*; **`Chiquesset`** *(leaf 79)* for
   the Chequessett Inn.
 - **`Cape Anne`** *(leaf 79, twice)* — confirming batches 4 and 6.
-- **`Court Hill`** *(leaf 72, twice)* written as one word both times.
+- **`Corn Hill`** *(leaf 72, twice; first read `Court Hill`)* written as one word both times.
 - **`Ferdinand Lane`** and **`Ferdinand Davis`** *(leaf 72)*, three lines
   apart, for what is plainly one buyer.
 - **`Les Deux Pigeons`** *(leaf 76)* plural, against `Les Deux Pigeon` on
@@ -2966,9 +2966,9 @@ which Book IV had not written since batch 1.
   defensible.
 - **`Dial`** *(leaf 45)* — « Blacksmith Dial cover », written short without the
   « a » the other eleven covers carry. Offered on the run, not on the strokes.
-- **`S. Sophias`** *(leaf 45)* — the Greeley Square March cover subject.
+- **`T. Topics`** *(leaf 45; first read `S. Sophias`)* — the Greeley Square March cover subject.
   Letters legible one by one, name confirmed by nothing.
-- **`Siffin`** *(leaf 46)* — « interior Siffin factory », six letters with a
+- **`Tiffin`** *(leaf 46; first read `Siffin`)* — « interior Siffin factory », six letters with a
   doubled long f. « Sifflin » fits about as well.
 - **`hlf.`** *(leaf 47)* — « 2 hlf. drawings », blotted; offered on the
   abbreviation the leaf uses elsewhere.
@@ -3111,7 +3111,7 @@ description lines also end in a terminal flourish that looks identical.
   initial is a V on its two strokes and on nothing else.
 - **`Lamborne`** *(leaf 58)* — a Blackman account. Clear b, terminal e, and a
   minim run between them.
-- **`Whitlock`** *(leaf 58)* — offered on a dotted i and a crossed t; everything
+- **`Mobiloil`** *(leaf 58; first read `Whitlock`)* — offered on a dotted i and a crossed t; everything
   after them is compressed.
 - **The word beside it** *(leaf 58)* — opens « Wel » and ends in a descender
   that carries « Welch », « Welsh » or « Welp » equally. Unread.
@@ -3206,7 +3206,7 @@ and never again. What replaces them:
 - **The Ahrens Publishing Co.** — the *Hotel Management* cover, monthly at 65
   from June 1924 to the end of the batch.
 - **Charles Scribner's Sons** — a steady 175 for three drawings.
-- **Mrs L. Whitins** — 105 for seven weeks of instruction and 60 for four more,
+- **Mrs L. Melius** *(first read Whitins)* — 105 for seven weeks of instruction and 60 for four more,
   at 15 a week. The only teaching income in six batches.
 
 Then the two that are not illustration at all: **the Brooklyn Museum** takes The
@@ -3226,7 +3226,7 @@ Book IV.
 - **The mark before `House Tops`** *(leaf 60)* — a small e-shaped glyph and a
   heavy diagonal stroke running up through the H. Nothing at 600%. The two
   titles and their 60 and 15 are otherwise clear and make the 75 receipted.
-- **`Whitins`** *(leaves 67, 68)* — the instruction client, written twice. After
+- **`Melius`** *(leaves 67, 68; first read `Whitins`)* — the instruction client, written twice. After
   « W » a tall stroke carrying **no bar**, then a minim run with one dot, then n
   and a terminal s. « Whilins » and « Wilkins » fit about as well. The
   « Whitney » of leaf 60 is four leaves back in the same hand and gives the h and
@@ -3528,8 +3528,8 @@ counts it with the sales. Only occurrence in eight batches.
   where an initial would (a loop closed at the top with an ascender curving
   left), then a surname of two tall loops and « ian ». The glyph is **not** the
   capital S this hand writes in « Mrs. S. Tucker » on leaf 91, which is a tall
-  slanted loop with a hook, so it is left unread; « Allian » and « Ullian » fit
-  the surname equally.
+  slanted loop with a hook, so it was left unread. Second reading, 2026-12-26:
+  the glyph is a capital I and the client is « Geo Illian ».
 - **`Staples`** *(leaf 93)* — S, a tall loop, « a », « p », a second tall loop,
   « es », with **one long horizontal crossing both tall loops**. The bar serves
   either, so « Staples » and « Slaptes » are equally defensible letter by letter.
